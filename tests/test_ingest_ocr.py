@@ -361,3 +361,20 @@ def test_check_passes_for_a_mixed_pdf_and_fails_when_the_text_layer_part_is_edit
     rep["text_sha256"] = hashlib.sha256(edited.encode()).hexdigest()
     (snap / "ca-eo-n-30-25.ocr.json").write_text(json.dumps(rep))
     assert any("text layer" in m for m in ing.check([MIXED_SRC], cfg))
+
+
+# ---- a re-fetch of a scan, with the toolkit's previous_content_hash ------------------------------------
+
+def test_a_pdf_the_detector_calls_unchanged_but_whose_bytes_differ_still_gets_a_matching_report(tmp_path):
+    """The report names the PDF it was made from; when the committed PDF is replaced by bytes the detector hash
+    ignores (fresh False), the sidecars must still follow it or `check_ocr` refuses the pair."""
+    from corpus_toolkit.repo import content_hash
+    cfg = corpus(tmp_path)
+    report = {"pdf_sha256": hashlib.sha256(SCAN).hexdigest(), "paddle_text": "p", "k": 1}
+    ocr.write_ocr_snapshot(cfg, SRC, SCAN, "text\n", report)
+    other = SCAN + b"\n% metadata\n"
+    report2 = {"pdf_sha256": hashlib.sha256(other).hexdigest(), "paddle_text": "p2", "k": 2}
+    snap = ocr.write_ocr_snapshot(cfg, SRC, other, "text2\n", report2, previous_content_hash=content_hash(other, "pdf", cfg.volatile_patterns))
+    assert snap.fresh is False
+    assert json.loads((cfg.snapshot_dir / f"{SRC['id']}.ocr.json").read_text())["pdf_sha256"] == report2["pdf_sha256"]
+    assert (cfg.snapshot_dir / f"{SRC['id']}.txt").read_text() == "text2\n"
