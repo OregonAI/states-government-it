@@ -10,6 +10,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
+from corpus_toolkit.repo import hash_snapshot
 from corpus_toolkit.sources.snapshots import record_snapshot
 
 from src.ingest_common import ROOT, _LIGATURES
@@ -359,6 +360,7 @@ def write_ocr_snapshot(config, src: dict, raw: bytes, text: str, report: dict, p
         paddle.write_text(report["paddle_text"], encoding="utf-8")
         side.write_text(json.dumps({k: v for k, v in report.items() if k != "paddle_text"},
                                    indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        snap = snap._replace(sha256=hash_snapshot(src["id"], "pdf", config.snapshot_dir))   # of what is left on disk
     return snap
 
 

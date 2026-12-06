@@ -409,16 +409,37 @@ def test_the_same_scan_fetched_again_moves_nothing(tmp_path, monkeypatch):
     assert _sidecars(cfg) == before and out.read_bytes() == doc
 
 
-def test_a_pdf_the_detector_calls_unchanged_but_whose_bytes_differ_still_gets_a_matching_report(tmp_path):
-    """The report names the PDF it was made from; when the committed PDF is replaced by bytes the detector hash
-    ignores (fresh False), the sidecars must still follow it or `check_ocr` refuses the pair."""
-    from corpus_toolkit.repo import content_hash
+@needs_ocr
+def test_a_pdf_the_detector_calls_unchanged_but_whose_bytes_differ_still_gets_a_matching_report(tmp_path, monkeypatch):
+    """Through the real ingest: bytes differ, the detector hash does not (a text-layer PDF re-issued with new
+    metadata). `retrieved` does not advance, yet the sidecars follow the PDF on disk, so `check_ocr` passes, and
+    the hash `write_ocr_snapshot` returns describes what it left on disk."""
+    import corpus_toolkit.sources.snapshots as snaps
+    cfg = corpus(tmp_path)
+    out = _refetch(cfg, SCAN, monkeypatch, refetch=False)
+    _aged(out)
+    same_kind = lambda raw, fmt, patterns=(), **k: "ab" * 32
+    monkeypatch.setattr(snaps, "content_hash", same_kind)
+    monkeypatch.setattr(ing, "content_hash", same_kind)
+    other = SCAN + b"\n% metadata\n"
+    out = _refetch(cfg, other, monkeypatch)
+    side = _sidecars(cfg)
+    assert side[".pdf"] == other
+    assert json.loads(side[".ocr.json"])["pdf_sha256"] == hashlib.sha256(other).hexdigest()
+    assert parse_frontmatter(out)[0]["retrieved"] == "2020-01-01"
+    assert ing.check([SRC], cfg) == []
+
+
+def test_write_ocr_snapshot_returns_the_hash_of_what_it_left_on_disk(tmp_path):
+    from corpus_toolkit.repo import hash_snapshot
+    import corpus_toolkit.sources.snapshots as snaps
     cfg = corpus(tmp_path)
     report = {"pdf_sha256": hashlib.sha256(SCAN).hexdigest(), "paddle_text": "p", "k": 1}
     ocr.write_ocr_snapshot(cfg, SRC, SCAN, "text\n", report)
     other = SCAN + b"\n% metadata\n"
     report2 = {"pdf_sha256": hashlib.sha256(other).hexdigest(), "paddle_text": "p2", "k": 2}
-    snap = ocr.write_ocr_snapshot(cfg, SRC, other, "text2\n", report2, previous_content_hash=content_hash(other, "pdf", cfg.volatile_patterns))
+    held = snaps.content_hash(other, "pdf", cfg.volatile_patterns)
+    snap = ocr.write_ocr_snapshot(cfg, SRC, other, "text2\n", report2, previous_content_hash=held)
     assert snap.fresh is False
-    assert json.loads((cfg.snapshot_dir / f"{SRC['id']}.ocr.json").read_text())["pdf_sha256"] == report2["pdf_sha256"]
     assert (cfg.snapshot_dir / f"{SRC['id']}.txt").read_text() == "text2\n"
+    assert snap.sha256 == hash_snapshot(SRC["id"], "pdf", cfg.snapshot_dir)
