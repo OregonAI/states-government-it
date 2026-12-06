@@ -365,6 +365,50 @@ def test_check_passes_for_a_mixed_pdf_and_fails_when_the_text_layer_part_is_edit
 
 # ---- a re-fetch of a scan, with the toolkit's previous_content_hash ------------------------------------
 
+def _refetch(cfg, pdf, monkeypatch, refetch=True):
+    from seedutil import make_fetcher
+    monkeypatch.setattr(ing, "ocr_scan", lambda s, raw, config: ocr.ocr_scan(s, raw, config, paddle=paddle_of(PADDLE),
+                                                                          vocab=VOCAB))
+    with make_fetcher(cfg, {SRC["url"]: (200, pdf)}) as f:
+        return ing.ingest(SRC, f, refetch, cfg)
+
+
+def _sidecars(cfg):
+    d = cfg.snapshot_dir
+    return {n: (d / f"{SRC['id']}{n}").read_bytes() for n in (".pdf", ".txt", ".paddle.txt", ".ocr.json")}
+
+
+def _aged(out):
+    import re
+    out.write_text(re.sub(r"(?m)^retrieved: .*$", "retrieved: '2020-01-01'", out.read_text()), encoding="utf-8")
+
+
+@needs_ocr
+def test_a_changed_scan_advances_retrieved_and_the_sidecars_describe_the_new_pdf(tmp_path, monkeypatch):
+    cfg = corpus(tmp_path)
+    out = _refetch(cfg, SCAN, monkeypatch, refetch=False)
+    _aged(out)
+    changed = SCAN + b"\n% re-issued\n"
+    out = _refetch(cfg, changed, monkeypatch)
+    side = _sidecars(cfg)
+    assert side[".pdf"] == changed
+    assert json.loads(side[".ocr.json"])["pdf_sha256"] == hashlib.sha256(changed).hexdigest()
+    assert parse_frontmatter(out)[0]["retrieved"] != "2020-01-01"
+    assert ing.check([SRC], cfg) == []
+
+
+@needs_ocr
+def test_the_same_scan_fetched_again_moves_nothing(tmp_path, monkeypatch):
+    cfg = corpus(tmp_path)
+    out = _refetch(cfg, SCAN, monkeypatch, refetch=False)
+    _aged(out)
+    before, doc = _sidecars(cfg), out.read_bytes()
+    out = _refetch(cfg, SCAN, monkeypatch)                  # --refetch runs the OCR again over the same PDF
+    assert _sidecars(cfg) == before and out.read_bytes() == doc
+    out = _refetch(cfg, SCAN, monkeypatch, refetch=False)   # the cached PDF is not read again at all
+    assert _sidecars(cfg) == before and out.read_bytes() == doc
+
+
 def test_a_pdf_the_detector_calls_unchanged_but_whose_bytes_differ_still_gets_a_matching_report(tmp_path):
     """The report names the PDF it was made from; when the committed PDF is replaced by bytes the detector hash
     ignores (fresh False), the sidecars must still follow it or `check_ocr` refuses the pair."""
