@@ -150,17 +150,32 @@ def test_a_hook_that_wrote_changed_bytes_advances_retrieved_and_everything_follo
 
 def test_a_hook_markup_only_change_keeps_retrieved_and_the_body_follows_the_committed_text(tmp_path, own_hook,
                                                                                          monkeypatch):
-    """A hook's own write leaves the old .txt in place (nothing deletes it): the body, which this run extracts
-    again, must still describe the committed text that `source_sha256` hashes, not the new extraction."""
+    """Identical bytes read by a changed reader: the committed .txt stays, the body follows it, so body, .txt
+    and `source_sha256` still describe one text; `--check` reports the reader change, as designed."""
     cfg, out = ingested_long_ago(tmp_path)
     before = state(cfg, SRC, out)
     real = ing.to_text
     monkeypatch.setattr(ing, "to_text", lambda *a, **k: real(*a, **k) + "\n\nA line a new reader prints.")
-    own_hook["body"] = OAR_MARKUP
-    out = run(cfg, SRC, OAR_MARKUP)
+    own_hook["body"] = OAR
+    out = run(cfg, SRC, OAR)
     after = state(cfg, SRC, out)
     assert after[0] == LONG_AGO and after[1:4] == before[1:4]
     assert after[2] == after[3].strip() and "A line a new reader prints" not in out.read_text()
+
+
+def test_a_hook_that_rewrote_the_bytes_in_a_way_the_detector_ignores_is_rederived_and_check_is_green(
+        tmp_path, own_hook):
+    """Real markup change (a line rewrap), no monkeypatched reader: retrieved holds, the stale .txt is dropped
+    (the hook cannot do it), so the text follows the raw file on disk and `ingest --check` stays green."""
+    cfg, out = ingested_long_ago(tmp_path)
+    rewrapped = OAR.replace(b" signature", b"\nsignature", 1)
+    assert content_hash(rewrapped, "html", cfg.volatile_patterns) == content_hash(OAR, "html", cfg.volatile_patterns)
+    assert ing.derive(SRC, rewrapped)[1] != ing.derive(SRC, OAR)[1]
+    own_hook["body"] = rewrapped
+    out = run(cfg, SRC, rewrapped)
+    assert state(cfg, SRC, out)[0] == LONG_AGO
+    agree(cfg, SRC, out)
+    assert ing.check([SRC], cfg) == []
 
 
 def test_a_hash_only_source_is_judged_from_the_manifest_baseline(tmp_path):
@@ -176,6 +191,16 @@ def test_a_hash_only_source_is_judged_from_the_manifest_baseline(tmp_path):
     out = run(cfg, src, OAR_CHANGED)
     new = state(cfg, src, out)
     assert new[0] != LONG_AGO and "signatures" in new[2]
+    agree(cfg, src, out)
+
+
+def test_the_file_on_disk_is_held_before_the_manifest_baseline(tmp_path):
+    """The detector may have seeded the manifest `sha256` with the new bytes since the last ingest; the raw file
+    on disk (what was last committed) is what was held, so the change is still a change."""
+    cfg, out = ingested_long_ago(tmp_path)
+    src = dict(SRC, sha256=content_hash(OAR_CHANGED, "html", cfg.volatile_patterns))
+    out = run(cfg, src, OAR_CHANGED)
+    assert state(cfg, src, out)[0] != LONG_AGO
     agree(cfg, src, out)
 
 
@@ -218,12 +243,15 @@ def test_the_manifest_hash_of_real_committed_bytes_reads_as_unchanged(fmt, tmp_p
             continue                                     # a baseline not written by an ingest: see the report
         try:
             _, text = ing.derive(s, raw)
-        except Exception:
+        except ValueError:                               # a source the ingester refuses; any other error is a bug
             continue
         first = record_snapshot(cfg, s["id"], raw, fmt, text, baseline=False)
         again = record_snapshot(cfg, s["id"], raw, fmt, text, baseline=False, previous_content_hash=s["sha256"])
         assert first.content_hash == s["sha256"] and again.fresh is False
-        if first.sha256 != first.content_hash:           # where the two differ the wrong one reads as a change
+        # Second half: where the text hash differs from the detector hash, the wrong one reads as a change. It does
+        # NOT apply where they are equal (most html: the text hash IS the detector hash), and this test does not
+        # cover sliced, OCR, stub or watch-only sources (excluded in `_committed`).
+        if first.sha256 != first.content_hash:
             wrong = record_snapshot(cfg, s["id"], raw, fmt, text, baseline=False, previous_content_hash=first.sha256)
             assert wrong.fresh is True
         tried += 1

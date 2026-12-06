@@ -187,22 +187,33 @@ def held_before(src: dict, snap_path: Path, fmt: str, config=CONFIG) -> str | No
     return src.get("sha256") or None
 
 
+def judged_fresh(snap, previous: str | None, fetched: bool) -> bool:
+    """record_snapshot's judgement of the detector hash; with nothing held before it is the first fetch, which
+    is fresh (the fetch's own flag), never the flag of a hook that says True on every fetch."""
+    return snap.fresh or (previous is None and fetched)
+
+
 def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
     sid = src["id"]
     declared = src.get("format") or "html"
     snap_path = config.snapshot_dir / f"{sid}.{declared}"
     before = held_before(src, snap_path, declared, config)
+    old = snap_path.read_bytes() if snap_path.is_file() else None      # what a hook is about to overwrite
     custom = states.hook(src["jurisdiction"], "snapshot")      # fetching that is not one GET of the url
     got = custom(src, fetcher, snap_path, refetch) if custom else None
+    if got is not None and old is not None and got[0] != old:
+        # What Fetcher.snapshot does for a changed file (toolkit #236): a hook wrote different bytes, so the
+        # committed text is stale. Drop it; the text then follows the raw file, which `--check` re-derives.
+        (config.snapshot_dir / f"{sid}.txt").unlink(missing_ok=True)
     raw, fresh = got if got is not None else fetcher.snapshot(src["url"], snap_path, refetch=refetch)
-    previous = getattr(got, "previous_content_hash", None) or before     # a hook's plain tuple has no such attribute
+    previous = before
     if src.get("ocr"):
         try:
             prior = load_ocr_report(config, sid)
             if not (prior and prior["pdf_sha256"] == hashlib.sha256(raw).hexdigest() and not refetch):
                 text, report = ocr_scan(src, raw, config)
                 snap = write_ocr_snapshot(config, src, raw, text, report, previous_content_hash=previous)
-                return write_ocr_document(src, config, snap.fresh or (previous is None and fresh))
+                return write_ocr_document(src, config, judged_fresh(snap, previous, fresh))
         except ValueError:
             if fresh:
                 snap_path.unlink(missing_ok=True)
@@ -215,9 +226,7 @@ def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
             snap_path.unlink(missing_ok=True)
         raise
     snap = record_snapshot(config, sid, raw, fmt, text, previous_content_hash=previous)
-    # Freshness is record_snapshot's judgement of the detector hash, never the fetch's own flag (a state's
-    # hook says True on every fetch it makes). With nothing held before, this is the first fetch: it is fresh.
-    fresh = snap.fresh or (previous is None and fresh)
+    fresh = judged_fresh(snap, previous, fresh)
     if not snap.fresh and snap.text_path is not None and snap.text_path.is_file():
         text = snap.text_path.read_text(encoding="utf-8")    # unchanged: the committed text is what the hashes cover
     path = doc_path(src, config)
