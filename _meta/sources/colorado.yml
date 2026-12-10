@@ -1173,7 +1173,7 @@ sources:
   # ---- (a provision in law that is not itself about IT is in scope when its own focus is the governance of state
   # ---- government IT). Each was read in the official bytes fetched through the Fetcher before it was seeded.
   - id: co-crs-24-71-3-117
-    sha256: "19afb8ccf61a13d62f45a8cbb6ccd5e2800bd76684fe40bd07da78cc3005b1fc"
+    sha256: "5679f4e4d99e376a783af2697f19afb11a07298fecb048dbbd60d92aa5f1fe7c"
     url: https://olls.info/crs/crs2026-title-24.htm
     format: html
     citation: "C.R.S. 24-71.3-117 to 24-71.3-119"
