@@ -32,7 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))   # `python3 src
 
 from corpus_toolkit import config as config_mod
 from corpus_toolkit.documents import DocumentError, write_document
-from corpus_toolkit.repo import hash_snapshot, parse_frontmatter
+from corpus_toolkit.repo import content_hash, hash_snapshot, parse_frontmatter
 from corpus_toolkit.sources.fetch import UNSUPPORTED, FetchError, Fetcher, sniff
 from corpus_toolkit.sources.snapshots import record_snapshot, retrieved_date
 
@@ -131,8 +131,9 @@ def doc_dates(src: dict, text: str) -> tuple[str | None, str]:
             source_version(text, src["doc_type"], src["jurisdiction"], src.get("format") or ""))
 
 
-def frontmatter_for(src: dict, fmt: str, text: str, snap, path: Path, config=CONFIG) -> dict:
-    """The document's frontmatter: everything the seed entry, the snapshot and the text determine."""
+def frontmatter_for(src: dict, fmt: str, text: str, snap, path: Path, config=CONFIG, fresh: bool | None = None) -> dict:
+    """The document's frontmatter: everything the seed entry, the snapshot and the text determine.
+    `fresh` is whether this run's bytes are a change (default: the snapshot's own flag)."""
     eff, version = doc_dates(src, text)
     fm = {
         "id": src["id"],
@@ -144,7 +145,7 @@ def frontmatter_for(src: dict, fmt: str, text: str, snap, path: Path, config=CON
         "issuing_body": src["issuing_body"] if src.get("issuing_body") else "",
         "source_url": src["url"],
         "source_format": fmt,
-        "retrieved": retrieved_date(snap.fresh, path, snap.raw_path),
+        "retrieved": retrieved_date(snap.fresh if fresh is None else fresh, path, snap.raw_path),
         "source_sha256": snap.sha256,
         "effective_date": eff,
         "source_version": version,
@@ -175,20 +176,44 @@ def write_ocr_document(src: dict, config=CONFIG, fresh: bool = True) -> Path:
                           body_for(src, text, notes, config))
 
 
+def held_before(src: dict, snap_path: Path, fmt: str, config=CONFIG) -> str | None:
+    """The detector hash (`content_hash`, the manifest's `sha256`) of the bytes held before this fetch, for
+    `record_snapshot(previous_content_hash=)`: those of the committed raw file when it is there (taken before
+    a fetch or a state's `snapshot` hook can overwrite it), else the entry's recorded `sha256`, else None
+    (the first fetch). The file comes first because the baseline may have been seeded or refreshed by the
+    change detector since the last ingest, and then already equals the new bytes."""
+    if snap_path.is_file():
+        return content_hash(snap_path.read_bytes(), fmt, config.volatile_patterns)
+    return src.get("sha256") or None
+
+
+def judged_fresh(snap, previous: str | None, fetched: bool) -> bool:
+    """record_snapshot's judgement of the detector hash; with nothing held before it is the first fetch, which
+    is fresh (the fetch's own flag), never the flag of a hook that says True on every fetch."""
+    return snap.fresh or (previous is None and fetched)
+
+
 def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
     sid = src["id"]
     declared = src.get("format") or "html"
     snap_path = config.snapshot_dir / f"{sid}.{declared}"
+    before = held_before(src, snap_path, declared, config)
+    old = snap_path.read_bytes() if snap_path.is_file() else None      # what a hook is about to overwrite
     custom = states.hook(src["jurisdiction"], "snapshot")      # fetching that is not one GET of the url
     got = custom(src, fetcher, snap_path, refetch) if custom else None
+    if got is not None and old is not None and got[0] != old:
+        # What Fetcher.snapshot does for a changed file (toolkit #236): a hook wrote different bytes, so the
+        # committed text is stale. Drop it; the text then follows the raw file, which `--check` re-derives.
+        (config.snapshot_dir / f"{sid}.txt").unlink(missing_ok=True)
     raw, fresh = got if got is not None else fetcher.snapshot(src["url"], snap_path, refetch=refetch)
+    previous = before
     if src.get("ocr"):
         try:
             prior = load_ocr_report(config, sid)
             if not (prior and prior["pdf_sha256"] == hashlib.sha256(raw).hexdigest() and not refetch):
                 text, report = ocr_scan(src, raw, config)
-                snap = write_ocr_snapshot(config, src, raw, text, report)
-                return write_ocr_document(src, config, snap.fresh)
+                snap = write_ocr_snapshot(config, src, raw, text, report, previous_content_hash=previous)
+                return write_ocr_document(src, config, judged_fresh(snap, previous, fresh))
         except ValueError:
             if fresh:
                 snap_path.unlink(missing_ok=True)
@@ -200,9 +225,12 @@ def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
         if fresh:                                    # leave no snapshot for a source we refuse
             snap_path.unlink(missing_ok=True)
         raise
-    snap = record_snapshot(config, sid, raw, fmt, text)
+    snap = record_snapshot(config, sid, raw, fmt, text, previous_content_hash=previous)
+    fresh = judged_fresh(snap, previous, fresh)
+    if not snap.fresh and snap.text_path is not None and snap.text_path.is_file():
+        text = snap.text_path.read_text(encoding="utf-8")    # unchanged: the committed text is what the hashes cover
     path = doc_path(src, config)
-    return write_document(config, path, frontmatter_for(src, fmt, text, snap, path, config),
+    return write_document(config, path, frontmatter_for(src, fmt, text, snap, path, config, fresh),
                           body_for(src, text, conversion_notes(src, fmt, text), config))
 
 

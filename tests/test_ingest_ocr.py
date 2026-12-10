@@ -361,3 +361,85 @@ def test_check_passes_for_a_mixed_pdf_and_fails_when_the_text_layer_part_is_edit
     rep["text_sha256"] = hashlib.sha256(edited.encode()).hexdigest()
     (snap / "ca-eo-n-30-25.ocr.json").write_text(json.dumps(rep))
     assert any("text layer" in m for m in ing.check([MIXED_SRC], cfg))
+
+
+# ---- a re-fetch of a scan, with the toolkit's previous_content_hash ------------------------------------
+
+def _refetch(cfg, pdf, monkeypatch, refetch=True):
+    from seedutil import make_fetcher
+    monkeypatch.setattr(ing, "ocr_scan", lambda s, raw, config: ocr.ocr_scan(s, raw, config, paddle=paddle_of(PADDLE),
+                                                                          vocab=VOCAB))
+    with make_fetcher(cfg, {SRC["url"]: (200, pdf)}) as f:
+        return ing.ingest(SRC, f, refetch, cfg)
+
+
+def _sidecars(cfg):
+    d = cfg.snapshot_dir
+    return {n: (d / f"{SRC['id']}{n}").read_bytes() for n in (".pdf", ".txt", ".paddle.txt", ".ocr.json")}
+
+
+def _aged(out):
+    import re
+    out.write_text(re.sub(r"(?m)^retrieved: .*$", "retrieved: '2020-01-01'", out.read_text()), encoding="utf-8")
+
+
+@needs_ocr
+def test_a_changed_scan_advances_retrieved_and_the_sidecars_describe_the_new_pdf(tmp_path, monkeypatch):
+    cfg = corpus(tmp_path)
+    out = _refetch(cfg, SCAN, monkeypatch, refetch=False)
+    _aged(out)
+    changed = SCAN + b"\n% re-issued\n"
+    out = _refetch(cfg, changed, monkeypatch)
+    side = _sidecars(cfg)
+    assert side[".pdf"] == changed
+    assert json.loads(side[".ocr.json"])["pdf_sha256"] == hashlib.sha256(changed).hexdigest()
+    assert parse_frontmatter(out)[0]["retrieved"] != "2020-01-01"
+    assert ing.check([SRC], cfg) == []
+
+
+@needs_ocr
+def test_the_same_scan_fetched_again_moves_nothing(tmp_path, monkeypatch):
+    cfg = corpus(tmp_path)
+    out = _refetch(cfg, SCAN, monkeypatch, refetch=False)
+    _aged(out)
+    before, doc = _sidecars(cfg), out.read_bytes()
+    out = _refetch(cfg, SCAN, monkeypatch)                  # --refetch runs the OCR again over the same PDF
+    assert _sidecars(cfg) == before and out.read_bytes() == doc
+    out = _refetch(cfg, SCAN, monkeypatch, refetch=False)   # the cached PDF is not read again at all
+    assert _sidecars(cfg) == before and out.read_bytes() == doc
+
+
+@needs_ocr
+def test_a_pdf_the_detector_calls_unchanged_but_whose_bytes_differ_still_gets_a_matching_report(tmp_path, monkeypatch):
+    """Through the real ingest: bytes differ, the detector hash does not (a text-layer PDF re-issued with new
+    metadata). `retrieved` does not advance, yet the sidecars follow the PDF on disk, so `check_ocr` passes, and
+    the hash `write_ocr_snapshot` returns describes what it left on disk."""
+    import corpus_toolkit.sources.snapshots as snaps
+    cfg = corpus(tmp_path)
+    out = _refetch(cfg, SCAN, monkeypatch, refetch=False)
+    _aged(out)
+    same_kind = lambda raw, fmt, patterns=(), **k: "ab" * 32
+    monkeypatch.setattr(snaps, "content_hash", same_kind)
+    monkeypatch.setattr(ing, "content_hash", same_kind)
+    other = SCAN + b"\n% metadata\n"
+    out = _refetch(cfg, other, monkeypatch)
+    side = _sidecars(cfg)
+    assert side[".pdf"] == other
+    assert json.loads(side[".ocr.json"])["pdf_sha256"] == hashlib.sha256(other).hexdigest()
+    assert parse_frontmatter(out)[0]["retrieved"] == "2020-01-01"
+    assert ing.check([SRC], cfg) == []
+
+
+def test_write_ocr_snapshot_returns_the_hash_of_what_it_left_on_disk(tmp_path):
+    from corpus_toolkit.repo import hash_snapshot
+    import corpus_toolkit.sources.snapshots as snaps
+    cfg = corpus(tmp_path)
+    report = {"pdf_sha256": hashlib.sha256(SCAN).hexdigest(), "paddle_text": "p", "k": 1}
+    ocr.write_ocr_snapshot(cfg, SRC, SCAN, "text\n", report)
+    other = SCAN + b"\n% metadata\n"
+    report2 = {"pdf_sha256": hashlib.sha256(other).hexdigest(), "paddle_text": "p2", "k": 2}
+    held = snaps.content_hash(other, "pdf", cfg.volatile_patterns)
+    snap = ocr.write_ocr_snapshot(cfg, SRC, other, "text2\n", report2, previous_content_hash=held)
+    assert snap.fresh is False
+    assert (cfg.snapshot_dir / f"{SRC['id']}.txt").read_text() == "text2\n"
+    assert snap.sha256 == hash_snapshot(SRC["id"], "pdf", cfg.snapshot_dir)

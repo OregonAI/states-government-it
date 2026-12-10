@@ -10,6 +10,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
+from corpus_toolkit.repo import hash_snapshot
 from corpus_toolkit.sources.snapshots import record_snapshot
 
 from src.ingest_common import ROOT, _LIGATURES
@@ -344,16 +345,22 @@ def load_ocr_report(config, sid: str) -> dict | None:
     return json.loads(side.read_text(encoding="utf-8")) if side.is_file() else None
 
 
-def write_ocr_snapshot(config, src: dict, raw: bytes, text: str, report: dict):
+def write_ocr_snapshot(config, src: dict, raw: bytes, text: str, report: dict, previous_content_hash: str | None = None):
     """Record the scan, its OCR text (the toolkit writes `<id>.pdf`, `<id>.txt`, both hashes and the drift
-    baseline), then the second engine's text and the report beside them."""
-    snap = record_snapshot(config, src["id"], raw, "pdf", text)
+    baseline), then the second engine's text and the report beside them. `previous_content_hash` is the detector
+    hash of the PDF held before this fetch (`record_snapshot`): a changed PDF is fresh, so its text and report
+    are rewritten; an unchanged one leaves the committed sidecars alone. A report that names another PDF than the
+    one now on disk is rewritten too (a PDF that changed in a way the detector ignores), or `check_ocr` would
+    refuse the pair."""
+    snap = record_snapshot(config, src["id"], raw, "pdf", text, previous_content_hash=previous_content_hash)
     txt, paddle, side = _ocr_paths(config, src["id"])
-    if snap.fresh or not side.is_file():
+    held = load_ocr_report(config, src["id"])
+    if snap.fresh or not side.is_file() or (held or {}).get("pdf_sha256") != report["pdf_sha256"]:
         txt.write_text(text, encoding="utf-8")
         paddle.write_text(report["paddle_text"], encoding="utf-8")
         side.write_text(json.dumps({k: v for k, v in report.items() if k != "paddle_text"},
                                    indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        snap = snap._replace(sha256=hash_snapshot(src["id"], "pdf", config.snapshot_dir))   # of what is left on disk
     return snap
 
 
