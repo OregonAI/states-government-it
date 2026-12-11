@@ -240,7 +240,7 @@ def test_the_manifest_hash_of_real_committed_bytes_reads_as_unchanged(fmt, tmp_p
     for s, raw_path in _committed(fmt):
         raw = raw_path.read_bytes()
         if content_hash(raw, fmt, cfg.volatile_patterns) != s["sha256"]:
-            continue                                     # a baseline not written by an ingest: see the report
+            continue                                     # a baseline that is not the detector hash; tests/test_manifest_baselines.py now fails on those
         try:
             _, text = ing.derive(s, raw)
         except ValueError:                               # a source the ingester refuses; any other error is a bug
