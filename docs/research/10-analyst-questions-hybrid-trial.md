@@ -1,5 +1,7 @@
 # 10 — The 20 analyst questions against four states: keyword and hybrid legs
 
+> **Note (2026-12-13).** The keyword figures in this note are the v1.40 measurement, when the keyword leg required every word. Since corpus-toolkit v1.41.0 the leg also returns documents holding only some of the words, and `_meta/eval/baseline.json` was re-recorded at 57/76 (oregon 18/19, washington 13/19, california 14/20, colorado 12/18). The tables below are kept as the record of the run, not the current rate.
+
 Run 2026-11-12 on branch `eval/analyst-questions` (cut from `main` at bef1e67), issue #3 (Oregon) and issue #8 (the expected-documents check, four pilot states: Oregon, Washington, California, Colorado). Questions: `_meta/eval/questions.yml`, copied from `03-domain-taxonomy.md` section 5. Expected documents: `_meta/eval/expected/<state>.yml`, each document with a verbatim quote that `src/eval_questions.py` re-finds in the committed file. Earlier keyword-only trial for Oregon: `04-oregon-search-trial.md`. Every number below is the output of `src/eval_questions.py` (`--report --json`, and its `run_leg` at other cut-offs); none is typed from memory.
 
 ## Result

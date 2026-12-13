@@ -4,39 +4,51 @@
  "query": "the question text as typed, one jurisdiction at a time",
  "expected_fingerprint": "06064e92271507fbfc2c4360ea30a9429c334a211e1d30d340ef66cb3c825fb1",
  "overall": {
-  "passed": 12,
+  "passed": 57,
   "cells": 76
  },
  "per_state": {
   "california": {
-   "passed": 5,
+   "passed": 14,
    "cells": 20
   },
   "colorado": {
-   "passed": 1,
+   "passed": 12,
    "cells": 18
   },
   "oregon": {
-   "passed": 1,
+   "passed": 18,
    "cells": 19
   },
   "washington": {
-   "passed": 5,
+   "passed": 13,
    "cells": 19
   }
  },
  "cells": {
   "california": {
    "1": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "ca-gov-11545-11548",
+     "ca-sam-4900",
+     "ca-itpl-10-03",
+     "ca-itpl-10-02",
+     "ca-simm-66b"
+    ],
     "expected": [
      "ca-gov-11545-11548"
     ]
    },
    "2": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "ca-sam-4900",
+     "ca-simm-55d",
+     "ca-simm-110",
+     "ca-sam-4800",
+     "ca-tl-17-04"
+    ],
     "expected": [
      "ca-gov-11531-11544",
      "ca-itpl-10-14",
@@ -45,9 +57,13 @@
     ]
    },
    "3": {
-    "passed": false,
+    "passed": true,
     "top": [
-     "ca-sam-4800"
+     "ca-sam-4800",
+     "ca-sam-4900",
+     "ca-sam-5300",
+     "ca-eo-n-6-26",
+     "ca-eo-n-5-26"
     ],
     "expected": [
      "ca-gov-11549-11549-10",
@@ -58,7 +74,11 @@
    "4": {
     "passed": false,
     "top": [
-     "ca-sam-4800"
+     "ca-sam-4800",
+     "ca-simm-5330-h",
+     "ca-simm-19a-1",
+     "ca-simm-25a",
+     "ca-sam-5300"
     ],
     "expected": [
      "ca-gov-11549-11549-10"
@@ -69,7 +89,9 @@
     "top": [
      "ca-simm-19b-1",
      "ca-civ-1798-1798-78",
-     "ca-sam-4900"
+     "ca-sam-4900",
+     "ca-gov-11545-11548",
+     "ca-eo-b-34-15"
     ],
     "expected": [
      "ca-gov-11549-11549-10",
@@ -83,7 +105,9 @@
     "top": [
      "ca-sam-5300",
      "ca-sam-4900",
-     "ca-simm-19a-1"
+     "ca-simm-19a-1",
+     "ca-simm-5315-b",
+     "ca-simm-5360-a"
     ],
     "expected": [
      "ca-sam-5300",
@@ -93,7 +117,13 @@
    },
    "7": {
     "passed": false,
-    "top": [],
+    "top": [
+     "ca-simm-22a",
+     "ca-sam-4800",
+     "ca-simm-18b",
+     "ca-tl-15-01",
+     "ca-itpl-10-16"
+    ],
     "expected": [
      "ca-tl-23-03",
      "ca-sam-4900",
@@ -102,7 +132,13 @@
    },
    "8": {
     "passed": false,
-    "top": [],
+    "top": [
+     "ca-simm-19e-1",
+     "ca-simm-19f-1",
+     "ca-sam-4800",
+     "ca-gov-8592-30-8592-50",
+     "ca-gov-11545-11548"
+    ],
     "expected": [
      "ca-gov-11531-11544"
     ]
@@ -124,7 +160,11 @@
    "10": {
     "passed": true,
     "top": [
-     "ca-sam-4900"
+     "ca-sam-4900",
+     "ca-tl-24-01",
+     "ca-eo-n-12-23",
+     "ca-tl-25-01",
+     "ca-genai-guidelines"
     ],
     "expected": [
      "ca-sam-4900",
@@ -156,8 +196,14 @@
     ]
    },
    "12": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "ca-simm-150",
+     "ca-gov-11549-63-11549-66",
+     "ca-simm-5305-f",
+     "ca-tl-25-01",
+     "ca-eo-n-5-26"
+    ],
     "expected": [
      "ca-gov-11549-63-11549-66",
      "ca-sam-4800",
@@ -166,8 +212,14 @@
     ]
    },
    "13": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "ca-simm-58c",
+     "ca-gov-8586-5",
+     "ca-eo-n-6-26",
+     "ca-tl-25-01",
+     "ca-genai-guidelines"
+    ],
     "expected": [
      "ca-gov-11549-63-11549-66",
      "ca-sam-4900",
@@ -181,7 +233,9 @@
     "top": [
      "ca-sam-4900",
      "ca-sam-4800",
-     "ca-gov-11545-11548"
+     "ca-gov-11545-11548",
+     "ca-eo-n-5-26",
+     "ca-genai-guidelines"
     ],
     "expected": [
      "ca-gov-11549-63-11549-66",
@@ -192,7 +246,13 @@
    },
    "15": {
     "passed": false,
-    "top": [],
+    "top": [
+     "ca-itpl-10-10",
+     "ca-simm-30",
+     "ca-simm-180",
+     "ca-gov-11545-11548",
+     "ca-sam-4800"
+    ],
     "expected": [
      "ca-sam-4900",
      "ca-genai-guidelines",
@@ -202,8 +262,14 @@
     ]
    },
    "16": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "ca-simm-150",
+     "ca-simm-5305-f",
+     "ca-eo-n-5-26",
+     "ca-genai-guidelines",
+     "ca-gov-11549-63-11549-66"
+    ],
     "expected": [
      "ca-gov-11549-63-11549-66",
      "ca-sam-4900",
@@ -229,10 +295,13 @@
     ]
    },
    "18": {
-    "passed": false,
+    "passed": true,
     "top": [
      "ca-simm-19a-1",
-     "ca-sam-4800"
+     "ca-sam-4800",
+     "ca-itpl-10-14",
+     "ca-tl-12-10",
+     "ca-simm-5325-a"
     ],
     "expected": [
      "ca-sam-5300",
@@ -243,8 +312,14 @@
     ]
    },
    "19": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "ca-ccr-2-div-7-ch-15",
+     "ca-simm-19f-1",
+     "ca-gov-12168-7",
+     "ca-gov-11549-11549-10",
+     "ca-gov-8592-30-8592-50"
+    ],
     "expected": [
      "ca-gov-8586-5",
      "ca-gov-11549-11549-10",
@@ -255,8 +330,14 @@
     ]
    },
    "20": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "ca-sam-4900",
+     "ca-tl-25-01",
+     "ca-simm-130",
+     "ca-sam-4800",
+     "ca-simm-19e-1"
+    ],
     "expected": [
      "ca-sam-4900"
     ]
@@ -264,15 +345,27 @@
   },
   "colorado": {
    "1": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "co-ccr-8-1501-5",
+     "co-crs-24-37-5",
+     "co-oit-ts-app-011",
+     "co-ccr-8-1501-11",
+     "co-oit-delegation-of-authority-procedure"
+    ],
     "expected": [
      "co-crs-24-37-5"
     ]
    },
    "2": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "co-oit-ts-dat-001",
+     "co-ccr-8-1501-12",
+     "co-oit-genai-policy",
+     "co-crs-24-37-5",
+     "co-oit-cisp-003"
+    ],
     "expected": [
      "co-crs-24-37-5",
      "co-ccr-8-1501-7",
@@ -281,8 +374,14 @@
     ]
    },
    "3": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "co-oit-delegation-of-authority-procedure",
+     "co-crs-24-37-5",
+     "co-oit-delegation-of-authority-policy",
+     "co-oit-real-time-billing-dispute-procedure",
+     "co-oit-ts-ciso-004"
+    ],
     "expected": [
      "co-crs-24-37-5",
      "co-ccr-8-1501-5"
@@ -290,14 +389,26 @@
    },
    "4": {
     "passed": false,
-    "top": [],
+    "top": [
+     "co-oit-cisp-002",
+     "co-oit-cisp-004",
+     "co-oit-ts-dbs-005",
+     "co-oit-cisp-001",
+     "co-oit-ts-ciso-004"
+    ],
     "expected": [
      "co-crs-24-37-5"
     ]
    },
    "5": {
     "passed": false,
-    "top": [],
+    "top": [
+     "co-oit-cisp-004",
+     "co-oit-ts-ciso-012",
+     "co-ccr-8-1501-7",
+     "co-oit-ts-ciso-002",
+     "co-oit-ts-ciso-003"
+    ],
     "expected": [
      "co-crs-24-73",
      "co-crs-24-74",
@@ -307,7 +418,13 @@
    },
    "6": {
     "passed": false,
-    "top": [],
+    "top": [
+     "co-oit-ts-app-005",
+     "co-oit-ts-ciso-002",
+     "co-ccr-8-1501-12",
+     "co-oit-ts-dbs-009",
+     "co-oit-change-management-policy"
+    ],
     "expected": [
      "co-crs-24-37-5",
      "co-oit-cisp-002",
@@ -318,15 +435,27 @@
    },
    "7": {
     "passed": false,
-    "top": [],
+    "top": [
+     "co-ccr-8-1501-12",
+     "co-oit-ts-dbs-014",
+     "co-ccr-8-1501-7",
+     "co-oit-ts-inf-009",
+     "co-oit-ts-dbs-008"
+    ],
     "expected": [
      "co-crs-24-37-5",
      "co-oit-cisp-003"
     ]
    },
    "8": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "co-crs-24-37-5",
+     "co-crs-24-33-5-pt19",
+     "co-ccr-8-1501-12",
+     "co-oit-delegation-of-authority-procedure",
+     "co-crs-24-74"
+    ],
     "expected": [
      "co-crs-24-37-5",
      "co-oit-real-time-billing-dispute-policy"
@@ -337,38 +466,64 @@
     "top": [
      "co-ccr-8-1501-11",
      "co-ccr-8-1501-7",
-     "co-crs-24-37-5"
+     "co-crs-24-37-5",
+     "co-crs-24-85",
+     "co-oit-ts-inf-011"
     ],
     "expected": [
      "co-crs-24-37-5"
     ]
    },
    "11": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "co-crs-2-3-pt17",
+     "co-oit-genai-policy",
+     "co-oit-delegation-of-authority-procedure",
+     "co-oit-ts-dat-001",
+     "co-oit-ts-inf-008"
+    ],
     "expected": [
      "co-oit-genai-policy"
     ]
    },
    "12": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "co-oit-genai-policy",
+     "co-crs-2-3-pt17",
+     "co-crs-24-37-7",
+     "co-oit-ts-ciso-002",
+     "co-crs-24-71-3-117"
+    ],
     "expected": [
      "co-crs-2-3-pt17",
      "co-oit-genai-policy"
     ]
    },
    "13": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "co-crs-2-3-pt17",
+     "co-oit-genai-policy",
+     "co-crs-24-33-5-pt19",
+     "co-crs-24-37-5",
+     "co-crs-24-37-7"
+    ],
     "expected": [
      "co-oit-genai-policy",
      "co-crs-2-3-pt17"
     ]
    },
    "14": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "co-oit-genai-policy",
+     "co-ccr-8-1501-11",
+     "co-crs-24-37-5",
+     "co-crs-2-3-pt17",
+     "co-oit-delegation-of-authority-procedure"
+    ],
     "expected": [
      "co-oit-genai-policy",
      "co-crs-2-3-pt17"
@@ -376,21 +531,39 @@
    },
    "15": {
     "passed": false,
-    "top": [],
+    "top": [
+     "co-crs-24-37-7",
+     "co-crs-24-37-5",
+     "co-ccr-8-1501-11",
+     "co-oit-ts-dbs-006",
+     "co-oit-ts-dbs-007"
+    ],
     "expected": [
      "co-oit-genai-policy"
     ]
    },
    "16": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "co-oit-genai-policy",
+     "co-oit-ts-dat-001",
+     "co-crs-2-3-pt17",
+     "co-oit-delegation-of-authority-procedure",
+     "co-oit-real-time-billing-dispute-procedure"
+    ],
     "expected": [
      "co-oit-genai-policy"
     ]
    },
    "17": {
     "passed": false,
-    "top": [],
+    "top": [
+     "co-oit-cisp-002",
+     "co-oit-ts-ciso-002",
+     "co-oit-ts-ciso-012",
+     "co-oit-ts-inf-015",
+     "co-oit-ts-app-009"
+    ],
     "expected": [
      "co-crs-24-85",
      "co-oit-ts-oea-001",
@@ -398,8 +571,14 @@
     ]
    },
    "18": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "co-oit-ts-dbs-013",
+     "co-oit-ts-app-009",
+     "co-oit-cisp-004",
+     "co-oit-ts-inf-015",
+     "co-ccr-8-1501-5"
+    ],
     "expected": [
      "co-ccr-8-1501-5",
      "co-crs-24-37-5",
@@ -408,8 +587,14 @@
     ]
    },
    "19": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "co-crs-24-33-5-pt19",
+     "co-crs-24-37-7",
+     "co-oit-ts-ciso-007",
+     "co-oit-ts-inf-012",
+     "co-crs-24-74"
+    ],
     "expected": [
      "co-crs-24-33-5-pt19",
      "co-crs-24-33-5-pt19",
@@ -421,14 +606,26 @@
   "oregon": {
    "1": {
     "passed": false,
-    "top": [],
+    "top": [
+     "or-das-107-004-180-pr",
+     "or-das-107-004-052-pr",
+     "or-das-107-004-052",
+     "or-das-107-004-010",
+     "or-das-107-004-180"
+    ],
     "expected": [
      "or-ors-276a"
     ]
    },
    "2": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-das-107-004-052",
+     "or-eis-ai-attachment-a",
+     "or-eis-memo-20241028-css-directive",
+     "or-das-107-004-130-pr",
+     "or-das-107-004-010"
+    ],
     "expected": [
      "or-ors-276a",
      "or-eis-memo-20220812-cloud",
@@ -439,8 +636,14 @@
     ]
    },
    "3": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-oar-128-30",
+     "or-ors-276a",
+     "or-das-107-004-052",
+     "or-das-107-004-150",
+     "or-eis-it-control-standards"
+    ],
     "expected": [
      "or-oar-128-30",
      "or-ors-276a",
@@ -449,8 +652,14 @@
     ]
    },
    "4": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-ors-276a",
+     "or-das-107-004-052",
+     "or-das-107-004-180-pr",
+     "or-oar-128-40",
+     "or-das-107-004-180"
+    ],
     "expected": [
      "or-ors-276a",
      "or-oar-128-30",
@@ -458,8 +667,14 @@
     ]
    },
    "5": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-ors-276a",
+     "or-oar-128-20",
+     "or-eis-privacy-guidance",
+     "or-das-107-004-155",
+     "or-das-107-004-030"
+    ],
     "expected": [
      "or-ors-276a",
      "or-oar-128-30",
@@ -467,9 +682,13 @@
     ]
    },
    "6": {
-    "passed": false,
+    "passed": true,
     "top": [
-     "or-eis-privacy-guidance"
+     "or-eis-privacy-guidance",
+     "or-eis-ai-attachment-b",
+     "or-eis-it-control-standards",
+     "or-oar-128-30",
+     "or-das-107-004-052"
     ],
     "expected": [
      "or-ors-276a",
@@ -482,8 +701,14 @@
     ]
    },
    "7": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-eis-memo-20220812-cloud",
+     "or-das-107-004-150-pr",
+     "or-oar-128-40",
+     "or-das-107-004-150",
+     "or-das-107-004-130"
+    ],
     "expected": [
      "or-das-107-004-150",
      "or-das-107-004-150-pr",
@@ -492,8 +717,14 @@
     ]
    },
    "8": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-eis-memo-20241028-css-directive",
+     "or-ors-276a",
+     "or-das-107-004-180",
+     "or-das-107-004-180-pr",
+     "or-ors-291-034"
+    ],
     "expected": [
      "or-ors-276a"
     ]
@@ -513,16 +744,28 @@
     ]
    },
    "10": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-eis-ai-attachment-a",
+     "or-das-107-004-190",
+     "or-eis-ai-attachment-b",
+     "or-eis-privacy-guidance",
+     "or-eis-ai-attachment-g"
+    ],
     "expected": [
      "or-das-107-004-190",
      "or-eis-ai-attachment-a"
     ]
    },
    "11": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-eis-ai-attachment-a",
+     "or-eis-ai-attachment-b",
+     "or-ors-276a",
+     "or-eis-ai-attachment-g",
+     "or-das-107-004-190"
+    ],
     "expected": [
      "or-das-107-004-190-pr",
      "or-eis-ai-attachment-b",
@@ -532,8 +775,14 @@
     ]
    },
    "12": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-eis-ai-attachment-a",
+     "or-eo-26-26",
+     "or-eo-23-26",
+     "or-das-107-004-190-pr",
+     "or-das-107-004-190"
+    ],
     "expected": [
      "or-ors-276a",
      "or-oar-128-20",
@@ -543,16 +792,28 @@
     ]
    },
    "13": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-eis-ai-attachment-a",
+     "or-eo-23-26",
+     "or-eo-26-26",
+     "or-ors-276a",
+     "or-eis-ai-attachment-b"
+    ],
     "expected": [
      "or-das-107-004-190",
      "or-eo-23-26"
     ]
    },
    "14": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-eo-23-26",
+     "or-das-107-004-190",
+     "or-eis-ai-attachment-a",
+     "or-eis-ai-attachment-b",
+     "or-eo-26-26"
+    ],
     "expected": [
      "or-das-107-004-190",
      "or-eo-26-26",
@@ -562,8 +823,14 @@
     ]
    },
    "15": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-ors-276a",
+     "or-das-107-004-015-pr",
+     "or-das-107-004-150",
+     "or-das-107-004-110",
+     "or-das-107-004-155-pr"
+    ],
     "expected": [
      "or-eis-ai-attachment-g",
      "or-eo-26-26",
@@ -574,8 +841,14 @@
     ]
    },
    "16": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-eis-ai-attachment-b",
+     "or-eis-ai-attachment-a",
+     "or-das-107-004-052-pr",
+     "or-eo-23-26",
+     "or-eis-privacy-guidance"
+    ],
     "expected": [
      "or-eis-ai-attachment-b",
      "or-eis-ai-attachment-d",
@@ -585,16 +858,28 @@
     ]
    },
    "18": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-eis-it-control-standards",
+     "or-das-107-004-150",
+     "or-das-107-004-120",
+     "or-das-107-004-051",
+     "or-eis-107-004-180-budget-categories"
+    ],
     "expected": [
      "or-das-107-004-150",
      "or-eis-it-control-standards"
     ]
    },
    "19": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-ors-276a",
+     "or-eis-it-control-standards",
+     "or-eo-23-26",
+     "or-oar-128-30",
+     "or-eo-26-26"
+    ],
     "expected": [
      "or-ors-276a",
      "or-oar-128-30",
@@ -602,8 +887,14 @@
     ]
    },
    "20": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "or-eis-ai-attachment-g",
+     "or-das-107-004-150",
+     "or-das-107-004-130",
+     "or-das-107-004-150-pr",
+     "or-das-107-004-015-pr"
+    ],
     "expected": [
      "or-das-107-004-150",
      "or-eis-ai-attachment-g"
@@ -614,15 +905,25 @@
    "1": {
     "passed": true,
     "top": [
-     "wa-rcw-43-105"
+     "wa-rcw-43-105",
+     "wa-pol-01",
+     "wa-eo-00-02",
+     "wa-pol-01-02-s",
+     "wa-pol-01-01-s"
     ],
     "expected": [
      "wa-rcw-43-105"
     ]
    },
    "2": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "wa-rcw-43-105",
+     "wa-ea-01-00-s",
+     "wa-pm-01-01-g",
+     "wa-pm-03",
+     "wa-pm-01-05-s"
+    ],
     "expected": [
      "wa-rcw-43-105",
      "wa-rcw-43-105",
@@ -634,7 +935,11 @@
    "3": {
     "passed": true,
     "top": [
-     "wa-rcw-43-105"
+     "wa-rcw-43-105",
+     "wa-data-02-01-pr",
+     "wa-data-02-07-s",
+     "wa-data-02-03-s",
+     "wa-eo-19-04"
     ],
     "expected": [
      "wa-rcw-43-105",
@@ -644,7 +949,11 @@
    "4": {
     "passed": true,
     "top": [
-     "wa-rcw-43-105"
+     "wa-rcw-43-105",
+     "wa-pm-01-02-s",
+     "wa-pm-01-06-s",
+     "wa-sec-10",
+     "wa-pm-01-05-s"
     ],
     "expected": [
      "wa-rcw-43-105"
@@ -652,7 +961,13 @@
    },
    "5": {
     "passed": false,
-    "top": [],
+    "top": [
+     "wa-rcw-43-386-020",
+     "wa-sec-04-04-s",
+     "wa-user-01",
+     "wa-pm-01-06-s",
+     "wa-eo-19-04"
+    ],
     "expected": [
      "wa-rcw-43-105",
      "wa-sec-01",
@@ -663,8 +978,14 @@
     ]
    },
    "6": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "wa-mgmt-01-01-s",
+     "wa-data-03",
+     "wa-pm-01-03-s",
+     "wa-sec-10",
+     "wa-sec-08"
+    ],
     "expected": [
      "wa-sec-03",
      "wa-sec-10",
@@ -675,8 +996,14 @@
     ]
    },
    "7": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "wa-ea-02-08-s",
+     "wa-ea-02-03-s",
+     "wa-ea-02-01-pr",
+     "wa-ea-02",
+     "wa-sec-11-01-s"
+    ],
     "expected": [
      "wa-rcw-43-105",
      "wa-sec-02",
@@ -685,8 +1012,14 @@
     ]
    },
    "8": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "wa-pm-01-06-s",
+     "wa-ea-02-04-s",
+     "wa-rcw-43-105",
+     "wa-ea-02-09-s",
+     "wa-pm-01-05-s"
+    ],
     "expected": [
      "wa-rcw-43-105",
      "wa-rcw-43-105",
@@ -708,8 +1041,14 @@
     ]
    },
    "10": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "wa-watech-ai-risk-assessments",
+     "wa-watech-genai-procurement-guidelines",
+     "wa-data-04",
+     "wa-watech-genai-deployment-guidelines",
+     "wa-watech-genai-accountability-framework"
+    ],
     "expected": [
      "wa-data-04",
      "wa-watech-ads-procurement-guidance",
@@ -734,8 +1073,14 @@
     ]
    },
    "12": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "wa-data-04",
+     "wa-watech-genai-accountability-framework",
+     "wa-watech-ai-risk-level-guidance",
+     "wa-eo-24-01",
+     "wa-watech-ai-risk-assessments"
+    ],
     "expected": [
      "wa-data-04",
      "wa-eo-24-01",
@@ -745,7 +1090,13 @@
    },
    "13": {
     "passed": false,
-    "top": [],
+    "top": [
+     "wa-data-02-01-pr",
+     "wa-watech-genai-procurement-guidelines",
+     "wa-watech-genai-accountability-framework",
+     "wa-watech-genai-deployment-guidelines",
+     "wa-rcw-43-386-010"
+    ],
     "expected": [
      "wa-data-04",
      "wa-watech-ai-risk-assessments",
@@ -755,7 +1106,11 @@
    "14": {
     "passed": true,
     "top": [
-     "wa-rcw-43-105"
+     "wa-rcw-43-105",
+     "wa-eo-24-01",
+     "wa-watech-genai-accountability-framework",
+     "wa-watech-genai-procurement-guidelines",
+     "wa-data-04"
     ],
     "expected": [
      "wa-eo-24-01",
@@ -765,7 +1120,13 @@
    },
    "15": {
     "passed": false,
-    "top": [],
+    "top": [
+     "wa-sec-13",
+     "wa-sec-08",
+     "wa-rcw-43-105",
+     "wa-data-03",
+     "wa-user-01-01-s"
+    ],
     "expected": [
      "wa-data-04",
      "wa-des-genai-contract-clauses",
@@ -776,8 +1137,14 @@
     ]
    },
    "16": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "wa-watech-ai-risk-assessments",
+     "wa-watech-genai-deployment-guidelines",
+     "wa-watech-genai-procurement-guidelines",
+     "wa-watech-ai-risk-level-guidance",
+     "wa-watech-ads-procurement-guidance"
+    ],
     "expected": [
      "wa-data-04",
      "wa-data-04",
@@ -789,7 +1156,11 @@
    "17": {
     "passed": false,
     "top": [
-     "wa-sec-11-01-g"
+     "wa-sec-11-01-g",
+     "wa-ea-01-03-s",
+     "wa-sec-11-02-s",
+     "wa-sec-06",
+     "wa-pm-01-01-g"
     ],
     "expected": [
      "wa-user-01",
@@ -798,8 +1169,14 @@
     ]
    },
    "18": {
-    "passed": false,
-    "top": [],
+    "passed": true,
+    "top": [
+     "wa-sec-12",
+     "wa-mgmt-01-01-s",
+     "wa-sec-10",
+     "wa-ea-02-11-s",
+     "wa-sec-04-01-s"
+    ],
     "expected": [
      "wa-sec-12",
      "wa-sec-12",
@@ -809,7 +1186,13 @@
    },
    "19": {
     "passed": false,
-    "top": [],
+    "top": [
+     "wa-rcw-43-386-010",
+     "wa-wac-434-662",
+     "wa-ea-02-03-s",
+     "wa-sec-04-04-s",
+     "wa-user-01"
+    ],
     "expected": [
      "wa-rcw-43-105",
      "wa-rcw-43-105",
