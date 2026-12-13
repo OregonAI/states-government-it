@@ -1,5 +1,7 @@
 # 11 — The 20 analyst questions through Vaquill: the outside baseline
 
+> **Note (2026-12-13).** The keyword figures in this note are the v1.40 measurement, when the keyword leg required every word. Since corpus-toolkit v1.41.0 the leg also returns documents holding only some of the words, and `_meta/eval/baseline.json` was re-recorded at 57/76 (oregon 18/19, washington 13/19, california 14/20, colorado 12/18). The tables below are kept as the record of the run, not the current rate. The per-cell `keyword_top5` field in `_meta/eval/vaquill-baseline.json` is likewise the v1.40 value (it sums to 12 passes, against 57 in `baseline.json`); it cannot be rebuilt offline because the raw Vaquill responses are not committed.
+
 Run 2026-11-12 (the balance calls bracketing the run are stamped 21:19 and 21:27 UTC) on branch `research/vaquill-baseline`, cut from `eval/analyst-questions` (the unmerged branch that holds `_meta/eval/`, `src/eval_questions.py` and `10-analyst-questions-hybrid-trial.md`). Issue #9; `docs/spec.md` "Done" item 2. Vaquill is the closest existing product (`01-prior-art.md`: hosted MCP server `mcp.vaquill.ai`, hybrid semantic and keyword search over state codes and regulations). Every number below is output of `src/vaquill_baseline.py` run over the saved raw responses (`--raw DIR --write --tables`); none is typed from memory. The scorer's explicit citation-to-document mapping is `RULES` in that file, tested in `tests/test_vaquill_baseline.py`.
 
 ## What was run
