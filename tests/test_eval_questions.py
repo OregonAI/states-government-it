@@ -247,7 +247,7 @@ def test_check_fails_on_a_missing_question(repo):
 
 def test_check_fails_on_a_regressed_cell(repo):
     write_baseline(repo)
-    # the document still holds the quote (so validation passes) but no longer matches the query
+    # the document still holds the quote (so validation passes) but now holds only some of the query's words
     # under the keyword leg's all-words-first order, five documents holding every query word now
     # fill the top and push or-a (which lacks "Governor") below the cutoff
     write_doc(repo, "oregon", "or-a", "Officials appoint the State Chief Information Officer.")

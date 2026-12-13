@@ -1,5 +1,7 @@
 # 04 — Oregon search trial against the 20 analyst questions
 
+> **Note (2026-12-13).** This is a dated run record from 2026-11-10. The keyword search it describes (all terms must match, no fallback, so long questions return nothing) is the corpus-toolkit v1.40 behaviour. Since v1.41.0 the keyword leg lists all-word matches first and then extends with documents holding every non-function word, then some of them. The findings below are kept as the record of that run.
+
 Run 2026-11-10 against the 43 Oregon documents committed on branch `night/pilot-states` (issue #3). Questions: `03-domain-taxonomy.md` section 5.
 
 ## Read this first: the trial was KEYWORD-ONLY

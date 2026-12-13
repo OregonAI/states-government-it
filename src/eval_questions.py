@@ -19,8 +19,9 @@ jurisdiction. The cell PASSES when an expected document is among the first CUTOF
 
 LEGS (c). `keyword` is the toolkit's BM25 leg alone. Since corpus-toolkit v1.41.0 documents holding every
 word come first, and when they do not fill the limit the list is extended with documents holding every
-non-function word, then some of them, so a long question usually returns something. `hybrid` fuses BM25 with the semantic index (_meta/embeddings) and
-needs the embedder to load (torch); it is never part of the gate.
+non-function word, then some of them, so a long question usually returns something. `hybrid` fuses BM25
+with the semantic index (_meta/embeddings) and needs the embedder to load (torch); it is never part of
+the gate.
 
 THE GATE fails when an expected file is invalid, when the baseline is out of date with the questions or
 the expected document ids, or when a cell that passes in `_meta/eval/baseline.json` no longer passes.
