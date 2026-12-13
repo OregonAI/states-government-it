@@ -94,6 +94,12 @@ non-authoritative mirror and says so.
   - `search` filters on jurisdiction and tag;
   - `compare` and `coverage` tools;
   - stub documents as a recognised content mode, if the schema does not already allow it.
+- **Search index:** built in the image build, not by hand. The Dockerfile's first stage
+  fetches the static model `minishlab/potion-retrieval-32M` at a pinned commit (checked against
+  `_meta/semantic-model.manifest.json`), embeds the documents the image holds, and the final
+  stage copies only the index to `/embeddings`. Queries are encoded at run time by the shared
+  encoder (`CORPUS_SEMANTIC_ENCODER_URL`), so the serving image holds neither the model nor
+  `model2vec`. The model is named under `plugins:` in `_meta/corpus.yml`. Issue #83.
 - **Hosting:** one service on the existing deploy box at
   `oregonai.morficflux.com/<id>/mcp`. Not added to corpus-gateway until the pilot passes
   its test.

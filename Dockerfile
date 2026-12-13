@@ -17,12 +17,32 @@
 # reads no snapshot.
 # `.dockerignore` keeps the 713 MB of raw sources (_meta/snapshots) out of the image, and
 # its header records why that is safe (read from the toolkit's mcp code, and exercised by
-# tests/test_image.py). The semantic-search vectors are bind-mounted by platform-deploy at
-# /repo/_meta/embeddings and are not part of the image either.
+# tests/test_image.py). The semantic-search index is built by the first stage below and lives
+# at /embeddings; nothing is mounted and no file is built by hand.
 #
 # BUILD FROM A SHALLOW CLONE, not a working tree that has run an ingest: `COPY . .` does not
 # consult .gitignore, and .dockerignore is the only thing standing between a working tree and
 # the snapshot directory.
+#
+# STAGE 1: the semantic index (corpus-toolkit#256). Only /embeddings leaves this stage: not the
+# model (/model, about 131 MB), not model2vec, not /repo. Queries are encoded at run time by the
+# shared encoder named by CORPUS_SEMANTIC_ENCODER_URL.
+FROM python:3.12-slim AS embeddings
+RUN apt-get update && apt-get install -y --no-install-recommends git && \
+    rm -rf /var/lib/apt/lists/*
+WORKDIR /repo
+# The toolkit ref is read from requirements.txt, the one place the version is written, so the
+# automated pin PR moves both stages; the Dockerfile names no version (tests/test_image_embeddings.py).
+COPY requirements.txt .
+RUN ref="$(sed -n 's/^corpus-toolkit\[[^]]*\] @ //p' requirements.txt)" && \
+    pip install --no-cache-dir "corpus-toolkit[semantic-build] @ ${ref}"
+# The fetch needs only corpus.yml and the manifest, so it is cached until one of them changes.
+COPY _meta/corpus.yml _meta/semantic-model.manifest.json _meta/
+RUN corpus-fetch-semantic-model --dest /model
+COPY . .
+RUN corpus-build-semantic-index --config _meta/corpus.yml --model-path /model --out /embeddings
+
+# STAGE 2: the corpus image.
 FROM python:3.12-slim
 RUN apt-get update && apt-get install -y --no-install-recommends git && \
     rm -rf /var/lib/apt/lists/*
@@ -33,6 +53,8 @@ WORKDIR /repo
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
+COPY --from=embeddings /embeddings /embeddings
+ENV CORPUS_EMBEDDINGS_DIR=/embeddings CORPUS_SEMANTIC_DIR=/embeddings
 # Pre-build the FTS index so the first request is instant (2,259 documents: about 3 seconds,
 # measured), and fail the BUILD if content is
 # missing rather than shipping an image that starts fine and answers nothing.

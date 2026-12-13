@@ -1,0 +1,3 @@
+type: Added
+
+The semantic search index is built in the image build, with the static CPU model `minishlab/potion-retrieval-32M` pinned by commit and checked against `_meta/semantic-model.manifest.json`, instead of a GPU-built index mounted from the host (corpus-toolkit#256, #83). The Dockerfile gains a first stage that fetches the model and builds the index; the final image copies only `/embeddings` and holds neither the model nor `model2vec`; queries go to the shared encoder named by `CORPUS_SEMANTIC_ENCODER_URL`. The toolkit pin moves to v1.41.0, and the build stage reads its ref from `requirements.txt`, so there is still one pin site. No document changed.
