@@ -167,7 +167,7 @@ def test_cells_exist_only_where_documents_are_expected(repo):
 def test_a_query_that_finds_nothing_is_a_fail_with_an_empty_top(repo):
     q = repo / "_meta" / "eval" / "questions.yml"
     d = yaml.safe_load(q.read_text())
-    d["questions"][0]["text"] = "Governor appoint the Chief Technology Officer for aliens"
+    d["questions"][0]["text"] = "zzzz qqqq unmatched aliens"
     q.write_text(yaml.safe_dump(d))
     cell = ev.run_leg(repo, "keyword", cutoff=5)["cells"]["oregon"]["1"]
     assert cell["passed"] is False and cell["top"] == []
@@ -248,7 +248,11 @@ def test_check_fails_on_a_missing_question(repo):
 def test_check_fails_on_a_regressed_cell(repo):
     write_baseline(repo)
     # the document still holds the quote (so validation passes) but no longer matches the query
+    # under the keyword leg's all-words-first order, five documents holding every query word now
+    # fill the top and push or-a (which lacks "Governor") below the cutoff
     write_doc(repo, "oregon", "or-a", "Officials appoint the State Chief Information Officer.")
+    for i in range(5):
+        write_doc(repo, "oregon", f"or-full{i}", "The Governor will appoint the State Chief Information Officer.")
     errs = ev.check(repo)[0]
     assert any("regress" in e and "oregon" in e and "question 1" in e for e in errs)
 
