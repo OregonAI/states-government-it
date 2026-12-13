@@ -80,7 +80,7 @@ def test_dockerignore_drops_the_heavy_inputs_the_server_never_opens():
     patterns = dockerignore_patterns()
     assert excluded("_meta/snapshots/x.pdf", patterns), "raw snapshots must stay out of the image"
     assert excluded("_meta/.cache/fts.db", patterns), "a host-built index has the wrong cache key"
-    assert excluded("_meta/embeddings/vectors.i8.npy", patterns), "vectors are bind-mounted"
+    assert excluded("_meta/embeddings/vectors.i8.npy", patterns), "the index is built in the image, never copied from the host"
 
 
 def test_dockerignore_keeps_git_and_the_content():
@@ -92,9 +92,9 @@ def test_dockerignore_keeps_git_and_the_content():
 
 
 def test_embeddings_mount_does_not_dirty_the_tree():
-    """The platform bind-mounts the vectors at _meta/embeddings. If git does not ignore that
-    path, populating it changes `git status --porcelain`, so the FTS cache key differs from the
-    one stamped at build and the index is rebuilt on the first request."""
+    """A local index at _meta/embeddings (the eval script reads it) must stay out of
+    `git status --porcelain`, or the FTS cache key differs from the one stamped at build and the
+    index is rebuilt on the first request."""
     ignored = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
     assert "_meta/embeddings/" in [ln.strip() for ln in ignored]
 
@@ -126,8 +126,8 @@ def test_server_answers_from_the_image_context_alone(image_tree):
 
 
 def test_semantic_search_is_switched_on():
-    """platform-deploy mounts the vectors and its healthcheck asserts the artifact is there, but
-    the server reads them only if corpus.yml names the shared semantic module. Without the line
-    the mount is dead weight: search stays keyword-only and nothing says so."""
+    """The image carries the vectors built at image-build time, but the server reads them only if
+    corpus.yml names the shared semantic module. Without the line the index is dead weight:
+    search stays keyword-only and nothing says so."""
     cfg = config_mod.load(ROOT / "_meta" / "corpus.yml")
     assert cfg.semantic_search_module == "corpus_toolkit.semantic.search"

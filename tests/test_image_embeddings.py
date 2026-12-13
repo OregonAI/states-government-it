@@ -11,6 +11,7 @@ catch: anything docker itself does; the real build is proved by hand (see the PR
 """
 import json
 import re
+import subprocess
 from pathlib import Path
 
 import yaml
@@ -112,17 +113,11 @@ def test_the_build_stage_installs_the_toolkit_from_requirements_txt_not_a_second
 
 def test_the_build_stage_install_line_extracts_the_ref_requirements_txt_holds(tmp_path):
     """Run the shell fragment the Dockerfile uses against the real requirements.txt."""
-    import subprocess
     install = next(l for l in stages()[0]["lines"] if "semantic-build" in l and "pip install" in l)
     # replace pip with echo so the resulting requirement is printed, not installed
     probe = install.removeprefix("RUN ").replace("pip install --no-cache-dir", "echo")
-    shutil_copy = tmp_path / "requirements.txt"
-    shutil_copy.write_text((ROOT / "requirements.txt").read_text(encoding="utf-8"), encoding="utf-8")
+    req_copy = tmp_path / "requirements.txt"
+    req_copy.write_text((ROOT / "requirements.txt").read_text(encoding="utf-8"), encoding="utf-8")
     out = subprocess.run(["bash", "-c", probe], cwd=tmp_path, capture_output=True, text=True, check=True).stdout.strip()
-    ref = re.search(r"^corpus-toolkit\[[^\]]*\] @ (\S+)$", shutil_copy.read_text(encoding="utf-8"), re.M).group(1)
+    ref = re.search(r"^corpus-toolkit\[[^\]]*\] @ (\S+)$", req_copy.read_text(encoding="utf-8"), re.M).group(1)
     assert out == f"corpus-toolkit[semantic-build] @ {ref}", out
-
-
-def test_gitignore_still_keeps_a_local_index_out_of_git_status():
-    ignored = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
-    assert "_meta/embeddings/" in [ln.strip() for ln in ignored]
