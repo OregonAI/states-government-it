@@ -11,22 +11,28 @@ cites its official source. The states held are the files in `_meta/sources/` (li
 
 ## Workflow
 
-Seed list approved by the owner → ingest → `scripts/gates.sh` green → PR → owner review.
-Branch off `main`, one PR per issue, rebase to update (the org squash-merges). The owner
-merges.
+Seed list proposed → ingest (only what the list names) → `scripts/gates.sh` green → PR → owner review.
+Branch off `main`, one PR per issue (a PR may hold up to five state tickets, below), rebase to update (the org squash-merges). The owner
+merges, and the merge is the approval.
 
-**One state = one PR of new files:** `_meta/sources/<state>.yml`, `src/states/<state>.py`,
-`tests/<state>/`, `tests/fixtures/<state>/`, the documents and snapshots, `changelog.d/<state>-*.md`.
+**A PR holds one state, or up to five (owner ruling, 2026-12-14).** Each state is one commit of new files:
+`_meta/sources/<state>.yml`, `src/states/<state>.py`, `tests/<state>/`, `tests/fixtures/<state>/`, the
+documents and snapshots, `changelog.d/<state>-*.md`; a final commit regenerates the generated files.
 No shared file is edited. Then run `scripts/regen.sh`: it rebuilds the generated files (`_meta/graph.json`,
 `STATUS.md`, `llms.txt`, `CHANGELOG.md`). Commit them last, and after every rebase run it again: it is the whole
 resolution of a conflict in any of them (`scripts/regen.sh`, `git add -A`, `git rebase --continue`), and git may
 also merge them cleanly into stale content, which `scripts/gates.sh` catches.
 
+A state is done by the check in `docs/playbook-add-a-state.md` section 9 (ruling, 2026-12-14); it includes the
+four "Done when" conditions of issue #13.
+
 ## Hard rules
 
 1. **Source or stop.** Every word of a document comes from the fetched official source.
    When a source is unreachable or unparseable, make the entry a stub and say so.
-2. **The owner approves the seed list before any fetch.** Nothing enters by crawling.
+2. **The owner's merge approves the seed list and its documents together (ruling, 2026-12-14).** An agent may
+   fetch what its proposed seed list names, through `make_fetcher`. Nothing enters by crawling; refusals
+   become stubs.
 3. **This repo holds content, not shared code.** A feature another policy domain would
    need belongs in `OregonAI/corpus-toolkit`. Code here is this domain's ingester and checks.
 4. **Gates are scripts.** `scripts/gates.sh` is the gate. Report its output as it printed,
