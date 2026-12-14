@@ -41,6 +41,8 @@ key reference the single manifest carried before it was split.
 #                           #   california: {code: GOV, path: "3.3.1.8"} or {code: GOV, section: "7405"}
 ```
 
+The header's "Human-approved via PR BEFORE any ingestion" is the rule as it stood; since the owner's ruling of 2026-12-14 the owner's merge approves the seed list and its documents together (CLAUDE.md, Hard rule 2).
+
 **Section-range slice (any state).** Where the official site serves a whole chapter or title per file, a document may be
 the provision, not the chapter: `slice: {section_start, section_end_before}`, both required, non-empty strings, no other key.
 The check accepts it on an entry of any state (not California, which keeps its own shape); the state's `to_text` hook cuts it

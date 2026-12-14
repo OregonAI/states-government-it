@@ -12,7 +12,7 @@ cites its official source. The states held are the files in `_meta/sources/` (li
 ## Workflow
 
 Seed list proposed → ingest (only what the list names) → `scripts/gates.sh` green → PR → owner review.
-Branch off `main`, one PR per issue, rebase to update (the org squash-merges). The owner
+Branch off `main`, one PR per issue (a PR may hold up to five state tickets, below), rebase to update (the org squash-merges). The owner
 merges, and the merge is the approval.
 
 **A PR holds one state, or up to five (owner ruling, 2026-12-14).** Each state is one commit of new files:

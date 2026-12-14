@@ -218,7 +218,7 @@ stub that has one (`src/ingest.py`; `src/check_seed_list.py`). `stub` and `watch
   The body names the conduct incidents (denied requests, a mistaken overwrite, a tamper test that edited snapshots, #57, #59).
 - [ ] **A PR holds one state, or up to five (owner ruling, 2026-12-14): one commit per state plus a final regenerate commit.**
   A group PR is built from the state branches combined on `main`, with the gate run on the combined head and quoted
-  (made before the ruling: #57, 7 states; #59, 12; #60, 12; #61, 4; none of those is a pattern for a new PR). The second of two group PRs conflicts on the four generated files only; rebase
+  (made before the ruling: #57, 7 states; #59, 12; #60, 12; #61, 4; #57, #59 and #60 exceed the cap of five). The second of two group PRs conflicts on the four generated files only; rebase
   and run `scripts/regen.sh` (#60).
 - [ ] **The PR says what merging does.** "Merging this PR approves <state>'s seed list" (#54 on). A merge to `main` starts the
   image build once `ci` passes (#72) and the deployment repo, not this one, carries it to the cluster (#71, #85); the Dockerfile's `MIN_DOCS` floor is 2000 and

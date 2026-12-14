@@ -19,7 +19,7 @@ need passages with citations they can open at the official source.
 
 ## Scope
 
-**States:** the files in `_meta/sources/`, one per state. The owner approves a new state by merging the PR that holds it (the seed-list rule: the seed file is the approval gate). A PR holds one state or up to five (ruling of 2026-12-14, below).
+**States:** the files in `_meta/sources/`, one per state. The owner approves a new state in its own PR (the seed-list rule: the seed file is the approval gate). Amended by the ruling of 2026-12-14 (Decisions, below).
 
 **Inclusion test:** the obligated party is a state government entity or its contractor,
 and the subject is IT, data or AI as a government function.
@@ -53,8 +53,8 @@ breach statutes come in only for their IT-specific or government-applicable prov
 ## Corpus rules
 
 1. **Seed list per state.** Every document enters through a seed list that an agent
-   proposes and the owner approves (by merging, ruling of 2026-12-14, below). Nothing enters by crawling. A seed entry names the
-   instrument, its citation, official URL, instrument type and sub-area tags.
+   proposes and the owner approves. Nothing enters by crawling. A seed entry names the
+   instrument, its citation, official URL, instrument type and sub-area tags. Amended by the ruling of 2026-12-14 (Decisions, below).
 2. **Official sources.** Statutes and rules are fetched from the official state site.
    The Hugging Face bulk datasets (`reglab/statecodes`, `vaquill/open-us-law`) may be
    used to find candidates, never as the text of record.
