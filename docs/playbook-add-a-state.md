@@ -7,7 +7,7 @@ practice and #13 differ, the difference is in the table at the end, for the owne
 
 The rules this repo holds as rules are in `../CLAUDE.md` (Workflow, Hard rules), `../src/CLAUDE.md`,
 `../_meta/CLAUDE.md`, `../.claude/rules/documents.md` and `spec.md` (Corpus rules). This file does not restate them; it
-says in what order they are applied and what the states taught. A step marked **PROPOSAL** is mine, not established
+says in what order they are applied and what the states taught. A step marked **PROPOSAL** is the author's, not established
 practice, and is not a rule until the owner says so.
 
 **Why a file and not the issue.** `docs/CLAUDE.md` says "Work items are GitHub issues, not files here". A procedure that
@@ -86,7 +86,7 @@ A state PR adds these and edits no other file (`../CLAUDE.md` Workflow; layout s
 | State hooks | `src/states/<state>.py`, found by name, no registry, only the hooks the state needs; never imports `src.ingest` or another state (`tests/test_states.py`, #53) |
 | Tests and fixtures | `tests/<state>/`, `tests/fixtures/<state>/`; fixtures cut from real bytes with the page furniture kept (#13 as written; the RCW footer leak) |
 | Documents | `<type>/<state>/<id>.md`, written by the ingester, with their snapshots in `_meta/snapshots/` |
-| Changelog | `changelog.d/<state>-<slug>.md`, first line `type: <Type>` (the types are listed in `CHANGELOG.md`'s header; a wrong type failed a gate in #59 Alaska) |
+| Changelog | `changelog.d/<state>-<slug>.md`, first line `type: <Type>` (the types are listed in `CHANGELOG.md`'s header; an unknown type raises in `src/build_changelog.py`) |
 | Research note, if any | `docs/research/<state>-<slug>.md`, unnumbered (`docs/CLAUDE.md`) |
 
 - [ ] **`_meta/domain.yml` is not edited.** The states are the files in `_meta/sources/` (#53). Tickets #14 to #51 still say
@@ -147,7 +147,7 @@ stub that has one (`src/ingest.py`; `src/check_seed_list.py`). `stub` and `watch
   alone lacked a text layer and could be read by `ocr: [1]` (#55), Virginia's "no Administrative Code agency has 'Information'
   in its name" (#54), North Carolina's EO 249 reason (#57).
 - [ ] **True reasons the states met:** a host that refuses, challenges or needs sign-in (section 2); a script shell
-  (Texas Administrative Code, South Dakota; #56, #60); a legacy `.doc` nothing reads (Florida's six 60GG chapters, #57);
+  (Texas Administrative Code, South Dakota; #56, #60); a legacy `.doc` nothing reads (Florida's six rule chapters, 60GG-1 to 60GG-5 and 60FF-3, #57);
   a scan the two OCR engines disagree on, or whose figure agreement is under the bar (New York EO 95 at 83%, #55; Idaho's
   manual at 50%, #59); an embedded OCR layer the shared OCR path refuses (North Carolina EO 249 and 276, #57; Iowa, #59);
   a numbered work instruction that answers 404 (17 North Carolina items, #57); a blank form or template (`../.claude/rules/documents.md`).
@@ -168,13 +168,14 @@ stub that has one (`src/ingest.py`; `src/check_seed_list.py`). `stub` and `watch
 - [ ] **State code is `src/states/<state>.py`.** It may import `src.ingest_common`, `src.ingest_docx` and `src.ingest_ocr`;
   `tests/test_states.py` fails any state module that imports `src.ingest` or another state (#53).
 - [ ] **A reader problem that two states share goes to the shared module, not into a private copy.** Cleanup two states need
-  moves to `src/ingest_common.py` (`../src/CLAUDE.md`). Word and OCR reading became shared modules (`ingest_docx`, `ingest_ocr`) in #52; the section-range slice
+  moves to `src/ingest_common.py` (`../src/CLAUDE.md`). Word and OCR reading were built in #52 and split into the shared modules `ingest_docx` and `ingest_ocr` in #53; the section-range slice
   became available to every state in #67.
 - [ ] **A state PR does not edit shared code; the state says what it would like.** The PR bodies list "Shared changes this
   state would like (not made here)": Virginia's executive-order identity check (#54), New York's `slice` key set, keyed
   drift fetches and the 80 to 90% OCR band (#55), Texas's refused Secretary of State page (#56).
   - Shared code did change inside two PRs that also seeded documents: Oklahoma's slice (#65, three files) and the any-state
-    section slice (#67). Both say what changed and why. See the table at the end.
+    section slice (#67), which also edited 20 states' `src/states/*.py` and `tests/test_states.py` although Layout item 7
+    forbids editing another state's files. Both say what changed and why. See the table at the end.
 - [ ] **A shared change is test-first with a fixture cut from bytes already in the repo,** and says which documents' text it
   changes (#80: "No document or data file changes").
 - [ ] **A change in what the toolkit does is a toolkit issue.** `../CLAUDE.md` Hard rule 3; the PR bodies end with "Toolkit
@@ -201,8 +202,8 @@ stub that has one (`src/ingest.py`; `src/check_seed_list.py`). `stub` and `watch
   CODEOWNERS paths, "ingester loads", and the unit tests. It does not run the link check (CI only). Quote the last lines as printed,
   failures included.
   - When the gate prints different document counts on two runs of one tree, say so (#55 reports 424/545 then 470/597 and could not explain it).
-- [ ] **`regen` is the last commit.** `scripts/regen.sh`, `git add -A`, commit (`../CLAUDE.md`; each wave PR is "one commit per state, plus
-  one commit that regenerates the shared files", #59).
+- [ ] **`regen` is the last commit.** `scripts/regen.sh`, `git add -A`, commit (`../CLAUDE.md`; #59: each state is one commit, plus one commit
+  that regenerates the shared files).
 - [ ] **Commit identity and trailers:** repo-local identity; an agent-assisted commit carries an `Assisted-by:` trailer
   (`../CONTRIBUTING.md`, `../CLAUDE.md`).
 
@@ -236,11 +237,13 @@ stub that has one (`src/ingest.py`; `src/check_seed_list.py`). `stub` and `watch
 
 ### PROPOSAL: a "done" check for a state
 
-Not established practice. Every state PR closed its ticket on a green gate, and some states closed thin: Michigan 12 documents,
+Not established practice. #13's "Done when" has four conditions: every seed entry is a document, a stub with a true reason or a
+watch page; every instrument left out is in `left_out:` with its reason; `scripts/gates.sh` prints `ALL GATES PASSED` on a clean
+tree; and the PR body has the listed sections. Every state PR met them, and some states closed thin: Michigan 12 documents,
 Kansas statutes only, New Hampshire 4 statutes, South Dakota 3 documents and 6 stubs (#59, #60), each flagged under "Read these
-first". The proposal is that a state is done when:
+first". The proposal adds to those four. A state is also done when:
 
-1. `ALL GATES PASSED` on the clean tree (as now); and
+1. (the four conditions of #13, as now); and
 2. for each of the seven items in section 4, the seed file holds a document or a `left_out:` or stub entry that says why not; and
 3. every stub's reason names what would lift it (a host to ask, a reader gap with its issue number, an owner decision); and
 4. the ticket's closing comment lists the stubs and open owner decisions, and the owner closes the ticket, not the merge.
@@ -256,8 +259,8 @@ which is the case the check is meant for.
 |---|---|---|
 | "One PR per state"; "Not allowed: one PR covering two states" | Three single-state PRs (Virginia, New York, Texas), then PRs of 7, 12, 12 and 4 states, one commit per state plus one regen commit. `../CLAUDE.md` still says "One state = one PR". Both are in force and disagree | #54, #55, #56; #57, #59, #60, #61 |
 | "The owner approves the seed list by reviewing the PR"; Hard rule 2 "before any fetch" | Documents were fetched and ingested before the PR; "Merging this PR approves" the seed list. The pilot was fetched on a waiver for the overnight run | #12; #54 to #61 |
-| Layout item 7: shared files "not edited by a state PR", shared change in its own PR | Held for the state PRs. Shared code did change in PRs that also seeded documents | #65 (3 files), #67 (`check_seed_list.py`, `states/__init__.py`, `_meta/sources/README.md`), #57 (`ci.yml`) |
-| "Add `<state>` to `states` in `_meta/domain.yml`" (also in each state ticket) | The state list is derived from the seed files; `domain.yml` is not edited. Virginia's build did not, and said so | #53, #54 |
+| Layout item 7: shared files "not edited by a state PR", shared change in its own PR | Held for the state PRs. Shared code did change in PRs that also seeded documents | #65 (3 files), #67 (`check_seed_list.py`, `states/__init__.py`, `_meta/sources/README.md`, `tests/test_states.py`, 20 other states' `src/states/*.py`), #57 (`ci.yml`) |
+| "Add `<state>` to `states` in `_meta/domain.yml`" (in the state tickets #14 to #51; #13 Layout item 7 already says `domain.yml` is not edited by a state PR) | The state list is derived from the seed files; `domain.yml` is not edited. Virginia's build did not, and said so | #53, #54 |
 | Layout is numbered from 2; item 1 is absent | The layout table above is the full list | #13 text |
 | "Regenerate `STATUS.md` in the same commit as any seed-list change" | Wave PRs regenerate in one last commit; the gate checks the final tree, so commits before it are not each green | #57, #59; `../CLAUDE.md` |
 | "One ingester. Extend `src/ingest.py` test-first; do not fork" | One flow in `src/ingest.py`, state hooks in `src/states/<state>.py` (Virginia, Texas, New York, ...) | #53, #54 |
@@ -265,6 +268,6 @@ which is the case the check is meant for.
 | "The repo still pins v1.36.4 and feature-detects the newer Fetcher" | Pin is v1.41.0 (`requirements.txt`); `make_fetcher` still feature-detects `curl_on_challenge` | #58, #84; #58 notes the feature-detect was left |
 | "Blocked by: the recover-missing-content PR and the toolkit release with the curl transport" (all 38 tickets) | Both done: recovery #52 and v1.37.1 pin #58, before the first state PR | #52, #58 |
 | Stop conditions: "Keep going; do not wait for the owner" | Matches. States stubbed and kept going, and listed owner decisions in the PR | #55, #56, #59 |
-| Review: "re-fetch and re-derive at least 12 documents across source types" | Reviewers re-fetched all documents for some states and a sample for others; the counts are stated per state. I found no PR body that states a minimum | #57, #59 |
-| Done: "`ALL GATES PASSED`" only | Met by every PR; thin states closed on it. A fuller check is the PROPOSAL in section 9 | #59, #60 |
-| Waves, parallelism | #13 says "built in parallel and merged one at a time". No issue in this repo that I read (#13, #14 to #51) names a wave size, "waves of three" or a layout refactor. The layout refactor is #53, which preceded the state PRs; the state PRs were made in groups of 3, 7, 12, 12 and 4 | #13, #14 to #51, #53, #54 to #61 |
+| Review: "re-fetch and re-derive at least 12 documents across source types" | Reviewers re-fetched all documents for some states and a sample for others; the counts are stated per state. no PR body read states a minimum | #57, #59 |
+| Done: four conditions (entries resolved, left-out recorded, gate passes on a clean tree, PR body sections) | Met by every PR; thin states closed on them. A fuller check is the PROPOSAL in section 9 | #13, #59, #60 |
+| Waves, parallelism | #13 says "built in parallel and merged one at a time". No issue in this repo read for this playbook (#13, #14 to #51) names a wave size, "waves of three" or a layout refactor. The layout refactor is #53, which preceded the state PRs; the state PRs were made in groups of 3, 7, 12, 12 and 4 | #13, #14 to #51, #53, #54 to #61 |
