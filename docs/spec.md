@@ -19,7 +19,7 @@ need passages with citations they can open at the official source.
 
 ## Scope
 
-**States:** the files in `_meta/sources/`, one per state. The owner approves a new state in its own PR (the seed-list rule: the seed file is the approval gate).
+**States:** the files in `_meta/sources/`, one per state. The owner approves a new state by merging the PR that holds it (the seed-list rule: the seed file is the approval gate). A PR holds one state or up to five (ruling of 2026-12-14, below).
 
 **Inclusion test:** the obligated party is a state government entity or its contractor,
 and the subject is IT, data or AI as a government function.
@@ -53,7 +53,7 @@ breach statutes come in only for their IT-specific or government-applicable prov
 ## Corpus rules
 
 1. **Seed list per state.** Every document enters through a seed list that an agent
-   proposes and the owner approves. Nothing enters by crawling. A seed entry names the
+   proposes and the owner approves (by merging, ruling of 2026-12-14, below). Nothing enters by crawling. A seed entry names the
    instrument, its citation, official URL, instrument type and sub-area tags.
 2. **Official sources.** Statutes and rules are fetched from the official state site.
    The Hugging Face bulk datasets (`reglab/statecodes`, `vaquill/open-us-law`) may be
@@ -127,6 +127,22 @@ Any addition or removal goes through seed-list approval.
 3. Washington, California, Colorado.
 4. Test questions and baseline.
 5. Deploy.
+
+## Decisions
+
+Dated owner decisions are added here; an earlier statement elsewhere in this file is read with the decision that
+amends it.
+
+**2026-12-14, three rulings on how states are added** (`docs/playbook-add-a-state.md` carries the procedure):
+
+- **PR size.** A PR may hold several states: one commit per state plus a final commit that regenerates the generated
+  files, capped at five states. This amends "in its own PR" under Scope, States.
+- **Approval.** The owner's merge is the approval. An agent may fetch what its proposed seed list names, through the
+  repo's fetcher; the merge approves the list and the documents together. This amends Corpus rules 1 as it stood,
+  which read as approval before any fetch. Unchanged: nothing enters by crawling, fetch only through the fetcher,
+  and a refusal becomes a stub.
+- **Done-check.** The playbook's proposed check for a finished state is adopted as the rule (playbook section 9). The
+  four "Done when" conditions of issue #13 remain part of it.
 
 ## Open
 

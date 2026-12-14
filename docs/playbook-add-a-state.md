@@ -3,12 +3,14 @@
 How a state is added to this corpus, as the states that are in it were actually added. It is written to replace the
 procedure text of issue #13 ("Playbook: how to add a state"), which was written on 2026-11-11 after the pilot and has
 not been edited since. Each step can be checked. Each claim about practice cites the PR or issue it comes from; where
-practice and #13 differ, the difference is in the table at the end, for the owner to rule on.
+practice and #13 differ, the difference is in the table at the end. Three of those differences were ruled by the owner on
+2026-12-14 (PR size, approval, the done-check); the table says how.
 
 The rules this repo holds as rules are in `../CLAUDE.md` (Workflow, Hard rules), `../src/CLAUDE.md`,
 `../_meta/CLAUDE.md`, `../.claude/rules/documents.md` and `spec.md` (Corpus rules). This file does not restate them; it
 says in what order they are applied and what the states taught. A step marked **PROPOSAL** is the author's, not established
-practice, and is not a rule until the owner says so.
+practice, and is not a rule until the owner says so. One is left (a 404 is not a withdrawal, section 5); the done-check
+that was a proposal here was adopted as the rule on 2026-12-14 (section 9).
 
 **Why a file and not the issue.** `docs/CLAUDE.md` says "Work items are GitHub issues, not files here". A procedure that
 38 tickets point at (#14 to #51 each say "following the playbook in #13") is not a work item. A file changes in the same
@@ -28,12 +30,13 @@ of them, or finishing a thin one, follows the steps below.
 - [ ] **The state has a ticket** (`Add <State>: seed list and ingest`) holding its leads. The leads come from
   `research/02-source-availability.md` and say "Treat each as a lead to confirm" (#14, #24, #51). A lead is never a
   title, citation or URL to copy.
-- [ ] **The seed list is the owner's to approve.** `../CLAUDE.md` Workflow and Hard rule 2: "The owner approves the seed
-  list before any fetch." `../_meta/CLAUDE.md`: "An entry exists before its document does. Propose entries in a PR; the
-  owner's merge is the approval to fetch."
-  - Practice did not meet this. Every state PR carried the seed list and its documents together and said "Merging this PR
-    approves <state>'s seed list" (#54, #55, #56; #57, #59, #60, #61 for several states each). The pilot says the
-    owner "waived prior approval for the overnight run" (#12). See the table at the end.
+- [ ] **The owner's merge approves the seed list and its documents together (owner ruling, 2026-12-14).** An agent may
+  fetch what its proposed seed list names, through `make_fetcher` (section 2), before the merge. Nothing enters by
+  crawling, and a refusal becomes a stub. This is `../CLAUDE.md` Hard rule 2 and `../_meta/CLAUDE.md`.
+  - Before the ruling the rule read "The owner approves the seed list before any fetch", and practice did not meet it:
+    every state PR carried the seed list and its documents together and said "Merging this PR approves <state>'s seed
+    list" (#54, #55, #56; #57, #59, #60, #61 for several states each). The pilot says the owner "waived prior approval
+    for the overnight run" (#12). See the table at the end.
 - [ ] **A scope ruling from the owner is recorded where it is given, with its date.** The 2026-11-13 decisions on
   sections of non-IT law are in the note of #66 and are acted on in #67, which quotes them (see section 4).
 - [ ] **A key the source needs stays out of the repo.** New York's Open Legislation API needs one; the state module adds it
@@ -187,7 +190,7 @@ stub that has one (`src/ingest.py`; `src/check_seed_list.py`). `stub` and `watch
 ## 7. Build, review, gate
 
 - [ ] **Branch `state/<state>` off `main`, in its own worktree** (#54, #55, #56). One state per branch even when several go
-  in one PR. Rebase to update; the org squash-merges (`../CLAUDE.md`).
+  in one PR; a PR holds at most five states (owner ruling, 2026-12-14). Rebase to update; the org squash-merges (`../CLAUDE.md`).
 - [ ] **Test first** (`../src/CLAUDE.md`). Hooks are built with fixtures cut from real bytes (Virginia 12 tests, Texas 9, #54, #56).
   A check must be able to fail: prove it against a broken input once (`../src/CLAUDE.md`; #81 lists the mutations that fail its test).
 - [ ] **A separate review re-derives the documents.** Opus reviews what Sonnet built; Sonnet fixes. The reviewer re-fetches through
@@ -213,42 +216,44 @@ stub that has one (`src/ingest.py`; `src/check_seed_list.py`). `stub` and `watch
   stubs, watch pages); every stub grouped by reason; every left-out item, with the owner decisions marked; what was verified and
   what was not; time taken and what was hard; text for any toolkit issue; what the state would like changed in shared code.
   The body names the conduct incidents (denied requests, a mistaken overwrite, a tamper test that edited snapshots, #57, #59).
-- [ ] **A group PR is built from the state branches** combined on `main`, with the gate run on the combined head and quoted
-  (#57: 7 states; #59: 12; #60: 12; #61: 4). The second of two group PRs conflicts on the four generated files only; rebase
+- [ ] **A PR holds one state, or up to five (owner ruling, 2026-12-14): one commit per state plus a final regenerate commit.**
+  A group PR is built from the state branches combined on `main`, with the gate run on the combined head and quoted
+  (made before the ruling: #57, 7 states; #59, 12; #60, 12; #61, 4; none of those is a pattern for a new PR). The second of two group PRs conflicts on the four generated files only; rebase
   and run `scripts/regen.sh` (#60).
 - [ ] **The PR says what merging does.** "Merging this PR approves <state>'s seed list" (#54 on). A merge to `main` starts the
   image build once `ci` passes (#72) and the deployment repo, not this one, carries it to the cluster (#71, #85); the Dockerfile's `MIN_DOCS` floor is 2000 and
   changes in the same diff as a deliberate drop in documents (#74).
-- [ ] **Do not close the ticket from the body unless the state is finished.** Every state PR here used `Closes #N` (#54 to #61); see
-  the PROPOSAL in section 9.
+- [ ] **Do not close the ticket from the body.** Every state PR here used `Closes #N` (#54 to #61); under the done-check
+  adopted on 2026-12-14 (section 9, item 4) the owner closes the ticket, not the merge.
 
 ## 9. What is the owner's
 
-- [ ] **Seed-list approval** (the merge, in practice, see the table) and every item marked "owner decision" in a `left_out:` record
+- [ ] **Seed-list approval, which is the merge (owner ruling, 2026-12-14; section 1),** and every item marked "owner decision" in a `left_out:` record
   or a PR body (#54 to #61 each list them).
 - [ ] **The corpus-toolkit pin.** It moves in its own PR: the first by hand (#58, v1.37.1), later ones by the toolkit's
   `propagate-pin` after its release gate (#76, #77, #79, #82, #84; toolkit ADR-0014). A state PR does not move it. When a toolkit release changes
   what the keyword leg returns, the pin PR re-records the eval baseline (#84 re-recorded the baseline, 12/76 to 57/76).
 - [ ] **Toolkit releases and tags**, not this repo's.
-- [ ] **Closing tickets.** All 38 state tickets were closed by their PRs' `Closes` lines.
+- [ ] **Closing tickets.** All 38 state tickets were closed by their PRs' `Closes` lines. Since 2026-12-14 the owner closes
+  the ticket after the closing comment of the done-check (below).
 - [ ] **`last_verified` and `verified_by`,** at review (Hard rule 5).
 - [ ] **Scope that is a decision:** section-level slicing of non-IT law (decided 2026-11-13, #66, #67), forms and templates
   (`spec.md`, Open), what a repo going public must disclose (#54 on Virginia's footer; #12 on a restricted-marked memo).
 
-### PROPOSAL: a "done" check for a state
+### The done-check for a state (adopted by the owner, 2026-12-14)
 
-Not established practice. #13's "Done when" has four conditions: every seed entry is a document, a stub with a true reason or a
+The owner ruled on 2026-12-14 that the check below, which this playbook first proposed, is the rule. #13's "Done when" has four conditions: every seed entry is a document, a stub with a true reason or a
 watch page; every instrument left out is in `left_out:` with its reason; `scripts/gates.sh` prints `ALL GATES PASSED` on a clean
 tree; and the PR body has the listed sections. Every state PR met them, and some states closed thin: Michigan 12 documents,
 Kansas statutes only, New Hampshire 4 statutes, South Dakota 3 documents and 6 stubs (#59, #60), each flagged under "Read these
-first". The proposal adds to those four. A state is also done when:
+first". The rule adds to those four. A state is done when:
 
 1. (the four conditions of #13, as now); and
 2. for each of the seven items in section 4, the seed file holds a document or a `left_out:` or stub entry that says why not; and
 3. every stub's reason names what would lift it (a host to ask, a reader gap with its issue number, an owner decision); and
 4. the ticket's closing comment lists the stubs and open owner decisions, and the owner closes the ticket, not the merge.
 
-Also a **PROPOSAL**: before a document is removed or a source declared gone, read the listing of record, the number, and what the
+Still a **PROPOSAL**, not part of the 2026-12-14 rulings: before a document is removed or a source declared gone, read the listing of record, the number, and what the
 replacement says it supersedes; a 404 alone is not a withdrawal. This repo has removals on stronger grounds (#52 removed two Colorado
 documents because OIT's live pages no longer list them, and its body says their Drive files still download, so withdrawal was not shown),
 which is the case the check is meant for.
@@ -257,8 +262,8 @@ which is the case the check is meant for.
 
 | #13 says | Practice was | Evidence |
 |---|---|---|
-| "One PR per state"; "Not allowed: one PR covering two states" | Three single-state PRs (Virginia, New York, Texas), then PRs of 7, 12, 12 and 4 states, one commit per state plus one regen commit. `../CLAUDE.md` still says "One state = one PR". Both are in force and disagree | #54, #55, #56; #57, #59, #60, #61 |
-| "The owner approves the seed list by reviewing the PR"; Hard rule 2 "before any fetch" | Documents were fetched and ingested before the PR; "Merging this PR approves" the seed list. The pilot was fetched on a waiver for the overnight run | #12; #54 to #61 |
+| "One PR per state"; "Not allowed: one PR covering two states" | Three single-state PRs (Virginia, New York, Texas), then PRs of 7, 12, 12 and 4 states, one commit per state plus one regen commit. **Ruled 2026-12-14:** a PR holds one state or up to five, one commit per state plus a final regenerate commit; `../CLAUDE.md` says so | #54, #55, #56; #57, #59, #60, #61 |
+| "The owner approves the seed list by reviewing the PR"; Hard rule 2 "before any fetch" | Documents were fetched and ingested before the PR; "Merging this PR approves" the seed list. The pilot was fetched on a waiver for the overnight run. **Ruled 2026-12-14:** the owner's merge is the approval; an agent may fetch what its proposed list names, through the repo's fetcher, and the merge approves the list and documents together. Hard rule 2 now says so | #12; #54 to #61 |
 | Layout item 7: shared files "not edited by a state PR", shared change in its own PR | Held for the state PRs. Shared code did change in PRs that also seeded documents | #65 (3 files), #67 (`check_seed_list.py`, `states/__init__.py`, `_meta/sources/README.md`, `tests/test_states.py`, 20 other states' `src/states/*.py`), #57 (`ci.yml`) |
 | "Add `<state>` to `states` in `_meta/domain.yml`" (in the state tickets #14 to #51; #13 Layout item 7 already says `domain.yml` is not edited by a state PR) | The state list is derived from the seed files; `domain.yml` is not edited. Virginia's build did not, and said so | #53, #54 |
 | Layout is numbered from 2; item 1 is absent | The layout table above is the full list | #13 text |
@@ -269,5 +274,5 @@ which is the case the check is meant for.
 | "Blocked by: the recover-missing-content PR and the toolkit release with the curl transport" (all 38 tickets) | Both done: recovery #52 and v1.37.1 pin #58, before the first state PR | #52, #58 |
 | Stop conditions: "Keep going; do not wait for the owner" | Matches. States stubbed and kept going, and listed owner decisions in the PR | #55, #56, #59 |
 | Review: "re-fetch and re-derive at least 12 documents across source types" | Reviewers re-fetched all documents for some states and a sample for others; the counts are stated per state. no PR body read states a minimum | #57, #59 |
-| Done: four conditions (entries resolved, left-out recorded, gate passes on a clean tree, PR body sections) | Met by every PR; thin states closed on them. A fuller check is the PROPOSAL in section 9 | #13, #59, #60 |
+| Done: four conditions (entries resolved, left-out recorded, gate passes on a clean tree, PR body sections) | Met by every PR; thin states closed on them. **Ruled 2026-12-14:** the fuller check in section 9 is the rule, and the four conditions remain part of it | #13, #59, #60 |
 | Waves, parallelism | #13 says "built in parallel and merged one at a time". No issue in this repo read for this playbook (#13, #14 to #51) names a wave size, "waves of three" or a layout refactor. The layout refactor is #53, which preceded the state PRs; the state PRs were made in groups of 3, 7, 12, 12 and 4 | #13, #14 to #51, #53, #54 to #61 |

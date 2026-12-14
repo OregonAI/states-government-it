@@ -15,8 +15,9 @@ every instrument that state holds or is known to have. `corpus.yml` is toolkit c
   and left out, and a left-out line may not begin `id:` or `sha256:` (the toolkit edits those
   lines by regex). Key reference: `sources/README.md`.
 
-- **An entry exists before its document does.** Propose entries in a PR; the owner's
-  merge is the approval to fetch.
+- **An entry exists before its document does.** Propose entries before fetching them. The
+  owner's merge is the approval: an agent may fetch what its proposed list names, through the repo's fetcher,
+  and the merge approves the list and the documents together (ruling, 2026-12-14).
 - **Find every instrument, then list it.** For each state: the CIO enabling statute, the
   cybersecurity statute, rules, executive orders in force, and every item in the CIO
   policy library. An instrument found and left out goes in `left_out:` with the reason.
