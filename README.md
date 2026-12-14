@@ -18,6 +18,7 @@ Status: live. The corpus holds full-text documents for each state in [`_meta/sou
 | Entry point | For |
 |---|---|
 | [docs/spec.md](docs/spec.md) | What is being built and why |
+| [docs/playbook-add-a-state.md](docs/playbook-add-a-state.md) | How a state is added, from what the state PRs did |
 | [_meta/domain.yml](_meta/domain.yml) | Scope and tag vocabulary |
 | [_meta/sources/](_meta/sources) | The seed list: one file per state |
 | [CLAUDE.md](CLAUDE.md) | Rules for agents working here |

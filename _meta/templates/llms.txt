@@ -24,4 +24,5 @@ Documents live at `<type>/<state>/<id>.md` under these folders (a stub carries i
 ## Background
 
 - [docs/spec.md](docs/spec.md): what is being built and what is out of scope
+- [docs/playbook-add-a-state.md](docs/playbook-add-a-state.md): the procedure for adding one state, each step citing the PR it comes from
 - [_meta/sources/](_meta/sources): one seed file per state, listing every instrument held or known, with its official source
