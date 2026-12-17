@@ -117,7 +117,11 @@ jobs:
       # committed text. The second engine, PaddleOCR, is not installed here: its text is committed
       # beside the snapshot (<id>.paddle.txt) and the agreement between the two texts is recomputed
       # from the committed files, so an edited text or a swapped second reading still fails.
-      - run: sudo apt-get update && sudo apt-get install -y poppler-utils ocrmypdf tesseract-ocr tesseract-ocr-eng tesseract-ocr-osd
+      # The runner image also lists Microsoft's package server, which this job does not use; on 2026-12-16
+      # it answered 403 and failed `apt-get update`. Only Ubuntu's own sources are needed here.
+      - run: |
+          grep -rl packages.microsoft.com /etc/apt/sources.list.d | xargs -r sudo rm -f
+          sudo apt-get update && sudo apt-get install -y poppler-utils ocrmypdf tesseract-ocr tesseract-ocr-eng tesseract-ocr-osd
       # pandoc 3.11 from its own release, checksum-pinned, not Ubuntu's 3.1.3: 3.1.3 drops the cover
       # page of nc-it-procurement-manual.docx (21 words), measured 2026-11-11. The other 19 Word
       # files read the same under both.
@@ -143,7 +147,11 @@ jobs:
       # a skipped test here would be a gate that cannot fail.
       # The OCR tests (tests/test_ingest_ocr.py) run tesseract through ocrmypdf on real scans, for the
       # same reason.
-      - run: sudo apt-get update && sudo apt-get install -y poppler-utils ocrmypdf tesseract-ocr tesseract-ocr-eng tesseract-ocr-osd
+      # The runner image also lists Microsoft's package server, which this job does not use; on 2026-12-16
+      # it answered 403 and failed `apt-get update`. Only Ubuntu's own sources are needed here.
+      - run: |
+          grep -rl packages.microsoft.com /etc/apt/sources.list.d | xargs -r sudo rm -f
+          sudo apt-get update && sudo apt-get install -y poppler-utils ocrmypdf tesseract-ocr tesseract-ocr-eng tesseract-ocr-osd
       # pandoc 3.11 from its own release, checksum-pinned, not Ubuntu's 3.1.3: 3.1.3 drops the cover
       # page of nc-it-procurement-manual.docx (21 words), measured 2026-11-11. The other 19 Word
       # files read the same under both.
