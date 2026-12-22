@@ -11,7 +11,7 @@ import pytest
 from src import ingest as ing
 from src import ingest_ocr as ocr
 from src import states
-from src.ingest_common import pdf_to_text
+from src.ingest_common import _LIGATURES, pdf_to_text
 
 FIX = Path(__file__).resolve().parent / "fixtures"
 # Real PDF MaineIT serves: its Cambria draws "f" before "i" with a glyph the font maps to U+FFFD.
@@ -30,6 +30,9 @@ def test_proven_words_are_restored_and_nothing_else_changes():
     text = pdf_to_text(WAIVER, ligature_holes=WAIVER_HOLES)
     assert "Identification Authentication Policy" in text and "5.1.3 Justification:" in text
     assert "\ufffd" not in text
+    # word for word, the rest is what pdftotext itself reads, with each mark written as the "f" the page prints
+    read = subprocess.run(["pdftotext", "-layout", "-", "-"], input=WAIVER, capture_output=True, check=True).stdout
+    assert text.split() == read.decode("utf-8").replace("\ufffd", "f").translate(str.maketrans(_LIGATURES)).split()
 
 
 def test_one_unproven_word_still_refuses_the_pdf():
