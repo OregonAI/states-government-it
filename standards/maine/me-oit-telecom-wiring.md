@@ -12,7 +12,7 @@ issuing_body: Maine Office of Information Technology (MaineIT), Department of Ad
 source_url: https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/WiringSpecs.pdf
 source_format: pdf
 retrieved: '2026-11-12'
-source_sha256: 3662eb708193ac6c79a9e52c642251135e68af35a8271723f3875b9b690f3453
+source_sha256: 5a32e1927d4d4d96ee4a5b258bbe3f1f656885d890e1ca7e66f49181ee322b56
 effective_date: null
 source_version: REVISED JANUARY 2024
 status: current
@@ -2115,94 +2115,23 @@ Vertical Cabling Section(s)
 
                                                      III
 
-                                           APPENDIX
-TYPICAL
-TYPICAL TELECOMMUNICATIONS
-        TELECOMMUNICATIONS MDF/IDF
-                           MDF/IDF (SWITCH
-                                   (SWITCH ROOM)
-                                           ROOM) RACK
-                                                 RACK LAYOUT
-                                                      LAYOUT
-                 FOR EXTRA LARGE
-                 FOR EXTRA LARGE BUILDING
-                                  BUILDING
+APPENDIX
+TYPICAL TELECOMMUNICATIONS MDF/IDF (SWITCH ROOM) RACK LAYOUT
+FOR EXTRA LARGE BUILDING
+[Rack layout drawing on page 53 of the official PDF is not reproduced: its text layer is garbled. See the official PDF at this document's source_url.]
+THREE-RACK LAYOUT (TYP.)
+STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION
+TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
+REV 7.1--01/2024
+III
 
-       1U BLANK PAN EL                       6008 FIB E R SHELF                      1U B LAN K PANEL
-     NARROW WIRE MGR                                                               NARROW WIRE MGR
-
- 48-PORT 5E PATCH PA N EL 1-48                                                4 8 -PO RT 5E PATCH PA N EL 49-96
-                                              WIDE WIRE MGR
-        WIDE WI RE MGR                                                                WI DE WIRE MGR
-                                           NORTEL 470-48 SWITCH
-
-   48 -PORT 5E PATC H PANEL                   WIDE WIRE MGR                     48-PORT 5E PATC H PA N EL
-
-                                           NORTEL 470-48 SWITCH
-        WIDE WI RE MG R                                                               WI DE WIRE MGR
-                                              WI DE WIRE MGR
-   48 -PO RT 5E PATC H PA N EL                                                  48-PORT 5E PATC H PA N EL
-
-        WIDE WIRE MGR                         WIDE WIRE MGR                           WI DE WIRE MGR
-
-                                           NORTEL 470-48 SWITCH
-   48-PORT 5E PATCH PANEL                      •··-    ·. -··                   48-PORT 5E PATC H PANEL
-                                              WIDE WIRE MGR
-        WIDE WIRE MGR                                                                 WI DE WIRE MGR
-                                           NORTEL 470-48 SWITCH
-
-   48-PORT 5E PATCH PA N EL                   WIDE WIRE MGR                     48-PORT 5E PATCH PANEL
-
-                                           NORTEL 470-48 SWITCH
-        WIDE WIRE MGR                                                                 WI DE WIRE MGR
-                                              WI DE WI RE MGR
-
-                                              WI DE WIRE MGR
-
-                                              WIDE WIRE MGR
-
-                                                                                        X-FORMER
-                                            NARROW WIRE MGR
-
-                                                                                        X-FORMER
-
-                                                                                            UPS
-
-                                                                                       2 EBMUNITS
-
-                                 THREE-RACK LAYOUT {TYP.}
-
-            STATE OF MAINE /I OFFICE OF INFORMATION TECHNOLOGY I/ NETWORK SERVICES DIVISION
-                       TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
-                                              REV 7.1--01/2024
-
-                                                    III
-
-                                        APPENDIX
-
-    TYPICAL TELECOMMUNICATIONS LOGICAL CONNECTIVITY DIAGRAM
-
-[ = SERVICE PROVIDER-OWNED                                       [■ = cu sTOMER (STATE)-OWNED
-
-                   I-
-                   0
-                   0
-
-        □
-        □
-       J AC K           K
-                            DATA/VoIP
-
-         -DATAVoIP-
-
-                                   PREMISES (OFFICE BUILDING)
-
-         STATE OF MAINE /I OFFICE OF INFORMATION TECHNOLOGY /I NETWORK SERVICES
-                                                                       SERVICES DIVISION
-                    TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
-                                           REV 7.1-01/2024
-
-                                               IV
+APPENDIX
+TYPICAL TELECOMMUNICATIONS LOGICAL CONNECTIVITY DIAGRAM
+[Connectivity diagram on page 54 of the official PDF is not reproduced: its text layer is garbled. See the official PDF at this document's source_url.]
+STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION
+TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
+REV 7.1-01/2024
+IV
 
 ## Curator notes
 
