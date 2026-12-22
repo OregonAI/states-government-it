@@ -8,6 +8,7 @@ by the shared readers. A chapter file opens `CHAPTER 164`, then the chapter titl
 copyright notice and the sentence "current through <date>"."""
 from __future__ import annotations
 
+import hashlib
 import re
 from html.parser import HTMLParser
 
@@ -102,11 +103,87 @@ def page_to_text(raw: bytes) -> str:
     return "\n".join(parser.lines) + "\n"
 
 
+# ---- MaineIT's short-hooked "f" (issue #89) -----------------------------------------------------
+#
+# Eight MaineIT policy PDFs are Word files saved by Adobe PDF Library. Their Cambria draws the "f" that comes before an
+# "i" or an "l" with a second glyph, whose ToUnicode entry is U+FFFD, so pdftotext writes "Of\ufffdice". Proof that the
+# glyph is "f", read from the eight PDFs themselves:
+#   1. It is the only glyph any of them maps to U+FFFD: code 976 of the embedded Cambria and Cambria-Bold CID fonts and
+#      code 980 of Cambria-Italic (system and services acquisition, pages 3 and 30).
+#   2. Its outline is that font's "f" with a shorter hook: the same advance width (620, 668, 599 units), left edge,
+#      top and foot as the glyph the same font maps to "f"; only the right end of the hook stops sooner (689 for 743,
+#      764 for 806, 875 for 936). Both outlines were drawn side by side and looked at.
+#   3. All 118 distinct damaged words below were cropped from pages rendered with pdftoppm and read one by one: each
+#      prints an "f" at the mark. No mark stands for anything but one "f"; the "i" or "l" after it is in the text layer.
+# The proof is about these files, so the mapping applies to them only (sha256 of the PDF): another file, or another
+# revision of one of these, is refused until its words are proven again.
+LIGATURE_HOLES = {
+    "af\ufffdiliated": "affiliated",
+    "ApplicationDeploymentCerti\ufffdication": "ApplicationDeploymentCertification", "bene\ufffdit": "benefit",
+    "Bene\ufffdits": "Benefits", "Certi\ufffdicate": "Certificate", "certi\ufffdicate": "certificate",
+    "Certi\ufffdication": "Certification", "certi\ufffdication": "certification",
+    "certi\ufffdications": "certifications", "Certi\ufffdied": "Certified", "clari\ufffdication": "clarification",
+    "classi\ufffdication": "classification", "Classi\ufffdication": "Classification",
+    "Classi\ufffdications": "Classifications", "classi\ufffdied": "classified", "con\ufffdidential": "confidential",
+    "Con\ufffdidential": "Confidential", "con\ufffdidentiality": "confidentiality",
+    "Con\ufffdidentiality": "Confidentiality", "con\ufffdigurable": "configurable",
+    "con\ufffdiguration": "configuration", "Con\ufffdiguration": "Configuration",
+    "Con\ufffdigurationManagementPolicy": "ConfigurationManagementPolicy", "con\ufffdigurations": "configurations",
+    "Con\ufffdigurations": "Configurations", "con\ufffdigure": "configure", "con\ufffdigured": "configured",
+    "con\ufffdirmed": "confirmed", "con\ufffdirms": "confirms", "Con\ufffdlict": "Conflict",
+    "con\ufffdlict": "conflict", "con\ufffdlicts": "conflicts",
+    "DataClassi\ufffdicationPolicy": "DataClassificationPolicy", "de\ufffdine": "define", "de\ufffdined": "defined",
+    "de\ufffdines": "defines", "de\ufffdining": "defining", "De\ufffdining": "Defining",
+    "de\ufffdinition": "definition", "De\ufffdinitions": "Definitions", "de\ufffdinitions": "definitions",
+    "ef\ufffdiciency": "efficiency", "ful\ufffdill": "fulfill", "ful\ufffdilling": "fulfilling",
+    "ful\ufffdillment": "fulfillment", "ful\ufffdills": "fulfills", "identi\ufffdiable": "identifiable",
+    "Identi\ufffdiable": "Identifiable", "Identi\ufffdication": "Identification",
+    "identi\ufffdication": "identification", "identi\ufffdied": "identified", "identi\ufffdies": "identifies",
+    "inde\ufffdinite": "indefinite", "justi\ufffdication": "justification", "Justi\ufffdication": "Justification",
+    "Miscon\ufffdigurations": "Misconfigurations", "modi\ufffdication": "modification",
+    "modi\ufffdications": "modifications", "modi\ufffdied": "modified", "noti\ufffdication": "notification",
+    "Noti\ufffdications": "Notifications", "noti\ufffdications": "notifications", "noti\ufffdied": "notified",
+    "noti\ufffdies": "notifies", "Of\ufffdice": "Office", "of\ufffdice": "office", "Of\ufffdicer": "Officer",
+    "of\ufffdicial": "official", "of\ufffdicially": "officially", "of\ufffdicials": "officials",
+    "pro\ufffdile": "profile", "quali\ufffdies": "qualifies", "Reclassi\ufffdication": "Reclassification",
+    "recon\ufffdiguration": "reconfiguration", "re\ufffdlect": "reflect", "signi\ufffdicant": "significant",
+    "signi\ufffdicantly": "significantly", "speci\ufffdic": "specific", "Speci\ufffdic": "Specific",
+    "speci\ufffdically": "specifically", "speci\ufffdication": "specification", "speci\ufffdied": "specified",
+    "suf\ufffdicient": "sufficient", "Traf\ufffdic": "Traffic", "traf\ufffdic": "traffic",
+    "Unclassi\ufffdied": "Unclassified", "veri\ufffdication": "verification", "Veri\ufffdication": "Verification",
+    "veri\ufffdied": "verified", "veri\ufffdies": "verifies", "Work\ufffdlow": "Workflow",
+    "work\ufffdlow": "workflow", "work\ufffdlows": "workflows", "\ufffdiduciary": "fiduciary",
+    "\ufffdield": "field", "\ufffdifteen": "fifteen", "\ufffdile": "file", "\ufffdiles": "files",
+    "\ufffdilter": "filter", "\ufffdiltering": "filtering", "\ufffdinal": "final", "\ufffdinancial": "financial",
+    "\ufffdindings": "findings", "\ufffdines": "fines", "\ufffdinite": "finite", "\ufffdirewall": "firewall",
+    "\ufffdirewalls": "firewalls", "\ufffdirm": "firm", "\ufffdirmware": "firmware", "\ufffdirst": "first",
+    "\ufffdiscal": "fiscal", "\ufffdive": "five", "\ufffdlagged": "flagged", "\ufffdlash": "flash",
+    "\ufffdlaw": "flaw", "\ufffdlaws": "flaws", "\ufffdloppy": "floppy", "\ufffdlow": "flow",
+}
+
+_SHORT_F_PDFS = {      # sha256 of the eight PDFs the proof above was read from
+    "e8579fa80efd12562aaa7b4cbdf67c21aae3894f328a5c9a7ff52fcc54f42ac2",     # me-oit-access-control-users
+    "e4cad4c7fa23537afebba7871ef5c526373b31d820bbe3c0ee7a800d29e76238",     # me-oit-app-deployment-certification
+    "9f4c1bf26542344801354bdda97d814212568ba86f271e946511a839a7da0f30",     # me-oit-genai
+    "7a383688057de220d939198e24608e829ab1194dc44ffca3ce8eb6c11e5690a3",     # me-oit-mobile-application
+    "22eb28024b9b2de9239eb654c825145f8ca9c1f9d59228c00c1a73d46a08b145",     # me-oit-rules-of-behavior
+    "2485dc7fec1907e479e7188dc4bdf82b738dc4a2194fd5d067294e283c21785c",     # me-oit-sa-system-services-acquisition
+    "a4a2ea28c6238e704a2a7d84c80365d8ad8aa639217d306540a541e404f0cd9e",     # me-oit-vulnerability-scanning
+    "11b3affaf204e2614eb273c19e98a9e794f8129c4dce9281997ca5c2d72e9cdf",     # me-oit-waiver
+}
+
+
 # ---- hooks (see src/states/__init__.py) ----------------------------------------
 
 def to_text(raw, fmt, doc_type, slice_, host):
     if fmt == "html" and doc_type in ("policy", "standard", "executive_order"):
         return page_to_text(raw)
+    return None
+
+
+def pdf_repairs(raw):
+    if hashlib.sha256(raw).hexdigest() in _SHORT_F_PDFS:
+        return {"ligature_holes": LIGATURE_HOLES}
     return None
 
 

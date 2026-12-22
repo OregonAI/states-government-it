@@ -8,6 +8,9 @@ hooks it needs. Every hook is optional; a state whose sources are all PDFs and W
         PDF and Word (those are shared). None: the state has no cleanup for this combination.
         Also called for a PDF source that carries a `slice` (a document that is part of a title
         PDF); None there is a refusal.
+    pdf_repairs(raw) -> dict | None
+        For a PDF read by the shared reader whose text layer is damaged: keyword arguments for `pdf_to_text`
+        (`ligature_holes`) carrying what was PROVEN from that very PDF. A PDF with U+FFFD and no repair is refused.
     check_identity(src, text, what_is) -> bool
         True when the state checked that the text is the instrument the seed entry cites (raise
         ValueError when it is not). False: use `default_identity`.
@@ -70,7 +73,8 @@ def to_text(raw: bytes, fmt: str, doc_type: str, jurisdiction: str = "oregon",
                              f"a slice would be ignored and the whole PDF committed")
         return restore_ligature_holes(text)      # a hook that reads the PDF itself is held to the same refusal
     if fmt == "pdf":
-        return pdf_to_text(raw, no_text_pages)
+        h = hook(jurisdiction, "pdf_repairs")
+        return pdf_to_text(raw, no_text_pages, **((h(raw) if h else None) or {}))
     if fmt == "docx":
         return docx_to_text(raw)
     h = hook(jurisdiction, "to_text")

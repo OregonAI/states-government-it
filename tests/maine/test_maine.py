@@ -197,3 +197,32 @@ def test_conversion_notes_describe_the_web_page_reading():
     e = src(doc_type="policy", format="html", citation="c", title="Prohibited Technologies")
     n = ing.conversion_notes(e, "html", html(PROHIBITED, "policy"))
     assert "maine.gov" in n and "numbered" in n and "menus" in n
+
+
+# ---- the short-hooked "f" of MaineIT's Cambria (issue #89) -------------------------------------
+
+SNAPSHOTS = Path(__file__).resolve().parents[2] / "_meta" / "snapshots"
+
+
+@pytest.mark.parametrize("name, printed", [
+    ("waiver", ["Identification Authentication Policy", "5.1.3 Justification:"]),
+    ("access-control-users", ["Office of Information Technology", "Procedure Conflict", "fifteen", "workflows"]),
+    ("app-deployment-certification", ["Office of Information Technology"]),
+    ("genai", ["Office of Information Technology"]),
+    ("mobile-application", ["Office of Information Technology"]),
+    ("rules-of-behavior", ["Traffic Light", "confidential", "firewalls"]),
+    ("sa-system-services-acquisition", ["Certification", "financial services", "firmware",
+                                        "https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/sdlc-policy.pdf"]),
+    ("vulnerability-scanning", ["Misconfigurations", "https://www.first.org/cvss/"]),
+])
+def test_the_eight_policies_read_with_the_words_their_pages_print(name, printed):
+    t = ing.to_text((SNAPSHOTS / f"me-oit-{name}.pdf").read_bytes(), "pdf", "policy", "maine")
+    assert "\ufffd" not in t
+    for words in printed:
+        assert words in t
+
+
+def test_the_proof_holds_only_for_the_files_it_was_read_from():
+    changed = (FIX / "oit-waiver.pdf").read_bytes() + b"\n% another revision\n"
+    with pytest.raises(ValueError, match="U\\+FFFD"):
+        ing.to_text(changed, "pdf", "policy", "maine")
