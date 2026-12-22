@@ -262,3 +262,20 @@ def test_telecom_wiring_drawings_are_a_note_between_their_headings_and_footers()
             "II\n") in t
     assert "Pililr4" not in t and "CENTER TERMINAL" not in t
     assert "TYPICAL TELECOMMUNICATIONS MDF/IDF (SWITCH ROOM) RACK LAYOUT" in t      # page 52 is untouched
+
+
+@pytest.mark.parametrize("sid, says", [
+    *[(f"me-oit-{n}", "is written as the f the page prints") for n in (
+        "access-control-users", "app-deployment-certification", "genai", "mobile-application", "rules-of-behavior",
+        "sa-system-services-acquisition", "vulnerability-scanning", "waiver")],
+    ("me-eo-25-fy-20-21", "two U+FFFD marks on the signature on page 3 were removed"),
+    ("me-oit-telecom-wiring", "drawings on pages 50 and 51 is replaced by a bracketed note"),
+])
+def test_the_conversion_notes_say_what_was_changed(sid, says):
+    src = {"id": sid, "jurisdiction": "maine", "doc_type": "policy"}
+    assert says in ing.conversion_notes(src, "pdf", "text\n")
+
+
+def test_a_maine_pdf_nothing_was_changed_in_says_nothing_of_it():
+    src = {"id": "me-oit-sdlc", "jurisdiction": "maine", "doc_type": "policy"}
+    assert "U+FFFD" not in ing.conversion_notes(src, "pdf", "text\n")

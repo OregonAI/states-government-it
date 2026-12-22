@@ -309,10 +309,25 @@ def source_version(text, doc_type, fmt):
     return None
 
 
+_SHORT_F_IDS = {f"me-oit-{n}" for n in ("access-control-users", "app-deployment-certification", "genai",
+                                        "mobile-application", "rules-of-behavior", "sa-system-services-acquisition",
+                                        "vulnerability-scanning", "waiver")}
+
+
 def extra_notes(src, fmt, text, eff, version):
+    if src["id"] in _SHORT_F_IDS:
+        return (" The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to no "
+                "character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written "
+                "as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered "
+                "pages), not from a dictionary. Nothing else was changed for this.")
+    if src["id"] == "me-oit-telecom-wiring":
+        return (" The text of the wiring drawings on pages 50 and 51 is replaced by a bracketed note: their labels read "
+                "as U+FFFD and fragments. Each page's heading, page number and footer are written once, as the page "
+                "prints them (the text layer holds them twice over).")
     if src["id"] == "me-eo-25-fy-20-21":
         return (" The PDF is a scan (full-page images); the text here is the recognised-text layer the publisher embedded in "
-                "it, taken as is: it was not corrected and was not checked by a person, so it carries recognition errors "
+                "it: two U+FFFD marks on the signature on page 3 were removed, nothing else was corrected and it was not "
+                "checked by a person, so it carries recognition errors "
                 "(for example 'Govermnent' for 'Government', 'Chieflnformation Officer' for 'Chief Information Officer', and "
                 "a stray symbol line) that are not the Governor's words.")
     return ""

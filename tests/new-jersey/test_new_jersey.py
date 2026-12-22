@@ -7,6 +7,7 @@ from pathlib import Path
 
 import pytest
 
+from src import ingest as ing
 from src import states
 
 FX = Path(__file__).parent.parent / "fixtures" / "new-jersey"
@@ -149,3 +150,8 @@ def test_the_contents_keeps_every_title_and_page_number_and_loses_the_damaged_le
     for title, page in entries:
         # the leader is gone (spaces), or is the underscore line that the text layer reads correctly
         assert re.search(rf"{re.escape(title)} ?(?: +|_+ ?){page}(?!\d)", contents), (title, page)
+
+
+def test_the_guides_conversion_notes_say_the_leader_lines_were_removed():
+    src = {"id": "nj-njoit-web-presence-guidelines", "jurisdiction": "new-jersey", "doc_type": "standard"}
+    assert "leader lines of the table of contents on page 5" in ing.conversion_notes(src, "pdf", "text\n")

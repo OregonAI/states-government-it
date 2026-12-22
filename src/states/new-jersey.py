@@ -204,6 +204,10 @@ def source_version(text, doc_type, fmt):
 
 def extra_notes(src, fmt, text, eff, version):
     notes = ""
+    if src["id"] == "nj-njoit-web-presence-guidelines":
+        notes += (" The damaged leader lines of the table of contents on page 5 (a backspace and a run of U+FFFD in "
+                  "the text layer) were replaced by spaces; every title and page number is kept, as are the leader "
+                  "lines that read as underscores.")
     if src["doc_type"] == "executive_order" and eff:
         notes += (" effective_date is the day the Governor signed the order, as its closing paragraph prints it (this Nth "
                   "day of Month, Two Thousand and ...); the order prints no other date and says it takes effect immediately.")
