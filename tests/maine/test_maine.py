@@ -3,6 +3,7 @@ order page, MaineIT's Prohibited Technologies and Digital Signatures pages, the 
 page), the identity of statutes, rules and executive orders, and the dates the MaineIT PDFs print. Everything else
 Maine holds is a Word file or a PDF, which the shared readers handle. Fixtures are the real bytes the sites served
 on 2026-11-12, whole, with page furniture."""
+import hashlib
 from pathlib import Path
 
 import pytest
@@ -245,7 +246,7 @@ def test_telecom_wiring_drawings_are_a_note_between_their_headings_and_footers()
     assert ("APPENDIX\n"
             "TELECOMMUNICATIONS VOICE AND DATA OUTLET WIRING CONFIGURATION\n"
             "EIA/TIA 568B STANDARD\n"
-            "[Wiring diagrams on page 50 of the official PDF are not reproduced: their labels do not read as text. "
+            "[Wiring diagrams on page 50 of the official PDF are not reproduced: their text layer is garbled. "
             "See the official PDF at this document's source_url.]\n"
             "STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION\n"
             "TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS\n"
@@ -254,7 +255,7 @@ def test_telecom_wiring_drawings_are_a_note_between_their_headings_and_footers()
     assert ("APPENDIX\n"
             "TYPICAL BUILDING TELECOMMUNICATIONS MDF/IDF ROOM LAYOUT\n"
             "PLAN VIEW (LARGE BUILDING)\n"
-            "[Room layout drawing on page 51 of the official PDF is not reproduced: its labels do not read as text. "
+            "[Room layout drawing on page 51 of the official PDF is not reproduced: its text layer is garbled. "
             "See the official PDF at this document's source_url.]\n"
             "STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION\n"
             "TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS\n"
@@ -262,6 +263,14 @@ def test_telecom_wiring_drawings_are_a_note_between_their_headings_and_footers()
             "II\n") in t
     assert "Pililr4" not in t and "CENTER TERMINAL" not in t
     assert "TYPICAL TELECOMMUNICATIONS MDF/IDF (SWITCH ROOM) RACK LAYOUT" in t      # page 52 is untouched
+
+
+def test_the_snapshot_each_note_describes_is_the_file_its_repair_was_proven_from():
+    # Notes are chosen by id and repairs by sha256: a revised PDF must fail here until its note is reviewed.
+    repaired = states.modules()["maine"].REPAIRED_PDFS
+    assert len(repaired) == 10
+    for sid, sha in repaired.items():
+        assert hashlib.sha256((SNAPSHOTS / f"{sid}.pdf").read_bytes()).hexdigest() == sha, sid
 
 
 @pytest.mark.parametrize("sid, says", [

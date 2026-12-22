@@ -2031,7 +2031,7 @@ TYPICAL TELECOMMUNICATIONS CONNECTIVITY LOGICAL DIAGRAM                         
 APPENDIX
 TELECOMMUNICATIONS VOICE AND DATA OUTLET WIRING CONFIGURATION
 EIA/TIA 568B STANDARD
-[Wiring diagrams on page 50 of the official PDF are not reproduced: their labels do not read as text. See the official PDF at this document's source_url.]
+[Wiring diagrams on page 50 of the official PDF are not reproduced: their text layer is garbled. See the official PDF at this document's source_url.]
 STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION
 TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
 REV 7.1-01/2024
@@ -2040,7 +2040,7 @@ I
 APPENDIX
 TYPICAL BUILDING TELECOMMUNICATIONS MDF/IDF ROOM LAYOUT
 PLAN VIEW (LARGE BUILDING)
-[Room layout drawing on page 51 of the official PDF is not reproduced: its labels do not read as text. See the official PDF at this document's source_url.]
+[Room layout drawing on page 51 of the official PDF is not reproduced: its text layer is garbled. See the official PDF at this document's source_url.]
 STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION
 TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
 REV 7.1--01/2024

@@ -161,18 +161,6 @@ LIGATURE_HOLES = {
     "\ufffdlaw": "flaw", "\ufffdlaws": "flaws", "\ufffdloppy": "floppy", "\ufffdlow": "flow",
 }
 
-_SHORT_F_PDFS = {      # sha256 of the eight PDFs the proof above was read from
-    "e8579fa80efd12562aaa7b4cbdf67c21aae3894f328a5c9a7ff52fcc54f42ac2",     # me-oit-access-control-users
-    "e4cad4c7fa23537afebba7871ef5c526373b31d820bbe3c0ee7a800d29e76238",     # me-oit-app-deployment-certification
-    "9f4c1bf26542344801354bdda97d814212568ba86f271e946511a839a7da0f30",     # me-oit-genai
-    "7a383688057de220d939198e24608e829ab1194dc44ffca3ce8eb6c11e5690a3",     # me-oit-mobile-application
-    "22eb28024b9b2de9239eb654c825145f8ca9c1f9d59228c00c1a73d46a08b145",     # me-oit-rules-of-behavior
-    "2485dc7fec1907e479e7188dc4bdf82b738dc4a2194fd5d067294e283c21785c",     # me-oit-sa-system-services-acquisition
-    "a4a2ea28c6238e704a2a7d84c80365d8ad8aa639217d306540a541e404f0cd9e",     # me-oit-vulnerability-scanning
-    "11b3affaf204e2614eb273c19e98a9e794f8129c4dce9281997ca5c2d72e9cdf",     # me-oit-waiver
-}
-
-
 # ---- marks that are not words (issue #89) -------------------------------------------------------
 
 def _without_marks(page):
@@ -187,13 +175,13 @@ _HREF = "See the official PDF at this document's source_url.]\n"
 
 
 def _wiring_page_50(page):
-    """Telecom wiring, page 50: three wiring diagrams whose labels read as U+FFFD and fragments. The page draws its
-    headings and footer twice over in the text layer, so they are written here once each, as the rendered page prints
-    them, around a note (the owner's ruling on issue #89)."""
+    """Telecom wiring, page 50: three wiring diagrams whose text layer is garbled (U+FFFD and fragments among some
+    readable labels). The page draws its headings and footer twice over in the text layer, so they are written here
+    once each, as the rendered page prints them, around a note (the owner's ruling on issue #89)."""
     return ("APPENDIX\n"
             "TELECOMMUNICATIONS VOICE AND DATA OUTLET WIRING CONFIGURATION\n"
             "EIA/TIA 568B STANDARD\n"
-            "[Wiring diagrams on page 50 of the official PDF are not reproduced: their labels do not read as text. "
+            "[Wiring diagrams on page 50 of the official PDF are not reproduced: their text layer is garbled. "
             + _HREF + _FOOTER + "REV 7.1-01/2024\nI\n")
 
 
@@ -202,13 +190,28 @@ def _wiring_page_51(page):
     return ("APPENDIX\n"
             "TYPICAL BUILDING TELECOMMUNICATIONS MDF/IDF ROOM LAYOUT\n"
             "PLAN VIEW (LARGE BUILDING)\n"
-            "[Room layout drawing on page 51 of the official PDF is not reproduced: its labels do not read as text. "
+            "[Room layout drawing on page 51 of the official PDF is not reproduced: its text layer is garbled. "
             + _HREF + _FOOTER + "REV 7.1--01/2024\nII\n")
 
 
-_PAGE_FIXES = {        # sha256 of the PDF -> {page: fix}, each page rendered with pdftoppm and looked at
-    "e0ffad84fe88fb2d3613e3ec3264229d57f9ddfa4aa4c6d60f94ca2e4d9fa21e": {3: _without_marks},     # me-eo-25-fy-20-21
-    "2a75ac6577ef4a7663135106f26f05706a39a1e2eadc741fcb614209f490ba55": {50: _wiring_page_50, 51: _wiring_page_51},
+_PAGE_FIXES = {        # id -> {page: fix}, each page rendered with pdftoppm and looked at
+    "me-eo-25-fy-20-21": {3: _without_marks},
+    "me-oit-telecom-wiring": {50: _wiring_page_50, 51: _wiring_page_51},
+}
+
+# id -> sha256 of the PDF its repair was proven from. `pdf_repairs` picks the repair by the file's bytes and
+# `extra_notes` describes it by id, both from this table; a test holds each committed snapshot to its hash.
+REPAIRED_PDFS = {
+    "me-oit-access-control-users": "e8579fa80efd12562aaa7b4cbdf67c21aae3894f328a5c9a7ff52fcc54f42ac2",
+    "me-oit-app-deployment-certification": "e4cad4c7fa23537afebba7871ef5c526373b31d820bbe3c0ee7a800d29e76238",
+    "me-oit-genai": "9f4c1bf26542344801354bdda97d814212568ba86f271e946511a839a7da0f30",
+    "me-oit-mobile-application": "7a383688057de220d939198e24608e829ab1194dc44ffca3ce8eb6c11e5690a3",
+    "me-oit-rules-of-behavior": "22eb28024b9b2de9239eb654c825145f8ca9c1f9d59228c00c1a73d46a08b145",
+    "me-oit-sa-system-services-acquisition": "2485dc7fec1907e479e7188dc4bdf82b738dc4a2194fd5d067294e283c21785c",
+    "me-oit-vulnerability-scanning": "a4a2ea28c6238e704a2a7d84c80365d8ad8aa639217d306540a541e404f0cd9e",
+    "me-oit-waiver": "11b3affaf204e2614eb273c19e98a9e794f8129c4dce9281997ca5c2d72e9cdf",
+    "me-eo-25-fy-20-21": "e0ffad84fe88fb2d3613e3ec3264229d57f9ddfa4aa4c6d60f94ca2e4d9fa21e",
+    "me-oit-telecom-wiring": "2a75ac6577ef4a7663135106f26f05706a39a1e2eadc741fcb614209f490ba55",
 }
 
 
@@ -222,10 +225,9 @@ def to_text(raw, fmt, doc_type, slice_, host):
 
 def pdf_repairs(raw):
     sha = hashlib.sha256(raw).hexdigest()
-    if sha in _SHORT_F_PDFS:
-        return {"ligature_holes": LIGATURE_HOLES}
-    if sha in _PAGE_FIXES:
-        return {"page_fixes": _PAGE_FIXES[sha]}
+    for sid, proven in REPAIRED_PDFS.items():
+        if sha == proven:       # a PDF with no page fixes is one of the eight with the short "f"
+            return {"page_fixes": _PAGE_FIXES[sid]} if sid in _PAGE_FIXES else {"ligature_holes": LIGATURE_HOLES}
     return None
 
 
@@ -309,21 +311,16 @@ def source_version(text, doc_type, fmt):
     return None
 
 
-_SHORT_F_IDS = {f"me-oit-{n}" for n in ("access-control-users", "app-deployment-certification", "genai",
-                                        "mobile-application", "rules-of-behavior", "sa-system-services-acquisition",
-                                        "vulnerability-scanning", "waiver")}
-
-
 def extra_notes(src, fmt, text, eff, version):
-    if src["id"] in _SHORT_F_IDS:
+    if src["id"] in REPAIRED_PDFS and src["id"] not in _PAGE_FIXES:
         return (" The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to no "
                 "character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written "
                 "as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered "
                 "pages), not from a dictionary. Nothing else was changed for this.")
     if src["id"] == "me-oit-telecom-wiring":
-        return (" The text of the wiring drawings on pages 50 and 51 is replaced by a bracketed note: their labels read "
-                "as U+FFFD and fragments. Each page's heading, page number and footer are written once, as the page "
-                "prints them (the text layer holds them twice over).")
+        return (" The text of the wiring drawings on pages 50 and 51 is replaced by a bracketed note: their text "
+                "layer is garbled (U+FFFD and fragments among some readable labels). Each page's heading, page number "
+                "and footer are written once, as the page prints them (the text layer holds them twice over).")
     if src["id"] == "me-eo-25-fy-20-21":
         return (" The PDF is a scan (full-page images); the text here is the recognised-text layer the publisher embedded in "
                 "it: two U+FFFD marks on the signature on page 3 were removed, nothing else was corrected and it was not "

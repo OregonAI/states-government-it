@@ -1,5 +1,6 @@
 """New Jersey: the Legislature's statutes bulk file (one text file of every section) and the Governor's
 infobank pages. Fixtures are cut from the bytes the sources served on 2026-11-11."""
+import hashlib
 import importlib
 import json
 import re
@@ -124,7 +125,8 @@ def test_only_orders_get_a_date_from_their_signing_line():
 # ---- the leader lines of a table of contents (issue #89) ---------------------------------------
 
 # The committed snapshot itself: 20 MB, so not copied into fixtures.
-GUIDE = (Path(__file__).resolve().parents[2] / "_meta" / "snapshots" / "nj-njoit-web-presence-guidelines.pdf").read_bytes()
+SNAPSHOTS = Path(__file__).resolve().parents[2] / "_meta" / "snapshots"
+GUIDE = (SNAPSHOTS / "nj-njoit-web-presence-guidelines.pdf").read_bytes()
 
 # Every title and page number of the contents, read from page 5 rendered with pdftoppm.
 CONTENTS = """Identity:1 Header and Footer:1 Desktop View Port:1 Tablet and Phone View Ports:2 Search:3
@@ -150,6 +152,13 @@ def test_the_contents_keeps_every_title_and_page_number_and_loses_the_damaged_le
     for title, page in entries:
         # the leader is gone (spaces), or is the underscore line that the text layer reads correctly
         assert re.search(rf"{re.escape(title)} ?(?: +|_+ ?){page}(?!\d)", contents), (title, page)
+    assert "Spacing Between Rows of" in contents      # the one title printed on two lines: its first
+
+
+def test_the_snapshot_the_guides_note_describes_is_the_file_its_repair_was_proven_from():
+    # The note is chosen by id and the repair by sha256: a revised PDF must fail here until the note is reviewed.
+    for sid, sha in nj.REPAIRED_PDFS.items():
+        assert hashlib.sha256((SNAPSHOTS / f"{sid}.pdf").read_bytes()).hexdigest() == sha, sid
 
 
 def test_the_guides_conversion_notes_say_the_leader_lines_were_removed():

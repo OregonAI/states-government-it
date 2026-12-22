@@ -117,7 +117,10 @@ def infobank_order_to_text(raw: bytes) -> str:
 # NJOIT's web presence guidelines draw most of the leader lines on page 5 (Contents) with a font whose text layer is a
 # backspace and a run of U+FFFD. The page, rendered with pdftoppm and looked at, prints a ruled line there and then the
 # page number; the few leaders the text layer reads as underscores are left as read. Proven for this file only.
-_GUIDE_SHA256 = "9730e84f6e53c3b25a93e8ed0f2b11dc2239229bdf1d0f763f8e5d6d42c6851c"
+# `pdf_repairs` picks the repair by the file's bytes and `extra_notes` describes it by id, both from this table; a test
+# holds the committed snapshot to its hash.
+_GUIDE_ID = "nj-njoit-web-presence-guidelines"
+REPAIRED_PDFS = {_GUIDE_ID: "9730e84f6e53c3b25a93e8ed0f2b11dc2239229bdf1d0f763f8e5d6d42c6851c"}
 _DAMAGED_LEADER = re.compile("\x08\ufffd+")
 
 
@@ -136,7 +139,7 @@ def to_text(raw, fmt, doc_type, slice_, host):
 
 
 def pdf_repairs(raw):
-    if hashlib.sha256(raw).hexdigest() == _GUIDE_SHA256:
+    if hashlib.sha256(raw).hexdigest() == REPAIRED_PDFS[_GUIDE_ID]:
         return {"page_fixes": {5: _without_leaders}}
     return None
 
@@ -204,7 +207,7 @@ def source_version(text, doc_type, fmt):
 
 def extra_notes(src, fmt, text, eff, version):
     notes = ""
-    if src["id"] == "nj-njoit-web-presence-guidelines":
+    if src["id"] == _GUIDE_ID:
         notes += (" The damaged leader lines of the table of contents on page 5 (a backspace and a run of U+FFFD in "
                   "the text layer) were replaced by spaces; every title and page number is kept, as are the leader "
                   "lines that read as underscores.")

@@ -12,7 +12,7 @@ issuing_body: Maine Office of Information Technology (MaineIT), Department of Ad
 source_url: https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/WiringSpecs.pdf
 source_format: pdf
 retrieved: '2026-11-12'
-source_sha256: 3281baf75ea843c9b19c34f3c426ef74251cf465dac3e8fd17134cdf2a79e6d6
+source_sha256: 3662eb708193ac6c79a9e52c642251135e68af35a8271723f3875b9b690f3453
 effective_date: null
 source_version: REVISED JANUARY 2024
 status: current
@@ -21,8 +21,8 @@ conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers 
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
   letters). Pages 45 of the PDF have no text layer (figures, blank pages or scanned forms) and add no
   text here. The text of the wiring drawings on pages 50 and 51 is replaced by a bracketed note: their
-  labels read as U+FFFD and fragments. Each page''s heading, page number and footer are written once,
-  as the page prints them (the text layer holds them twice over).'
+  text layer is garbled (U+FFFD and fragments among some readable labels). Each page''s heading, page
+  number and footer are written once, as the page prints them (the text layer holds them twice over).'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -2079,7 +2079,7 @@ TYPICAL TELECOMMUNICATIONS CONNECTIVITY LOGICAL DIAGRAM                         
 APPENDIX
 TELECOMMUNICATIONS VOICE AND DATA OUTLET WIRING CONFIGURATION
 EIA/TIA 568B STANDARD
-[Wiring diagrams on page 50 of the official PDF are not reproduced: their labels do not read as text. See the official PDF at this document's source_url.]
+[Wiring diagrams on page 50 of the official PDF are not reproduced: their text layer is garbled. See the official PDF at this document's source_url.]
 STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION
 TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
 REV 7.1-01/2024
@@ -2088,7 +2088,7 @@ I
 APPENDIX
 TYPICAL BUILDING TELECOMMUNICATIONS MDF/IDF ROOM LAYOUT
 PLAN VIEW (LARGE BUILDING)
-[Room layout drawing on page 51 of the official PDF is not reproduced: its labels do not read as text. See the official PDF at this document's source_url.]
+[Room layout drawing on page 51 of the official PDF is not reproduced: its text layer is garbled. See the official PDF at this document's source_url.]
 STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION
 TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
 REV 7.1--01/2024
@@ -2205,4 +2205,4 @@ TYPICAL TELECOMMUNICATIONS
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). Pages 45 of the PDF have no text layer (figures, blank pages or scanned forms) and add no text here. The text of the wiring drawings on pages 50 and 51 is replaced by a bracketed note: their labels read as U+FFFD and fragments. Each page's heading, page number and footer are written once, as the page prints them (the text layer holds them twice over).
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). Pages 45 of the PDF have no text layer (figures, blank pages or scanned forms) and add no text here. The text of the wiring drawings on pages 50 and 51 is replaced by a bracketed note: their text layer is garbled (U+FFFD and fragments among some readable labels). Each page's heading, page number and footer are written once, as the page prints them (the text layer holds them twice over).
