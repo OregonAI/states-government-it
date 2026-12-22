@@ -194,9 +194,29 @@ def _wiring_page_51(page):
             + _HREF + _FOOTER + "REV 7.1--01/2024\nII\n")
 
 
+def _wiring_page_53(page):
+    """Telecom wiring, page 53: the three-rack layout, treated as page 50 is. Its text layer has no U+FFFD, but it doubles
+    the headings, splits the labels ("48 -PORT 5E PATC H PA N EL") and lacks some of the switches the page draws."""
+    return ("APPENDIX\n"
+            "TYPICAL TELECOMMUNICATIONS MDF/IDF (SWITCH ROOM) RACK LAYOUT\n"
+            "FOR EXTRA LARGE BUILDING\n"
+            "[Rack layout drawing on page 53 of the official PDF is not reproduced: its text layer is garbled. "
+            + _HREF + "THREE-RACK LAYOUT (TYP.)\n" + _FOOTER + "REV 7.1--01/2024\nIII\n")
+
+
+def _wiring_page_54(page):
+    """Telecom wiring, page 54: the connectivity diagram, treated as page 50 is. Its text layer has no U+FFFD, but it holds
+    only fragments of the labels the page draws."""
+    return ("APPENDIX\n"
+            "TYPICAL TELECOMMUNICATIONS LOGICAL CONNECTIVITY DIAGRAM\n"
+            "[Connectivity diagram on page 54 of the official PDF is not reproduced: its text layer is garbled. "
+            + _HREF + _FOOTER + "REV 7.1-01/2024\nIV\n")
+
+
 _PAGE_FIXES = {        # id -> {page: fix}, each page rendered with pdftoppm and looked at
     "me-eo-25-fy-20-21": {3: _without_marks},
-    "me-oit-telecom-wiring": {50: _wiring_page_50, 51: _wiring_page_51},
+    "me-oit-telecom-wiring": {50: _wiring_page_50, 51: _wiring_page_51, 53: _wiring_page_53,
+                              54: _wiring_page_54},
 }
 
 # id -> sha256 of the PDF its repair was proven from. `pdf_repairs` picks the repair by the file's bytes and
@@ -318,8 +338,9 @@ def extra_notes(src, fmt, text, eff, version):
                 "as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered "
                 "pages), not from a dictionary. Nothing else was changed for this.")
     if src["id"] == "me-oit-telecom-wiring":
-        return (" The text of the wiring drawings on pages 50 and 51 is replaced by a bracketed note: their text "
-                "layer is garbled (U+FFFD and fragments among some readable labels). Each page's heading, page number "
+        return (" The text of the drawings on pages 50, 51, 53 and 54 is replaced by a bracketed note: their text "
+                "layer is garbled (U+FFFD on pages 50 and 51; split, missing or fragmentary labels on all four). Each "
+                "of these pages' heading, page number "
                 "and footer are written once, as the page prints them (the text layer holds them twice over).")
     if src["id"] == "me-eo-25-fy-20-21":
         return (" The PDF is a scan (full-page images); the text here is the recognised-text layer the publisher embedded in "

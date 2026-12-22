@@ -7,7 +7,7 @@
   snapshots and hashes, `write_document` for documents. `ingest.py` shows the shared flow.
 - **One module per state: `src/states/<state>.py`**, found by name (no registry to edit). It
   defines only the hooks the state needs (`to_text`, `check_identity`, `effective_date`,
-  `source_version`, `notes`, `extra_notes`, `snapshot`; the contract is in `src/states/__init__.py`).
+  `source_version`, `notes`, `extra_notes`, `snapshot`, `pdf_repairs`; the contract is in `src/states/__init__.py`).
   It imports from `ingest_common`, `ingest_docx`, `ingest_ocr`, never from another state or
   `ingest.py`; cleanup two states need moves to `ingest_common.py`. PDFs, Word files and scans are shared.
 - **Fetch honestly:** the toolkit's User-Agent and per-host rate limit, as shipped. A

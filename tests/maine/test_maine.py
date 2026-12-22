@@ -262,7 +262,27 @@ def test_telecom_wiring_drawings_are_a_note_between_their_headings_and_footers()
             "REV 7.1--01/2024\n"
             "II\n") in t
     assert "Pililr4" not in t and "CENTER TERMINAL" not in t
-    assert "TYPICAL TELECOMMUNICATIONS MDF/IDF (SWITCH ROOM) RACK LAYOUT" in t      # page 52 is untouched
+    # page 53 and page 54: no U+FFFD, but the text layer is as garbled (doubled headings, split and missing labels)
+    assert ("APPENDIX\n"
+            "TYPICAL TELECOMMUNICATIONS MDF/IDF (SWITCH ROOM) RACK LAYOUT\n"
+            "FOR EXTRA LARGE BUILDING\n"
+            "[Rack layout drawing on page 53 of the official PDF is not reproduced: its text layer is garbled. "
+            "See the official PDF at this document's source_url.]\n"
+            "THREE-RACK LAYOUT (TYP.)\n"
+            "STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION\n"
+            "TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS\n"
+            "REV 7.1--01/2024\n"
+            "III\n") in t
+    assert ("APPENDIX\n"
+            "TYPICAL TELECOMMUNICATIONS LOGICAL CONNECTIVITY DIAGRAM\n"
+            "[Connectivity diagram on page 54 of the official PDF is not reproduced: its text layer is garbled. "
+            "See the official PDF at this document's source_url.]\n"
+            "STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION\n"
+            "TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS\n"
+            "REV 7.1-01/2024\n"
+            "IV\n") in t
+    assert "PA N EL" not in t and "cu sTOMER" not in t
+    assert "Rear view of" in t and "NEMA L5-30R 125 VAC" in t      # page 52, whose labels read as printed, is untouched
 
 
 def test_the_snapshot_each_note_describes_is_the_file_its_repair_was_proven_from():
@@ -278,7 +298,7 @@ def test_the_snapshot_each_note_describes_is_the_file_its_repair_was_proven_from
         "access-control-users", "app-deployment-certification", "genai", "mobile-application", "rules-of-behavior",
         "sa-system-services-acquisition", "vulnerability-scanning", "waiver")],
     ("me-eo-25-fy-20-21", "two U+FFFD marks on the signature on page 3 were removed"),
-    ("me-oit-telecom-wiring", "drawings on pages 50 and 51 is replaced by a bracketed note"),
+    ("me-oit-telecom-wiring", "drawings on pages 50, 51, 53 and 54 is replaced by a bracketed note"),
 ])
 def test_the_conversion_notes_say_what_was_changed(sid, says):
     src = {"id": sid, "jurisdiction": "maine", "doc_type": "policy"}

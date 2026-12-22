@@ -20,9 +20,10 @@ content_mode: verbatim
 conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
   letters). Pages 45 of the PDF have no text layer (figures, blank pages or scanned forms) and add no
-  text here. The text of the wiring drawings on pages 50 and 51 is replaced by a bracketed note: their
-  text layer is garbled (U+FFFD and fragments among some readable labels). Each page''s heading, page
-  number and footer are written once, as the page prints them (the text layer holds them twice over).'
+  text here. The text of the drawings on pages 50, 51, 53 and 54 is replaced by a bracketed note: their
+  text layer is garbled (U+FFFD on pages 50 and 51; split, missing or fragmentary labels on all four).
+  Each of these pages'' heading, page number and footer are written once, as the page prints them (the
+  text layer holds them twice over).'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -2205,4 +2206,4 @@ TYPICAL TELECOMMUNICATIONS
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). Pages 45 of the PDF have no text layer (figures, blank pages or scanned forms) and add no text here. The text of the wiring drawings on pages 50 and 51 is replaced by a bracketed note: their text layer is garbled (U+FFFD and fragments among some readable labels). Each page's heading, page number and footer are written once, as the page prints them (the text layer holds them twice over).
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). Pages 45 of the PDF have no text layer (figures, blank pages or scanned forms) and add no text here. The text of the drawings on pages 50, 51, 53 and 54 is replaced by a bracketed note: their text layer is garbled (U+FFFD on pages 50 and 51; split, missing or fragmentary labels on all four). Each of these pages' heading, page number and footer are written once, as the page prints them (the text layer holds them twice over).
