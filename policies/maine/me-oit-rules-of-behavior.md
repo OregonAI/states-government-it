@@ -12,14 +12,17 @@ issuing_body: Maine Office of Information Technology (MaineIT), Department of Ad
 source_url: https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/RulesofBehavior.pdf
 source_format: pdf
 retrieved: '2026-11-12'
-source_sha256: b9296e4c59dc4c854dbae1938633f34d31f038c242f2394fbb52d7565eca86cb
+source_sha256: 698952774d7b8b177fdbb30ae75932ae383a896856f07022276c1e5c92fd268c
 effective_date: null
 source_version: 'Latest Revision Date: October 9, 2026'
 status: current
 content_mode: verbatim
 conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
-  letters).
+  letters). The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to
+  no character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written
+  as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered pages),
+  not from a dictionary. Nothing else was changed for this.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -45,7 +48,7 @@ The responsibilities and expected behavior of general and privileged users of St
 
                    State of Maine
 Department of Administrative and Financial Services
-         Of�ice of Information Technology
+         Office of Information Technology
 
                 Rules of Behavior (PL-4)
 
@@ -57,7 +60,7 @@ Department of Administrative and Financial Services
 
 2.0.         Scope ............................................................................................................................................................... 2
 
-3.0.         Policy Con�lict .............................................................................................................................................. 2
+3.0.         Policy Conflict .............................................................................................................................................. 2
 
 4.0.         Roles and Responsibilities ..................................................................................................................... 2
 
@@ -77,7 +80,7 @@ Department of Administrative and Financial Services
 
 12.0. Public Records Exceptions .................................................................................................................. 11
 
-13.0. De�initions.................................................................................................................................................. 11
+13.0. Definitions.................................................................................................................................................. 11
 
 14.0. Abbreviations ........................................................................................................................................... 12
 
@@ -92,7 +95,7 @@ State of Maine                                                                  
 1.0.      Document Purpose
           The purpose of this document is to describe the responsibilities and expected
           behavior of those using State of Maine information or information assets (see
-          De�initions). The Rules of Behavior (RoB) apply to both general and privileged
+          Definitions). The Rules of Behavior (RoB) apply to both general and privileged
           users and are based on controls established by the National Institute of Standards
           and Technology (NIST) Special Publication 800-53 (Rev. 5). 1. This document is not
           intended to replace or address standards for professional conduct outside the
@@ -106,8 +109,8 @@ State of Maine                                                                  
                      and
           2.1.2.     Information assets from other State government branches that use
                      Executive Branch-managed services.
-3.0.      Policy Con�lict
-          If this policy con�licts with any law or union contract in effect, the terms of the
+3.0.      Policy Conflict
+          If this policy conflicts with any law or union contract in effect, the terms of the
           existing law or contract prevail.
 4.0.      Roles and Responsibilities
           Please refer to the Information Security Planning (PL) Policy and Procedures
@@ -123,10 +126,10 @@ State of Maine                                                                  
           progressive discipline, up to and including dismissal.
 7.2.      For State of Maine contractors and non-State of Maine personnel, failure to comply
           may result in the removal of the individual’s ability to access and use the State of
-          Maine’s data and systems. Employers of contractors will be noti�ied of any
+          Maine’s data and systems. Employers of contractors will be notified of any
           violations.
 
-1 https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/�inal
+1 https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 
 State of Maine                                                                         Page 2 of 19
 
@@ -134,7 +137,7 @@ State of Maine                                                                  
 
 7.3.      Personnel are also subject to applicable penalties for statutory requirements
           compliance violations. Depending on the requirement and the nature of the
-          violation, penalties could include �ines and/or criminal charges.
+          violation, penalties could include fines and/or criminal charges.
 8.0.      Procedures
           The following standards serve as the baseline RoB for all users, general as well as
           privileged, and offer additional rules for privileged users, which are implemented
@@ -144,7 +147,7 @@ State of Maine                                                                  
                       8.1.1.1.      Take personal responsibility to protect State information
                                     and information assets.
                       8.1.1.2.      Read and comply with all State of Maine, Department of
-                                    Administrative and Financial Services (DAFS), and Of�ice of
+                                    Administrative and Financial Services (DAFS), and Office of
                                     Information Technology (OIT) policies and procedures.
                       8.1.1.3.      Read and comply with the State of Maine:
                                     8.1.1.3.1. Personal Use of Social Media Policy, 2
@@ -155,7 +158,7 @@ State of Maine                                                                  
                                                Management Policy (intranet only), 4
                                     8.1.1.3.4. The State of Maine Policy Against Harassment. 5
                                     8.1.1.3.5. All OIT policies that relate to the use of
-                                               information or information systems, speci�ically
+                                               information or information systems, specifically
                                                the OIT Information Security Policy. 6 and all
                                                supporting policies, procedures, and standards.
                       8.1.1.4.      Comply with information security training requirements as
@@ -170,8 +173,8 @@ State of Maine                                                                  
 of-Social- Media
 3 https://legislature.maine.gov/doc/7449
 4 http://inet.state.me.us/dafs/policies/emailsystem.html
-5https://www.maine.gov/bhr/sites/bhr/�iles/inline-�iles/SOM%20Harassment%20Policy_0.pdf
-6 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/SecurityPolicy.pdf
+5https://www.maine.gov/bhr/sites/bhr/files/inline-files/SOM%20Harassment%20Policy_0.pdf
+6 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/SecurityPolicy.pdf
 7 https://www.maine.gov/oit/policies/SecurityAwarenessTrainingPolicy.pdf
 
 State of Maine                                                                              Page 3 of 19
@@ -179,21 +182,21 @@ State of Maine                                                                  
                                        Rules of Behavior (PL-4)
 
                        8.1.1.6.      Properly secure all nonpublic State information and
-                                     information assets in accordance with their Traf�ic Light
-                                     Protocol (TLP) (See Data Classi�ication Policy) 8, in all areas,
+                                     information assets in accordance with their Traffic Light
+                                     Protocol (TLP) (See Data Classification Policy) 8, in all areas,
                                      at work and remotely, and in any form (for example, digital,
                                      paper, or other).
                        8.1.1.7.      Ensure that mobile media and devices that contain
-                                     sensitive or con�idential information (TLP: Amber), (TLP:
+                                     sensitive or confidential information (TLP: Amber), (TLP:
                                      Amber+Strict) and (TLP: Red) follow the mandate that this
                                      information must be in a protected environment at all
-                                     times, or it must be encrypted; if clari�ication is needed as
+                                     times, or it must be encrypted; if clarification is needed as
                                      to whether an environment is adequately protected, users
                                      must seek guidance from the Chief Information Security
-                                     Of�icer (CISO) in accordance with the Data Classi�ication
+                                     Officer (CISO) in accordance with the Data Classification
                                      Policy 9.
-                       8.1.1.8.      Only access sensitive or con�idential information (see
-                                     De�initions) necessary to perform job functions and only
+                       8.1.1.8.      Only access sensitive or confidential information (see
+                                     Definitions) necessary to perform job functions and only
                                      use such information for the purposes for which it was
                                      collected and in accordance with applicable security
                                      controls.
@@ -202,7 +205,7 @@ State of Maine                                                                  
                                      Assessment Policy and Procedures) 10 and safeguard such
                                      assets in accordance with applicable Federal and State
                                      policies and procedures from unauthorized access,
-                                     disclosure, use, modi�ication, destruction, theft, loss,
+                                     disclosure, use, modification, destruction, theft, loss,
                                      damage, or abuse.
                        8.1.1.10.     Report any loss, compromise, or unauthorized use of State
                                      information and information assets immediately upon
@@ -213,33 +216,33 @@ State of Maine                                                                  
                                      protection of Federally and State-protected data types (TLP:
                                      Amber, TLP: Amber+Strict, and TLP: Red).
 
-8 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/DataClassi�icationPolicy.pdf
-9 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/DataClassi�icationPolicy.pdf
+8 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/DataClassificationPolicy.pdf
+9 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/DataClassificationPolicy.pdf
 10 https://www.maine.gov/oit/policies/RiskAssessmentPolicy&Procedure.pdf
 
 State of Maine                                                                                    Page 4 of 19
 
                                       Rules of Behavior (PL-4)
 
-                      8.1.1.12.     Comply with agency-speci�ic procedures and protocols
-                                    while transferring �iles, including OIT-approved,
+                      8.1.1.12.     Comply with agency-specific procedures and protocols
+                                    while transferring files, including OIT-approved,
                                     information system-implemented encryption mechanisms
-                                    to protect the con�identiality and integrity of con�idential
+                                    to protect the confidentiality and integrity of confidential
                                     data types.
-                      8.1.1.13.     Report any suspected or con�irmed information security
+                      8.1.1.13.     Report any suspected or confirmed information security
                                     incidents or security weaknesses to the appropriate agency
                                     personnel and to the ISO. Security weakness includes
                                     unexpected system behavior, which can result in the
                                     unintentional disclosure of information or exposure to
                                     security threats.
-                      8.1.1.14.     Sign and comply with agency-speci�ic nondisclosure and
-                                    con�identiality agreements.
+                      8.1.1.14.     Sign and comply with agency-specific nondisclosure and
+                                    confidentiality agreements.
                       8.1.1.15.     Only access system utilities that are made available due to a
                                     legitimate business case.
                       8.1.1.16.     Lock the computer screen(s) when away from the
                                     computer.
                       8.1.1.17.     Install and use only authorized software, as determined by
-                                    the Information Security Of�ice on State of Maine
+                                    the Information Security Office on State of Maine
                                     information assets (see System and Services Acquisition
                                     Policy and Procedures, 11 and User Device and Commodity
                                     Application Policy). 12
@@ -248,18 +251,18 @@ State of Maine                                                                  
                                     hypertext links, and so forth, to verify that information
                                     received is from trusted and secure sources.
                       8.1.1.19.     Comply with rules supplemental to the ones listed above for
-                                    speci�ic systems, as needed.
+                                    specific systems, as needed.
                       8.1.1.20.     Adhere to any additional agency-specific rules and
                                     requirements.
           8.1.2.      All users must NOT:
-                      8.1.2.1.      Share or disclose sensitive or con�idential information,
-                                    except as authorized in the user’s of�icial duties and with
+                      8.1.2.1.      Share or disclose sensitive or confidential information,
+                                    except as authorized in the user’s official duties and with
                                     formal agreements that ensure all authorized third parties
                                     will adequately protect the information.
                       8.1.2.2.      Attempt to access any information asset for which they do
                                     not have express authorization.
 
-11 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/SystemAndServicesAcquisitionPolicy.pdf
+11 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/SystemAndServicesAcquisitionPolicy.pdf
 12 https://www.maine.gov/oit/policies/UserDeviceCommodityAppPolicy.pdf
 
 State of Maine                                                                                Page 5 of 19
@@ -291,10 +294,10 @@ State of Maine                                                                  
                                   exploit security weaknesses.
                      8.1.2.15.    Download or transfer State of Maine information to any
                                   non-State device.
-                     8.1.2.16.    Communicate of�icially on behalf of a State agency or State
+                     8.1.2.16.    Communicate officially on behalf of a State agency or State
                                   government, or post or upload any content to a State
                                   agency website or social media account, unless such
-                                  communication is part of the user’s of�icial job duties and
+                                  communication is part of the user’s official job duties and
                                   has prior management permission and authorization.
 
 13 https://www.maine.gov/oit/policies/UserDeviceCommodityAppPolicy.pdf
@@ -304,16 +307,16 @@ State of Maine                                                                  
                                       Rules of Behavior (PL-4)
 
                       8.1.2.17.      Use State information resources that result in user identity
-                                     displayed or documented as af�iliated with the State of
+                                     displayed or documented as affiliated with the State of
                                      Maine (for example, social media accounts such as Twitter,
                                      Facebook, personal blog, chat room, electronic mail
                                      addresses, internet protocol (IP) network addresses, and so
-                                     forth) and produce the appearance of an of�icial
+                                     forth) and produce the appearance of an official
                                      communication representing the State of Maine or result in
                                      a display or recording of the participant’s identity as
-                                     af�iliated with the State of Maine.
+                                     affiliated with the State of Maine.
                       8.1.2.18.      Use a State agency email address to create personal
-                                     commercial accounts for receiving noti�ications (sales
+                                     commercial accounts for receiving notifications (sales
                                      discounts, marketing, and similar materials), setting up a
                                      personal business or website, or signing up for personal
                                      memberships.
@@ -323,8 +326,8 @@ State of Maine                                                                  
                       8.1.2.20.      Use personal email accounts on State-issued devices.
                       8.1.2.21.      Use State information assets in violation of State law (Title
                                      21-A M.R.S. § 32(3) 3) 14 to advocate for or against a
-                                     candidate for Federal of�ice, a constitutional of�ice, an
-                                     elective municipal, a county or State of�ice, including
+                                     candidate for Federal office, a constitutional office, an
+                                     elective municipal, a county or State office, including
                                      leadership positions in the Senate and House of
                                      Representatives, or to solicit contributions required by law
                                      to be reported to the Commission on Governmental Ethics
@@ -340,7 +343,7 @@ State of Maine                                                                  
                                      Prohibited Technologies List. 17
 
 14 https://legislature.maine.gov/statutes/21-A/title21-Asec32.html
-15 https://www.maine.gov/bhr/sites/bhr/�iles/inline-�iles/csbull13-1M_0.pdf
+15 https://www.maine.gov/bhr/sites/bhr/files/inline-files/csbull13-1M_0.pdf
 16 https://legislature.maine.gov/backend/App/services/getDocument.aspx?documentId=107394
 17 https://www.maine.gov/oit/prohibited-technologies
 
@@ -349,7 +352,7 @@ State of Maine                                                                  
                                        Rules of Behavior (PL-4)
 
                        8.1.2.23.     Use unapproved and unprotected non-State devices, such as
-                                     mobile phones that have not been of�icially approved in
+                                     mobile phones that have not been officially approved in
                                      accordance with the Mobile Device Policy, 18 to conduct
                                      State business.
                        8.1.2.24.     Post, upload, or communicate any individual opinions or
@@ -362,11 +365,11 @@ State of Maine                                                                  
                                      (TLP: Red, TLP: Amber+Strict, TLP: Amber, TLP: Green) on
                                      any public website or social media/networking website.
                                      The unauthorized access or disclosure of sensitive or
-                                     con�idential information (TLP: Red, TLP: Amber+Strict,
+                                     confidential information (TLP: Red, TLP: Amber+Strict,
                                      TLP: Amber) via any method or medium, including social
                                      media and networking sites, may result in criminal
-                                     penalties, including �ines and imprisonment (see the Data
-                                     Classi�ication Policy 19 for more information on TLP data
+                                     penalties, including fines and imprisonment (see the Data
+                                     Classification Policy 19 for more information on TLP data
                                      types).
           8.1.3.       Social Media Usage Restrictions (PL-4(1))
                        8.1.3.1.      Personal media accounts must be separated from Agency
@@ -384,7 +387,7 @@ State of Maine                                                                  
                                                 site is not posted on behalf of the State of Maine.”
 
 18 https://www.maine.gov/oit/policies/MobileDevicePolicy.pdf
-19 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/DataClassi�icationPolicy.pdf
+19 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/DataClassificationPolicy.pdf
 
 State of Maine                                                                                     Page 8 of 19
 
@@ -413,9 +416,9 @@ State of Maine                                                                  
                       technologies required to use each privileged account.
           8.2.5.      System Administration account (in other words, “root”) access must be
                       limited to as small a group as possible, based on the principle of least
-                      privilege (see De�initions). For example, the “root” account should not
+                      privilege (see Definitions). For example, the “root” account should not
                       be used for tasks that can be completed using a nonprivileged account.
-          8.2.6.      Any administrators must �irst log in as themselves (general user) before
+          8.2.6.      Any administrators must first log in as themselves (general user) before
                       escalating privileges to that of an administrator.
 8.3.      Expectation of Privacy
           8.3.1.      Users of State information assets have no expectation of privacy while
@@ -433,26 +436,26 @@ State of Maine                                                                  
                                       Rules of Behavior (PL-4)
 
           8.3.2.      To protect State information assets against information security threats
-                      and ensure compliance with the State and agency-speci�ic policies, as
+                      and ensure compliance with the State and agency-specific policies, as
                       well as applicable contractual, regulatory, and statutory requirements,
                       State agencies have the right to implement the following security
                       monitoring technologies and systems on any State-owned information
                       technology equipment or resources (including all mobile devices
                       subject to the Mobile Device Policy,21 including both bring-your-own
-                      and State-issued devices): antivirus/antimalware software, �irewalls,
+                      and State-issued devices): antivirus/antimalware software, firewalls,
                       host and network intrusion protection and intrusion detection systems,
                       vulnerability management systems, database and application
                       monitoring systems, data loss prevention, web and email content
-                      �iltering systems, activity monitoring, and other related technologies
+                      filtering systems, activity monitoring, and other related technologies
                       necessary to secure the State’s information assets.
           8.3.3.      As permissible by law, State agency information security monitoring
                       systems and their authorized personnel have the right to monitor, audit,
                       review, block, and log:
-                      8.3.3.1.       Traf�ic sent or received by users of State information assets,
-                      8.3.3.2.       Network traf�ic stemming from or sent to agency networks,
+                      8.3.3.1.       Traffic sent or received by users of State information assets,
+                      8.3.3.2.       Network traffic stemming from or sent to agency networks,
                                      systems, applications, databases, or other information
                                      assets, and
-                      8.3.3.3.       Traf�ic directed at State information assets from external
+                      8.3.3.3.       Traffic directed at State information assets from external
                                      sources.
 9.0.      Document Details
 9.1.      Initial Issue Date: June 24, 2020
@@ -469,7 +472,7 @@ State of Maine                                                                  
 
 21 https://www.maine.gov/oit/policies/MobileDevicePolicy.pdf
 22 https://legislature.maine.gov/statutes/5/title5ch163sec0.html
-23 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/waiver.pdf
+23 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/waiver.pdf
 24 https://www.maine.gov/oit/policies-standards
 
 State of Maine                                                                         Page 10 of 19
@@ -489,66 +492,66 @@ State of Maine                                                                  
           technology infrastructure and systems, as well as to security plans, procedures, or
           risk assessments. Information contained in these records may be disclosed to the
           Maine State Legislature or, in the case of a political or administrative subdivision,
-          to municipal of�icials or board members under conditions that protect the
+          to municipal officials or board members under conditions that protect the
           information from further disclosure. Any aggrieved person seeking relief for an
           alleged violation of the FOAA may bring suit in any Superior Court in the State.
-13.0.     De�initions
+13.0.     Definitions
 13.1.     Availability: Timely and reliable access to and use of information assets.
-13.2.     Con�idential Information: Information that is protected 1) under any other Federal
+13.2.     Confidential Information: Information that is protected 1) under any other Federal
           or State law or regulation intended to protect sensitive information, or 2) by order,
           resolution, or determination of a court or administrative board or other
           administrative body, and 3) as protected from disclosure under Federal or State
           law or regulation. It also includes sensitive information used or held by an agency,
           the unauthorized access, use, or disclosure of which could result in considerable
-          loss or harm. Statutory or regulatory penalties, noti�ication provisions, or other
+          loss or harm. Statutory or regulatory penalties, notification provisions, or other
           mandates could also result if the information is accessed, used, or disclosed in an
-          unauthorized manner (see the Data Classi�ication Policy 27 for more information on
-          TLP data classi�ication levels).
-13.3.     Con�identiality: The state of being kept private or secret, including preserving
+          unauthorized manner (see the Data Classification Policy 27 for more information on
+          TLP data classification levels).
+13.3.     Confidentiality: The state of being kept private or secret, including preserving
           authorized restrictions on information access and disclosure, including means for
           protecting personal privacy and proprietary information.
 13.4.     Information Asset: Used interchangeably with Information System. A discrete,
-          identi�iable piece of information technology, including hardware, software,
-          �irmware, systems, services, and related technology assets used to execute work on
+          identifiable piece of information technology, including hardware, software,
+          firmware, systems, services, and related technology assets used to execute work on
           behalf of OIT or another State agency. (National Institute of Standards and
           Technology (NIST) Special Publication (SP) 800-30).
 
 25 https://www.maine.gov/sos/arc/records/state/GS1Administrative.pdf
 26 https://legislature.maine.gov/statutes/1/title1sec402.html
-27 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/DataClassi�icationPolicy.pdf
+27 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/DataClassificationPolicy.pdf
 
 State of Maine                                                                                     Page 11 of 19
 
                                        Rules of Behavior (PL-4)
 
 13.5.     Integrity: The accuracy and consistency (validity) of data over its lifecycle.
-          Guarding the integrity of information assets against improper modi�ication or
+          Guarding the integrity of information assets against improper modification or
           destruction includes ensuring information nonrepudiation and authenticity.
-13.6.     Malicious Code: Unwanted �iles or programs that can cause harm to a computer or
-          compromise data stored on a computer. Classi�ications of malicious code include
+13.6.     Malicious Code: Unwanted files or programs that can cause harm to a computer or
+          compromise data stored on a computer. Classifications of malicious code include
           viruses, worms, and Trojan horses.
 13.7.     Principle of Least Privilege: A security principle whereby users are assigned the
           minimal access necessary to perform their job responsibilities. Access is granted
           for the shortest duration possible.
-13.8.     Traf�ic Light Protocol: OIT subscribes to the U.S. Department of Homeland Security
-          Cybersecurity and Infrastructure Security Agency (CISA) Traf�ic Light Protocol
-          (TLP) 28 classi�ication levels. OIT’s �ive classi�ication levels can be found in section
-          7.0 of the Data Classi�ication Policy. 29
+13.8.     Traffic Light Protocol: OIT subscribes to the U.S. Department of Homeland Security
+          Cybersecurity and Infrastructure Security Agency (CISA) Traffic Light Protocol
+          (TLP) 28 classification levels. OIT’s five classification levels can be found in section
+          7.0 of the Data Classification Policy. 29
 14.0.     Abbreviations
-14.1.     CIO: Chief Information Of�icer
+14.1.     CIO: Chief Information Officer
 14.2.     CISA: Cybersecurity and Infrastructure Security Agency
-14.3.     CISO: Chief Information Security Of�ice
+14.3.     CISO: Chief Information Security Office
 14.4.     DAFS: Department of Administrative and Financial Services
 14.5.     IP: Internet Protocol
 14.6.     NIST: National Institute of Standards and Technology
-14.7.     OIT: Of�ice of Information Technology
-14.8.     PIN: Personal Identi�ication Number
-14.9.     PIV: Personal Identity Veri�ication
+14.7.     OIT: Office of Information Technology
+14.8.     PIN: Personal Identification Number
+14.9.     PIV: Personal Identity Verification
 14.10.    RoB: Rules of Behavior
-14.11.    TLP: Traf�ic Light Protocol
+14.11.    TLP: Traffic Light Protocol
 
 28 https://www.us-cert.gov/tlp
-29 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/DataClassi�icationPolicy.pdf
+29 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/DataClassificationPolicy.pdf
 
 State of Maine                                                                                     Page 12 of 19
 
@@ -737,7 +740,7 @@ Appendix B: Privileged User Rules Acknowledgment Form:
 
                  Rules of Behavior: Acknowledgment Form for Privileged Users
 
- Checking the box below this Acknowledgment Form con�irms that you, as a privileged user
+ Checking the box below this Acknowledgment Form confirms that you, as a privileged user
  of State of Maine information assets, have read, understood, and agree to comply with the
  Rules of Behavior for Privileged Users as described below. Attempting to engage in any of
  the unauthorized actions in the RoB for Privileged Users is prohibited and such
@@ -746,17 +749,17 @@ Appendix B: Privileged User Rules Acknowledgment Form:
  I understand that as a Privileged User, I must:
 
  1.     Use Privileged User accounts appropriately for their intended purpose and only
-        when required for of�icial administrative actions;
+        when required for official administrative actions;
  2.     Protect all Privileged User account passwords, passcodes, Personal Identity
-        Veri�ication (PIV), personal identi�ied numbers (PINs) and other login credentials
+        Verification (PIV), personal identified numbers (PINs) and other login credentials
         used to access information systems;
  3.     Comply with all system/network administrator responsibilities in accordance with
         other applicable policies;
  4.     Notify system owners immediately when privileged access is no longer required;
- 5.     Properly protect all sensitive and con�idential information and securely dispose of
+ 5.     Properly protect all sensitive and confidential information and securely dispose of
         information no longer needed in accordance with sanitization policies;
- 6.     Report all suspected or con�irmed information security incidents to the OIT
-        Information Security Of�ice immediately and my supervisor as appropriate; and
+ 6.     Report all suspected or confirmed information security incidents to the OIT
+        Information Security Office immediately and my supervisor as appropriate; and
  7.     Complete any specialized role-based security or privacy training as required before
         receiving privileged system access.
 
@@ -768,11 +771,11 @@ State of Maine                                                                  
  1.     Share Privileged User account(s), password(s), passcode(s), PINs and other login
         credentials;
  2.     Install, modify, or remove any system hardware or software or security settings
-        without of�icial written approval or unless it is part of my of�icial job duties;
+        without official written approval or unless it is part of my official job duties;
  3.     Remove or destroy system audit logs or any other security event log information
-        unless authorized by appropriate of�icial(s) in writing;
+        unless authorized by appropriate official(s) in writing;
  4.     Tamper with audit logs of any kind. Note: In some cases, tampering can be
-        considered evidence and can be a criminal offense punishable by �ines and possible
+        considered evidence and can be a criminal offense punishable by fines and possible
         imprisonment;
  5.     Acquire, possess, trade, or use hardware or software tools that could be employed to
         evaluate, compromise, or bypass information systems security controls for
@@ -785,14 +788,14 @@ State of Maine                                                                  
         privileged transactions and activities;
  9.     Elevate the privileges of any user without prior approval from the system owner;
  10.    Use privileged access to circumvent OIT policies or security controls;
- 11.    Access information outside of the scope of my speci�ic job responsibilities or expose
+ 11.    Access information outside of the scope of my specific job responsibilities or expose
         non-public information to unauthorized individuals;
  12.    Use a Privileged User account for Web access except in support of administrative
         related activities;
  13.    Use systems (either government issued or non-government) without the following
-        protections in place to access sensitive or con�idential OIT information:
+        protections in place to access sensitive or confidential OIT information:
         a.       Antivirus software with the latest updates,
-        b.       Anti-spyware and personal �irewalls,
+        b.       Anti-spyware and personal firewalls,
         c.       A time-out function that requires re-authentication after no more than 30
                  minutes of inactivity on remote access, and
 
@@ -800,7 +803,7 @@ State of Maine                                                                  
 
                                     Rules of Behavior (PL-4)
 
-        d.       Approved encryption to protect sensitive or con�idential information stored
+        d.       Approved encryption to protect sensitive or confidential information stored
                  on recordable media, including laptops, USB drives, and external disks; or
                  transmitted or downloaded via e-mail or remote connections.
 
@@ -825,4 +828,4 @@ State of Maine                                                                  
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters).
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to no character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered pages), not from a dictionary. Nothing else was changed for this.

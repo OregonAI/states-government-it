@@ -200,9 +200,9 @@ Business Owner: Sarah Johnson, Deputy Commissioner, Dept. of X
 
 5.1.2 Policy or Standard Provision Impacted:
 
-Identi�ication Authentication Policy – Section 8.1.4. (Multifactor Authentication Requirement)
+Identification Authentication Policy – Section 8.1.4. (Multifactor Authentication Requirement)
 
-5.1.3 Justi�ication:
+5.1.3 Justification:
 
 Legacy payroll system cannot support MFA; denial would delay payroll processing.
 

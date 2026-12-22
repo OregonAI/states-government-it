@@ -12,14 +12,17 @@ issuing_body: Maine Office of Information Technology (MaineIT), Department of Ad
 source_url: https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/ApplicationDeploymentCertification.pdf
 source_format: pdf
 retrieved: '2026-11-12'
-source_sha256: 4e09b98c06c00da1dfac3772bc3089a0b5a7e5695ab78f26a0671dcc38facad0
+source_sha256: 45283b5071f1863282018bbe339f30f7ea0c8f93aae47dfa59c8b034bdc734b4
 effective_date: null
 source_version: 'Last Revision Date: July 10, 2026'
 status: current
 content_mode: verbatim
 conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
-  letters).
+  letters). The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to
+  no character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written
+  as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered pages),
+  not from a dictionary. Nothing else was changed for this.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -85,7 +88,7 @@ Every application is tested before production and the Chief Information Officer 
         upload speeds. Broadband provides high speed internet access via multiple types of
         technologies including fiber optics, wireless, cable, Digital Subscriber Line (DSL), and
 
-State of Maine                   Of�ice of Information Technology                     Page 1 of 7
+State of Maine                   Office of Information Technology                     Page 1 of 7
 
         satellite.
 
@@ -137,7 +140,7 @@ State of Maine                   Of�ice of Information Technology             
 
 1 https://legislature.maine.gov/statutes/5/title5ch163sec0.html
 
-State of Maine                         Of�ice of Information Technology               Page 2 of 7
+State of Maine                         Office of Information Technology               Page 2 of 7
 
         Code-Low Code applications will apply to a selection of scalable and adaptive data
         management platforms. For No Code-Low Code applications, deployment certification
@@ -189,7 +192,7 @@ State of Maine                         Of�ice of Information Technology       
                Information Security Officer for Security, etc.), no further State personnel
                testing is required for that item. Should there be deficiencies, then additional
 
-State of Maine                    Of�ice of Information Technology                   Page 3 of 7
+State of Maine                    Office of Information Technology                   Page 3 of 7
 
                  testing must be conducted by either the vendor or by State personnel, until
                  acceptable results are achieved.
@@ -242,7 +245,7 @@ State of Maine                    Of�ice of Information Technology            
 
         5.2.2 Accessibility Test: The application must be tested to ensure its compliance
 
-State of Maine                     Of�ice of Information Technology                   Page 4 of 7
+State of Maine                     Office of Information Technology                   Page 4 of 7
 
                     with our Digital Accessibility Policy 2. The accessibility team establishes the
                     testing and assessment criteria and provides guidance. Testing may be
@@ -296,7 +299,7 @@ State of Maine                     Of�ice of Information Technology           
 3
     https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/DataClassificationPolicy.pdf
 
-State of Maine                             Of�ice of Information Technology                           Page 5 of 7
+State of Maine                             Office of Information Technology                           Page 5 of 7
 
                    Portability and Accountability Act (HIPAA), Family Educational Rights and
                    Privacy Act (FERPA), and Children's Online Privacy Protection Act (COPPA).
@@ -348,7 +351,7 @@ State of Maine                             Of�ice of Information Technology   
 4
     https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/VulnerablityScanningProcedure.pdf
 
-State of Maine                            Of�ice of Information Technology                               Page 6 of 7
+State of Maine                            Office of Information Technology                               Page 6 of 7
 
         5.2.9 End-to-End Test: This test is to prove out the functionality in an environment
               that replicates the production environment. To replicate a production
@@ -377,8 +380,8 @@ State of Maine                            Of�ice of Information Technology    
 6 http://maine.gov/oit/policies/waiver.pdf
 7 https://www.maine.gov/oit/policies-standards
 
-State of Maine                       Of�ice of Information Technology              Page 7 of 7
+State of Maine                       Office of Information Technology              Page 7 of 7
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters).
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to no character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered pages), not from a dictionary. Nothing else was changed for this.

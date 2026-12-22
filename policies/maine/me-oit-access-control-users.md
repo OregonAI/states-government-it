@@ -12,14 +12,17 @@ issuing_body: Maine Office of Information Technology (MaineIT), Department of Ad
 source_url: https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/AccessControlProceduresForUsers.pdf
 source_format: pdf
 retrieved: '2026-11-12'
-source_sha256: 1c1ffc4788c26e68dc6bea09ae2a531fec7de8b70adaff0097e5a168732e1975
+source_sha256: 958085ffd4277b6e84bc901203a90a536c329539306208be3abe770882a03092
 effective_date: null
 source_version: 'Latest Revision Date: May 29, 2026'
 status: current
 content_mode: verbatim
 conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
-  letters).
+  letters). The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to
+  no character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written
+  as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered pages),
+  not from a dictionary. Nothing else was changed for this.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -45,7 +48,7 @@ The procedures by which the State implements its access control requirements (ac
 
                          State of Maine
 Department of Administrative and Financial Services
-            Of�ice of Information Technology
+            Office of Information Technology
 
  Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -57,7 +60,7 @@ Department of Administrative and Financial Services
 
 2.0.        Scope ............................................................................................................................................................ 3
 
-3.0.        Procedure Con�lict .................................................................................................................................. 3
+3.0.        Procedure Conflict .................................................................................................................................. 3
 
 4.0.        Roles and Responsibilities................................................................................................................... 3
 
@@ -77,19 +80,19 @@ Department of Administrative and Financial Services
 
 12.0. Public Records Exceptions ............................................................................................................... 22
 
-13.0. De�initions .............................................................................................................................................. 23
+13.0. Definitions .............................................................................................................................................. 23
 
 14.0. Abbreviations ........................................................................................................................................ 26
 
-State of Maine                                              Of�ice of Information Technology                                                                Page 2 of 27
+State of Maine                                              Office of Information Technology                                                                Page 2 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
 1.0.      Document Purpose
-          The purpose of this document is to de�ine the State of Maine procedures for
-          implementing access control requirements that protect the con�identiality,
+          The purpose of this document is to define the State of Maine procedures for
+          implementing access control requirements that protect the confidentiality,
           integrity, and availability of State information assets. These procedures describe
-          how the State ful�ills the operational requirements for account management (AC-
+          how the State fulfills the operational requirements for account management (AC-
           2), access enforcement (AC-3), separation of duties (AC-5), least privilege (AC-6),
           remote access (AC-17), wireless access (AC-18), and access control for mobile
           devices (AC-19). This document corresponds to the applicable controls and control
@@ -102,8 +105,8 @@ State of Maine                                              Of�ice of Informat
                       and
           2.1.2.      Information assets from other State government branches that use
                       Executive Branch-managed services.
-3.0.      Procedure Con�lict
-          If these procedures con�lict with any law or union contract in effect, the terms of
+3.0.      Procedure Conflict
+          If these procedures conflict with any law or union contract in effect, the terms of
           the existing law or contract prevail.
 4.0.      Roles and Responsibilities
           Please refer to the Access Control Policy and Procedures (AC) 2 document for
@@ -119,19 +122,19 @@ State of Maine                                              Of�ice of Informat
 7.2.      For State of Maine contractors and non-State of Maine personnel, failure to comply
           may result in the removal of the individual’s ability to access and use State of
 
-1 https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/�inal
-2 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/AccessControlPolicy.pdf
-3 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/AccessControlPolicy.pdf
+1 https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+2 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/AccessControlPolicy.pdf
+3 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/AccessControlPolicy.pdf
 
-State of Maine                       Of�ice of Information Technology                        Page 3 of 27
+State of Maine                       Office of Information Technology                        Page 3 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
-          Maine data and systems. Employers of contractors will be noti�ied of any
+          Maine data and systems. Employers of contractors will be notified of any
           violations.
 7.3.      Personnel are also subject to any applicable penalties for statutory requirements
           compliance violations. Depending on the requirement and the nature of the
-          violation, penalties could include �ines and/or criminal charges.
+          violation, penalties could include fines and/or criminal charges.
 8.0.      Procedures
           The following standards apply to and represent the security controls established
           to meet an acceptable level of protection for the State of Maine from unauthorized
@@ -147,25 +150,25 @@ State of Maine                       Of�ice of Information Technology         
                                  8.1.2.1.2. role-based shared accounts
                                  8.1.2.1.3. group accounts
                                  8.1.2.1.4. system accounts
-                    8.1.2.2.     Additional �inite access account types may exist when
+                    8.1.2.2.     Additional finite access account types may exist when
                                  required for operational purposes.
-          8.1.3.    Account Request and Approval Work�low
-                    8.1.3.1.     Agencies assign authorized of�icials to approve user access
+          8.1.3.    Account Request and Approval Workflow
+                    8.1.3.1.     Agencies assign authorized officials to approve user access
                                  to the data they own.
                     8.1.3.2.     Authorized agency personnel submit account requests to
                                  OIT through the Enterprise Ticketing System.
                                  Submitted requests must include required information and
-                                 justi�ication.
+                                 justification.
                     8.1.3.3.     The ticket is automatically routed to the appropriate OIT
-                                 information asset owner for ful�illment (for example, AD
+                                 information asset owner for fulfillment (for example, AD
                                  and File Services teams for AD accounts).
-                    8.1.3.4.     OIT ful�ills the request and updates the ticket to notify the
+                    8.1.3.4.     OIT fulfills the request and updates the ticket to notify the
                                  agency upon completion.
           8.1.4.    Access Authorization Conditions
                     8.1.4.1.     When submitting account requests, agencies provide OIT
                                  with the information needed to establish access for each
 
-State of Maine                   Of�ice of Information Technology                    Page 4 of 27
+State of Maine                   Office of Information Technology                    Page 4 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -177,8 +180,8 @@ State of Maine                   Of�ice of Information Technology             
                                            information in the user access request submitted
                                            through the Enterprise Ticketing System.
                                 8.1.4.1.2. Agencies use established OIT standards and
-                                           Enterprise Ticketing System work�lows to
-                                           request creation, modi�ication, disabling, or
+                                           Enterprise Ticketing System workflows to
+                                           request creation, modification, disabling, or
                                            removal of accounts.
                                 8.1.4.1.3. Access is established only when the agency has
                                            supplied the required approval information, the
@@ -191,7 +194,7 @@ State of Maine                   Of�ice of Information Technology             
                                            request, and
                                 8.1.4.2.3. all required attributes have been provided.
           8.1.5.    Account Lifecycle Actions - Agencies use established OIT standards
-                    and ITSM work�lows to create, enable, modify, disable, and remove
+                    and ITSM workflows to create, enable, modify, disable, and remove
                     accounts for all account types.
           8.1.6.    Agency Monitoring Obligations - Agencies monitor usage of agency
                     information asset accounts and must notify OIT when:
@@ -207,10 +210,10 @@ State of Maine                   Of�ice of Information Technology             
                     authentication method only for initial account access, registration of
                     approved MFA/authentication methods, account recovery, or
                     emergency access scenarios. TAP shall not be used as a persistent or
-                    primary authentication method. TAP must be con�igured with a
-                    minimum password length of �ifteen (15) alphanumeric characters, a
+                    primary authentication method. TAP must be configured with a
+                    minimum password length of fifteen (15) alphanumeric characters, a
 
-State of Maine                  Of�ice of Information Technology                   Page 5 of 27
+State of Maine                  Office of Information Technology                   Page 5 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -218,25 +221,25 @@ State of Maine                  Of�ice of Information Technology              
                     enforcement. TAP does not authorize access from personally owned or
                     otherwise non-State-issued/non-State-managed devices, and any TAP-
                     enabled authentication must remain subject to applicable Conditional
-                    Access and identity veri�ication controls. TAP issuance and use must be
+                    Access and identity verification controls. TAP issuance and use must be
                     restricted to authorized administrators or approved automated identity
-                    work�lows, and must be logged, monitored, and revoked upon suspected
+                    workflows, and must be logged, monitored, and revoked upon suspected
                     compromise or upon completion of the intended use.
           8.1.9.    Automated Account Management (AC-2(1))
                     8.1.9.1.    OIT employs automated mechanisms available through AD
                                 and enterprise tools to support account provisioning,
-                                modi�ication, and de-provisioning. Automation reduces
+                                modification, and de-provisioning. Automation reduces
                                 administrative error and ensures consistent enforcement of
                                 access rules.
-          8.1.10.   Automated Noti�ications (AC-2(2)) - The Enterprise Ticketing System
-                    provides automated noti�ications to account managers when accounts
-                    are created, modi�ied, disabled, or removed, and when users are
+          8.1.10.   Automated Notifications (AC-2(2)) - The Enterprise Ticketing System
+                    provides automated notifications to account managers when accounts
+                    are created, modified, disabled, or removed, and when users are
                     transferred or terminated.
           8.1.11.   Disable Accounts (AC-2(3))
                     8.1.11.1.   AD-backed accounts are automatically disabled after 90
                                 days of inactivity.
                     8.1.11.2.   Agencies may request shorter disablement windows
-                                through ITSM to meet speci�ic regulatory requirements.
+                                through ITSM to meet specific regulatory requirements.
                     8.1.11.3.   Temporary and emergency accounts are automatically
                                 disabled within 96 hours of last use unless renewed
                                 through ITSM.
@@ -244,18 +247,18 @@ State of Maine                  Of�ice of Information Technology              
                     Information and Event Management (SIEM) system to ensure logging of
                     account-related events when required. These events support
                     traceability and investigative needs and align with role-based access
-                    management work�lows managed through the Enterprise Ticketing
+                    management workflows managed through the Enterprise Ticketing
                     System.
           8.1.13.   Logout Behavior Reference (AC-2(5)) - User logout behavior is
                     enforced through the device lock procedures described in AC-11 Session
                     Lock. This control is implemented at the system level rather than
-                    through account-speci�ic work�low.
+                    through account-specific workflow.
           8.1.14.   Privileged Role Monitoring (AC-2(7))
                     8.1.14.1.   OIT monitors:
                                 8.1.14.1.1. privileged role assignments
                                 8.1.14.1.2. changes to privileged attributes
 
-State of Maine                  Of�ice of Information Technology                  Page 6 of 27
+State of Maine                  Office of Information Technology                  Page 6 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -277,7 +280,7 @@ State of Maine                  Of�ice of Information Technology              
                     8.1.17.3.   In urgent cases, disabling actions may be expedited through
                                 direct coordination with OIT support teams.
                     8.1.17.4.   Security personnel may immediately disable accounts
-                                associated with suspected or con�irmed compromise.
+                                associated with suspected or confirmed compromise.
                     8.1.17.5.   All disabling actions are logged through the Enterprise
                                 Ticketing System for traceability.
           8.1.18.   Printers used to conduct State of Maine business must only connect to
@@ -289,26 +292,26 @@ State of Maine                  Of�ice of Information Technology              
 8.2.      Access Enforcement (AC-3, (7), (8), (9), (11), (14))
           8.2.1.    Enforcement of Authorized Access (AC-3)
                     8.2.1.1.    OIT enforces approved access authorizations for users and
-                                system processes based on agency-de�ined roles, assigned
+                                system processes based on agency-defined roles, assigned
                                 job responsibilities, and documented business needs.
-                    8.2.1.2.    Agencies submit access requests, modi�ications, and
+                    8.2.1.2.    Agencies submit access requests, modifications, and
                                 terminations through the Enterprise Ticketing System with
-                                justi�ication that aligns to approved access control policies
+                                justification that aligns to approved access control policies
                                 and regulatory requirements.
                     8.2.1.3.    OIT ensures that access enforcement mechanisms
                                 implemented within enterprise systems and applications
 
-State of Maine                  Of�ice of Information Technology                   Page 7 of 27
+State of Maine                  Office of Information Technology                   Page 7 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
-                               re�lect the authorization decisions documented in
+                               reflect the authorization decisions documented in
                                submitted and approved requests.
                     8.2.1.4.   OIT enforces restrictions on access by day, date, or time
-                               when required to support speci�ic operational, security, or
+                               when required to support specific operational, security, or
                                regulatory conditions.
           8.2.2.    Role-Based Access Control (AC-3(7))
-                    8.2.2.1.   OIT provisions access based on agency-de�ined user roles
+                    8.2.2.1.   OIT provisions access based on agency-defined user roles
                                that specify the systems, data, and resources each role may
                                access.
                     8.2.2.2.   Access assignments are validated during provisioning to
@@ -329,37 +332,37 @@ State of Maine                  Of�ice of Information Technology              
                                resource is re-accessed.
           8.2.4.    Release of Information to External Systems (AC-3(9))
                     8.2.4.1.   OIT releases information to external systems only when the
-                               receiving environment has agency-de�ined safeguards in
+                               receiving environment has agency-defined safeguards in
                                place that provide adequate protection for the information.
                     8.2.4.2.   Agencies validate that the external safeguards they
                                establish meet all applicable Federal, State, and agency
                                requirements.
                     8.2.4.3.   OIT applies procedural controls, such as print-release
-                               oversight or managed �ile transfer requirements, to prevent
+                               oversight or managed file transfer requirements, to prevent
                                unauthorized individuals from accessing released
                                information.
-          8.2.5.    Restricted Access to Speci�ic Information Types (AC-3(11))
+          8.2.5.    Restricted Access to Specific Information Types (AC-3(11))
                     8.2.5.1.   OIT, in coordination with agencies, restricts access to data
                                repositories containing regulated or sensitive information
 
-State of Maine                  Of�ice of Information Technology                  Page 8 of 27
+State of Maine                  Office of Information Technology                  Page 8 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
-                                such as FTI, PHI, CJI, and other classi�ication-based
+                                such as FTI, PHI, CJI, and other classification-based
                                 information types.
                     8.2.5.2.    Only users with a documented need to know and job-
-                                speci�ic responsibilities are authorized for access to such
+                                specific responsibilities are authorized for access to such
                                 data.
                     8.2.5.3.    Access restrictions are applied at the system, application, or
                                 data-element level depending on the sensitivity of the
                                 information.
-                    8.2.5.4.    agency approval work�lows to authorize any changes to an
+                    8.2.5.4.    agency approval workflows to authorize any changes to an
                                 application's access requirements after installation.
           8.2.6.    Individual Access to PII or PHI (AC-3(14)) – OIT supports agency-
-                    de�ined privacy practices by maintaining secure systems and access
+                    defined privacy practices by maintaining secure systems and access
                     controls that enable agencies to provide individuals access to their PII
-                    or PHI. Agencies are responsible for de�ining access criteria, handling
+                    or PHI. Agencies are responsible for defining access criteria, handling
                     requests, and ensuring compliance with applicable privacy regulations.
 8.3.      Separation of Duties (AC-5)
           8.3.1.    Both the agencies and OIT identify any required separation of duties for
@@ -383,16 +386,16 @@ State of Maine                  Of�ice of Information Technology              
                                 conducts information security testing of the information
                                 asset.
           8.3.2.    Agencies and OIT document separation-of-duties requirements when
-                    they apply and de�ine the access authorizations needed to support these
+                    they apply and define the access authorizations needed to support these
                     requirements.
 
-State of Maine                  Of�ice of Information Technology                   Page 9 of 27
+State of Maine                  Office of Information Technology                   Page 9 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
                      8.3.2.1.     Agencies collaborate with the application development
                                   managers and account managers to implement agency-
-                                  identi�ied, required information asset separation of duties
+                                  identified, required information asset separation of duties
                                   for OIT-managed systems.
 8.4.      Least Privilege (AC-6, (1), (2), (5), (6), (7), (8), (9), (10))
           8.4.1.     Agencies and OIT apply least privilege to all information assets by
@@ -411,7 +414,7 @@ State of Maine                  Of�ice of Information Technology              
                      8.4.1.3.     OIT requires that system administration accounts (for
                                   example, root access) be limited to the smallest group
                                   possible and be subject to the principle of least privilege.
-                     8.4.1.4.     OIT requires that administrators �irst log in as themselves
+                     8.4.1.4.     OIT requires that administrators first log in as themselves
                                   (ordinary user) before escalating privileges to the level of
                                   an administrator.
                      8.4.1.5.     OIT implements technical and procedural safeguards to
@@ -419,8 +422,8 @@ State of Maine                  Of�ice of Information Technology              
                                   actions or altering implemented security controls. These
                                   safeguards apply across all OIT supported systems and
                                   environments.
-          8.4.2.     OIT restricts privileged accounts on the information asset to de�ined
-                     personnel or roles (de�ined in the applicable security plan).
+          8.4.2.     OIT restricts privileged accounts on the information asset to defined
+                     personnel or roles (defined in the applicable security plan).
           8.4.3.     OIT audits the execution of privileged functions.
           8.4.4.     OIT supported information assets enforce separation between
                      privileged and non-privileged actions to prevent unauthorized
@@ -431,15 +434,15 @@ State of Maine                  Of�ice of Information Technology              
                      accounts or other credentials used to access privileged functions.
           8.4.6.     Privilege Review (AC-6(7))
 
-State of Maine                    Of�ice of Information Technology                   Page 10 of 27
+State of Maine                    Office of Information Technology                   Page 10 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
                       8.4.6.1.      Privileges assigned to elevated roles are reviewed at a
-                                    frequency de�ined by regulatory frameworks and agency
+                                    frequency defined by regulatory frameworks and agency
                                     security plans.
                       8.4.6.2.      Agency and OIT gatekeepers validate ongoing need for
-                                    elevated access using approved work�lows, including
+                                    elevated access using approved workflows, including
                                     Enterprise Ticketing System processes and role-based
                                     access reviews.
           8.4.7.      Privilege Levels for Code Execution (AC-6(8))
@@ -456,7 +459,7 @@ State of Maine                    Of�ice of Information Technology            
                       8.4.7.5.      Endpoint protection, operating system controls, and allow
                                     lists enforce privilege separation and prevent unauthorized
                                     privilege escalation.
-                      8.4.7.6.      These requirements apply to all agency-de�ined software,
+                      8.4.7.6.      These requirements apply to all agency-defined software,
                                     including locally installed applications, scripts, macros, and
                                     automation tools, regardless of platform or hosting
                                     environment.
@@ -464,8 +467,8 @@ State of Maine                    Of�ice of Information Technology            
                       activity is logged and monitored under the Audit and Accountability
                       Policy and Procedures (AU) 4.
           8.4.9.      Enforcement of Privileged Operation Requirements (AC-6(10)) -
-                      Privileged functions, including modi�ication of security or privacy
-                      con�igurations, may only be performed by personnel who possess the
+                      Privileged functions, including modification of security or privacy
+                      configurations, may only be performed by personnel who possess the
                       required authorizations. OIT supported systems enforce separation
                       between privileged and non-privileged functions to prevent
                       unauthorized execution.
@@ -474,7 +477,7 @@ State of Maine                    Of�ice of Information Technology            
 
 4 http://inet.state.me.us/oit/policies/documents/AuditAccountabilityPolicyProcedures.pdf
 
-State of Maine                       Of�ice of Information Technology                      Page 11 of 27
+State of Maine                       Office of Information Technology                      Page 11 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -484,7 +487,7 @@ State of Maine                       Of�ice of Information Technology         
                     8.5.1.2.    In rare cases, the CISO may approve State-owned or
                                 managed devices to connect to a partner’s corporate
                                 network for business reasons, requiring installation of the
-                                partner’s VPN application. The Information Security Of�ice
+                                partner’s VPN application. The Information Security Office
                                 will maintain an authorized list of approved VPN
                                 applications and track associated devices and use cases.
           8.5.2.    Split-Tunnel Restriction (AC-17) - Irrespective of anything else, under
@@ -494,9 +497,9 @@ State of Maine                       Of�ice of Information Technology         
                     remote partner’s corporate network.
           8.5.3.    In-State Remote Access (AC-17, (1), (2), (3), (4))
                     8.5.3.1.    Both the agencies and OIT must ensure that usage
-                                restrictions, con�iguration and connection requirements,
+                                restrictions, configuration and connection requirements,
                                 and implementation guidance for In-State Remote Access
-                                (see De�initions) to agency information assets are
+                                (see Definitions) to agency information assets are
                                 established, and that remote access is authorized prior to
                                 allowing connections, consistent with applicable federal
                                 laws, Executive orders, directives, policies, regulations,
@@ -505,13 +508,13 @@ State of Maine                       Of�ice of Information Technology         
                                            OIT requires that In-State Remote Access occur
                                            via established Virtual Private Networks (VPNs)
                                            utilizing multifactor authentication and host
-                                           veri�ication (host operating system checker and
+                                           verification (host operating system checker and
                                            antimalware).
-                                8.5.3.1.2. Secure tokens, assigned to speci�ic individuals,
+                                8.5.3.1.2. Secure tokens, assigned to specific individuals,
                                            are required for In-State Remote Access. These
                                            secure tokens are issued by OIT upon receipt of a
                                            request from authorized agency personnel.
-                                8.5.3.1.3. Of�ice 365 leases that allow remote access by
+                                8.5.3.1.3. Office 365 leases that allow remote access by
                                            trusted devices are granted for 30 days. Each
                                            time a device connects to the internal network,
                                            the lease is renewed.
@@ -520,16 +523,16 @@ State of Maine                       Of�ice of Information Technology         
                                            Remote Access, using a secure portal with
                                            automated, standard reporting capabilities.
 
-State of Maine                  Of�ice of Information Technology                 Page 12 of 27
+State of Maine                  Office of Information Technology                 Page 12 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
                                            8.5.3.1.4.1. Administrative tools are used to kill
                                                         rogue connections that are
-                                                        identi�ied.
+                                                        identified.
                                8.5.3.1.5. Cryptographic Protection for Remote Access
                                           (AC-17(2)) - OIT utilizes end-to-end VPN
-                                          encryption to protect the con�identiality and
+                                          encryption to protect the confidentiality and
                                           integrity of remote connections.
                                8.5.3.1.6. External Network Connection Restrictions
                                           (AC-17(3)) - OIT utilizes two distinct, dedicated
@@ -549,7 +552,7 @@ State of Maine                  Of�ice of Information Technology              
                                                         must comply with OIT’s enforced
                                                         security standards, including Multi-
                                                         Factor Authentication (MFA) and
-                                                        device compliance veri�ication.
+                                                        device compliance verification.
                                            8.5.3.1.7.2. Privileged remote activity is logged,
                                                         monitored, and subject to alerting
                                                         under the Audit and Accountability
@@ -561,14 +564,14 @@ State of Maine                  Of�ice of Information Technology              
                                                         to anomalies or unauthorized
                                                         activity as needed, consistent with
                                                         incident response and monitoring
-                                                        procedures de�ined under the Audit
+                                                        procedures defined under the Audit
                                                         and Accountability (AU) controls.
                                                         These records provide assessable
                                                         evidence of privileged activity and
                                                         support investigations and
-                                                        compliance veri�ication.
+                                                        compliance verification.
 
-State of Maine                  Of�ice of Information Technology                  Page 13 of 27
+State of Maine                  Office of Information Technology                  Page 13 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -579,8 +582,8 @@ State of Maine                  Of�ice of Information Technology              
                                            8.5.3.1.8.3. Automatic code execution disabled.
           8.5.4.    Short-Term Out-of-State Domestic Remote Access (AC-17, (1), (2),
                     (3), (4))
-                    8.5.4.1.   Personnel intending Short-Term (see De�initions) Out-of-
-                               State Domestic Remote Access (see De�initions) must make
+                    8.5.4.1.   Personnel intending Short-Term (see Definitions) Out-of-
+                               State Domestic Remote Access (see Definitions) must make
                                a request to their supervisor.
                     8.5.4.2.   The supervisor must acknowledge, and either approve or
                                deny the applicant personnel’s request. Should the
@@ -589,7 +592,7 @@ State of Maine                  Of�ice of Information Technology              
                                applicant personnel happen to be a State employee (as
                                opposed to a contractor), the supervisor ensures
                                compliance with the agency’s out-of-state travel approval
-                               work�low. Should the agency approve such out-of-state
+                               workflow. Should the agency approve such out-of-state
                                travel, then the State employee proceeds with the Short-
                                Term Out-of-State Domestic Remote Access.
                     8.5.4.4.   For contractors, the Short-Term Out-of-State Domestic
@@ -608,11 +611,11 @@ State of Maine                  Of�ice of Information Technology              
                                subjected to Foreign Remote Access.
                     8.5.5.2.   Compared to In-State Remote Access and Short-Term Out-
                                of-State Domestic Remote Access, Long-Term Out-of-State
-                               Domestic Remote Access (see De�initions) and Foreign
-                               Remote Access (see De�initions) demand additional review,
-                               and the related work�low is described below. Unless
+                               Domestic Remote Access (see Definitions) and Foreign
+                               Remote Access (see Definitions) demand additional review,
+                               and the related workflow is described below. Unless
 
-State of Maine                  Of�ice of Information Technology                Page 14 of 27
+State of Maine                  Office of Information Technology                Page 14 of 27
 
              Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -660,7 +663,7 @@ State of Maine                  Of�ice of Information Technology              
 
 5 https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html/
 
-State of Maine                        Of�ice of Information Technology                    Page 15 of 27
+State of Maine                        Office of Information Technology                    Page 15 of 27
 
              Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -679,13 +682,13 @@ State of Maine                        Of�ice of Information Technology        
                                                                personnel;
                                                   8.5.5.3.4.3. The full list of information assets the
                                                                applicant personnel will access, and
-                                                               the data classi�ication of such assets.
-                                                               (See the Data Classi�ication Policy 6
+                                                               the data classification of such assets.
+                                                               (See the Data Classification Policy 6
                                                                for more details);
                                                   8.5.5.3.4.4. The projected timeline of the Long-
                                                                Term Out-of-State Domestic Remote
                                                                Access or Foreign Remote Access
-                                                               request (see de�initions of Long-
+                                                               request (see definitions of Long-
                                                                Term and Short-Term);
                                                   8.5.5.3.4.5. The device(s) that would be used for
                                                                the Long-Term Out-of-State
@@ -703,9 +706,9 @@ State of Maine                        Of�ice of Information Technology        
                                                                State Domestic Remote Access or
                                                                Foreign Remote Access request; and
 
-6 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/DataClassi�icationPolicy.pdf
+6 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/DataClassificationPolicy.pdf
 
-State of Maine                        Of�ice of Information Technology                            Page 16 of 27
+State of Maine                        Office of Information Technology                            Page 16 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -718,11 +721,11 @@ State of Maine                        Of�ice of Information Technology        
                                            8.5.5.3.6.1. Conducts a risk assessment of the
                                                         destination;
                                            8.5.5.3.6.2. Provides a recommendation to the
-                                                        Chief Information Security Of�icer
+                                                        Chief Information Security Officer
                                                         (CISO), who either approves or
                                                         denies the request. Denied requests
                                                         are provided to the Chief
-                                                        Information Of�icer (CIO) for a �inal
+                                                        Information Officer (CIO) for a final
                                                         determination; and
                                            8.5.5.3.6.3. If approved by the CISO/CIO, the
                                                         ticket is handed off to other OIT
@@ -751,7 +754,7 @@ State of Maine                        Of�ice of Information Technology        
                                8.5.5.3.9. Irrespective of the supervisor’s approval,
                                           depending upon the assessed risk to State
 
-State of Maine                  Of�ice of Information Technology                  Page 17 of 27
+State of Maine                  Office of Information Technology                  Page 17 of 27
 
              Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -767,7 +770,7 @@ State of Maine                  Of�ice of Information Technology              
                                                  Amber+Strict, and TLP: Red data may not be
                                                  received, processed, stored, transmitted, or
                                                  disposed of by information assets located
-                                                 overseas (See the Data Classi�ication Policy 7 for
+                                                 overseas (See the Data Classification Policy 7 for
                                                  more details).
           8.5.6.       Disconnect/Disable Remote Access (AC-17(9)) - OIT, with support
                        from the agencies, must have the ability to expeditiously disconnect
@@ -788,16 +791,16 @@ State of Maine                  Of�ice of Information Technology              
                        8.5.6.3.      Networking, CIS, or Client Tech management will notify the
                                      CISO of the actions taken.
 8.6.      Wireless Access (AC-18, (1), (3)) - Both the agencies and OIT must ensure that
-          usage restrictions, con�iguration and connection requirements, and
+          usage restrictions, configuration and connection requirements, and
           implementation guidance for wireless access to agency information assets are
           established and that wireless access is authorized prior to allowing connections,
           consistent with applicable Federal laws, Executive orders, directives, policies,
           regulations, standards, and guidance.
 
-7 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/DataClassi�icationPolicy.pdf
-8 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/NetworkDeviceManagementPolicy.pdf
+7 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/DataClassificationPolicy.pdf
+8 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/NetworkDeviceManagementPolicy.pdf
 
-State of Maine                        Of�ice of Information Technology                            Page 18 of 27
+State of Maine                        Office of Information Technology                            Page 18 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -805,12 +808,12 @@ State of Maine                        Of�ice of Information Technology        
                     agencies comply with the wireless access methods provided by OIT
                     when accessing the State network. Wireless access points are:
                     8.6.1.1.     SOM AIRE: The State of Maine’s secured wireless network,
-                                 two-factor authentication: Certi�icate and AD credentials;
+                                 two-factor authentication: Certificate and AD credentials;
                     8.6.1.2.     SOM GUEST: The wireless network for temporary,
                                  incidental connection of vendors, contractors, or business
                                  partners. It is not intended for use with guests for more
                                  than 6 days, nor for self-sponsored personal devices (see
-                                 De�initions). User audits identifying “permanent type”
+                                 Definitions). User audits identifying “permanent type”
                                  connections on the SOM GUEST can lead to charges of
                                  network access rates to the agency.
           8.6.2.    Unauthorized Wireless Access Point Restrictions (AC-18(1)) – OIT
@@ -820,10 +823,10 @@ State of Maine                        Of�ice of Information Technology        
                     restrictions and access controls are integral to all wireless service:
                     8.6.3.1.     Encryption protection is enabled;
                     8.6.3.2.     SOM AIRE access points are placed in secure areas;
-                    8.6.3.3.     A �irewall is implemented between public access and the
+                    8.6.3.3.     A firewall is implemented between public access and the
                                  entire network;
                     8.6.3.4.     Organizational policy related to wireless client access
-                                 con�iguration and use is documented by OIT;
+                                 configuration and use is documented by OIT;
                     8.6.3.5.     Wireless intrusion and detection system(s) are employed.
           8.6.4.    Compensating Wireless Security Controls (AC-18, (1), (3)) – OIT
                     employs compensating controls in lieu of select wireless access controls
@@ -833,7 +836,7 @@ State of Maine                        Of�ice of Information Technology        
                     8.6.4.2.     Machine (MAC) address authentication does not take place;
                                  instead, AD authentication is utilized;
                     8.6.4.3.     Static IP addresses are not used for client devices; instead,
-                                 Dynamic Host Con�iguration Protocol (DHCP) is utilized;
+                                 Dynamic Host Configuration Protocol (DHCP) is utilized;
                                  and
                     8.6.4.4.     Wireless activity monitoring, recording, and review is not
                                  conducted on a regular basis; instead, OIT has overall
@@ -841,18 +844,18 @@ State of Maine                        Of�ice of Information Technology        
                     8.6.4.5.     Disable Wireless Capabilities Prior to Deployment (AC-
                                  18(3)) – OIT disables wireless networking capabilities on
 
-State of Maine                   Of�ice of Information Technology                   Page 19 of 27
+State of Maine                   Office of Information Technology                   Page 19 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
                                     system components prior to deployment, enabling them
-                                    only when required to meet agency needs or as speci�ied in
+                                    only when required to meet agency needs or as specified in
                                     approved policy.
           8.6.5.      Wireless Authentication and Encryption Requirements (AC-18(1))
                       Wireless access is protected using authentication and encryption.
           8.6.6.      DHCP Deployment and Wireless Provisioning Controls (AC-18(1)) –
                       OIT uses DHCP for streamlining deployment and increased security.
-                      DHCP allows wireless access points to be sent to the �ield without being
+                      DHCP allows wireless access points to be sent to the field without being
                       pre-provisioned or primed. The wireless access points are lightweight
                       and cannot be accessed until administrative credentials are pushed to
                       them from the controller. This procedure was approved for use by the
@@ -865,7 +868,7 @@ State of Maine                   Of�ice of Information Technology             
                       allowable.
 8.7.      Access Control for Mobile Devices (AC-19, (5))
           8.7.1.      Mobile Device Usage Restrictions (AC-19) - Both the agencies and
-                      OIT must ensure that usage restrictions, con�iguration and connection
+                      OIT must ensure that usage restrictions, configuration and connection
                       requirements, and implementation guidance for mobile device access to
                       agency information assets are established and that wireless access is
                       authorized prior to allowing connections, consistent with applicable
@@ -881,12 +884,12 @@ State of Maine                   Of�ice of Information Technology             
                                     8.7.1.1.2. Mobile Device Encryption Requirements,
                                                including the use of either full-device encryption
                                                or container-based encryption to protect the
-                                               con�identiality and integrity of organizational
+                                               confidentiality and integrity of organizational
 
 9 https://www.maine.gov/oit/policies/SystemInformationIntegrityPolicy.pdf
 10 https://www.maine.gov/oit/policies/MobileDevicePolicy.pdf
 
-State of Maine                      Of�ice of Information Technology                 Page 20 of 27
+State of Maine                      Office of Information Technology                 Page 20 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -899,9 +902,9 @@ State of Maine                      Of�ice of Information Technology          
                                                 devices to information assets;
                                      8.7.1.2.2. Enforces requirements for the connection of
                                                 mobile devices to information assets; and
-                                     8.7.1.2.3. Issues specially con�igured mobile devices to
+                                     8.7.1.2.3. Issues specially configured mobile devices to
                                                 individuals traveling to locations that the
-                                                organization deems to be of signi�icant risk, in
+                                                organization deems to be of significant risk, in
                                                 accordance with applicable agency and OIT
                                                 policies and procedures.
           8.7.2.      Printers used to conduct State of Maine business must only connect to
@@ -925,10 +928,10 @@ State of Maine                      Of�ice of Information Technology          
           management categories. They will be retained for a minimum of six years after
 
 11 https://legislature.maine.gov/statutes/5/title5ch163sec0.html
-12 https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-�iles/waiver.pdf
+12 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/waiver.pdf
 13 https://www.maine.gov/oit/policies-standards
 
-State of Maine                        Of�ice of Information Technology                 Page 21 of 27
+State of Maine                        Office of Information Technology                 Page 21 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -941,63 +944,63 @@ State of Maine                        Of�ice of Information Technology        
           technology infrastructure and systems, as well as security plans, procedures, or
           risk assessments. Information contained in these records may be disclosed to the
           Maine State Legislature or, in the case of a political or administrative subdivision,
-          to municipal of�icials or board members under conditions that protect the
+          to municipal officials or board members under conditions that protect the
           information from further disclosure. Any aggrieved person seeking relief for an
           alleged violation of the FOAA may bring suit in any Superior Court in the State.
 
-14 https://www.maine.gov/sos/sites/maine.gov.sos/�iles/content/assets/GS1Administrative.pdf
+14 https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/GS1Administrative.pdf
 15 https://legislature.maine.gov/statutes/1/title1sec402.html
 
-State of Maine                       Of�ice of Information Technology                     Page 22 of 27
+State of Maine                       Office of Information Technology                     Page 22 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
-13.0.     De�initions
+13.0.     Definitions
 13.1.     Access Approval Process: The method by which a user’s request for access to an
-          information asset is reviewed, veri�ied, and authorized in accordance with
+          information asset is reviewed, verified, and authorized in accordance with
           applicable policy and least-privilege principles.
 13.2.     Access Control List (ACL): A ruleset applied to network devices, systems, or
-          applications to permit or deny communication based on de�ined criteria such as
+          applications to permit or deny communication based on defined criteria such as
           protocol, port, source address, or destination address.
-13.3.     Access Control: The process of granting or denying speci�ic requests to 1) obtain
+13.3.     Access Control: The process of granting or denying specific requests to 1) obtain
           and use information and related information processing services; and 2) enter
-          speci�ic physical facilities (for example, Federal buildings, military establishments,
+          specific physical facilities (for example, Federal buildings, military establishments,
           border crossing entrances).
 13.4.     Active Directory (AD): The State of Maine’s enterprise directory service that
           provides centralized authentication, authorization, account management, and
           policy enforcement.
-13.5.     Agency Data Custodian: Agency of�icial, who, based on his or her position, is a
-          �iduciary owner of speci�ic agency information assets. For instance, the Labor
+13.5.     Agency Data Custodian: Agency official, who, based on his or her position, is a
+          fiduciary owner of specific agency information assets. For instance, the Labor
           Bureau of Unemployment Compensation Director (or designee) is the Agency Data
           Custodian for Unemployment Compensation Information Assets, and the
-          Department of Health and Human Services Of�ice of Family Independence Director
-          (or designee) is the Agency Data Custodian for Bene�its Information Assets.
+          Department of Health and Human Services Office of Family Independence Director
+          (or designee) is the Agency Data Custodian for Benefits Information Assets.
 13.6.     Application Owner: The individual within the OIT responsible for the
-          management, security, and operational oversight of speci�ic information assets or
+          management, security, and operational oversight of specific information assets or
           applications
 13.7.     Authentication: The process of verifying the identity of a user, process, or device as
           a prerequisite to granting access to an information asset.
 13.8.     Authorization: The process of granting an authenticated user permission to access
-          speci�ic information, systems, or services based on approved rights and privileges.
+          specific information, systems, or services based on approved rights and privileges.
 13.9.     Authorized User: An individual who has approved access to an information asset to
           perform job responsibilities.
 13.10. Availability: Timely and reliable access to and use of information assets.
 13.11. Boundary Protection: The set of controls used to monitor and restrict information
-       �low across network boundaries and security domains.
-13.12. Con�identiality: The state of being kept private or secret, including preserving
+       flow across network boundaries and security domains.
+13.12. Confidentiality: The state of being kept private or secret, including preserving
        authorized restrictions on information access and disclosure, including means for
        protecting personal privacy and proprietary information.
 13.13. Compensating Controls: Alternative security controls used to satisfy a requirement
        when the primary control cannot be implemented due to operational or technical
        limitations.
 
-State of Maine                    Of�ice of Information Technology                  Page 23 of 27
+State of Maine                    Office of Information Technology                  Page 23 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
-13.14. Controlled Unclassi�ied Information (CUI): Information that requires safeguarding
+13.14. Controlled Unclassified Information (CUI): Information that requires safeguarding
        or dissemination controls pursuant to applicable law, regulation, or government-
-       wide policy, but is not classi�ied.
+       wide policy, but is not classified.
 13.15. Data Mining: The automated or large-scale analysis of data sets to discover
        patterns, relationships, or anomalies that may indicate unauthorized access or
        misuse.
@@ -1007,7 +1010,7 @@ State of Maine                    Of�ice of Information Technology            
        where State of Maine personnel remotely access State of Maine information
        asset(s) from a location outside the United States, U.S. territories, embassies, or
        military installations.
-13.18. Group Policy Object (GPO): A con�iguration management mechanism used within
+13.18. Group Policy Object (GPO): A configuration management mechanism used within
        AD to enforce security settings and standardize system behavior.
 13.19. Human Resources Management System (HRMS): The system used by the State of
        Maine to manage personnel records and processes, including automated account
@@ -1018,8 +1021,8 @@ State of Maine                    Of�ice of Information Technology            
 13.21. Incident Response: The actions taken to detect, analyze, contain, remediate, and
        recover from a cybersecurity or operational incident.
 13.22. Information Assets: Used interchangeably with Information Systems. A discrete,
-       identi�iable piece of information technology, including hardware, software,
-       �irmware, systems, services, and related technology assets used to execute work on
+       identifiable piece of information technology, including hardware, software,
+       firmware, systems, services, and related technology assets used to execute work on
        behalf of OIT or another State agency. (National Institute of Standards and
        Technology (NIST) Special Publication (SP) 800-30).
 13.23. Information Technology Service Management (ITSM): The formalized framework
@@ -1028,23 +1031,23 @@ State of Maine                    Of�ice of Information Technology            
 13.24. In-State Remote Access: The more common, and default, variety of Remote Access,
        where State of Maine personnel remotely access State of Maine information
        asset(s) from a location inside the State of Maine, but outside a State of Maine
-       of�ice location.
+       office location.
 13.25. Integrity: The accuracy and consistency (validity) of data over its lifecycle.
-       Guarding the integrity of information assets against improper modi�ication or
+       Guarding the integrity of information assets against improper modification or
        destruction includes ensuring information nonrepudiation and authenticity.
 13.26. Logical Session: A user-initiated interaction with a system that begins at
        authentication and ends when the user logs out, or the system terminates the
        session.
 
-State of Maine                  Of�ice of Information Technology                  Page 24 of 27
+State of Maine                  Office of Information Technology                  Page 24 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
 13.27. Long-term: 30 days or more.
-13.28. Mobile Device Management (MDM): Technology used to manage, secure, con�igure,
+13.28. Mobile Device Management (MDM): Technology used to manage, secure, configure,
        and monitor mobile devices used to access State information assets.
 13.29. Nonpublic Information: Information that is not authorized for public release,
-       including con�idential, sensitive, proprietary, or legally restricted data.
+       including confidential, sensitive, proprietary, or legally restricted data.
 13.30. Out-of-State Domestic Remote Access: A less common variety of Remote Access,
        where State of Maine personnel remotely access State of Maine information
        asset(s) from a location outside the State of Maine, but within the United States,
@@ -1053,8 +1056,8 @@ State of Maine                  Of�ice of Information Technology              
        personal technology capable of storing, transmitting, or receiving information.
        Include the following categories:
           13.31.1.   Portable cartridge or disk-based, removable storage media (for
-                     example, �loppy disks, compact disks, USB �lash drives, external hard
-                     drives, and other �lash memory cards or drives that contain nonvolatile
+                     example, floppy disks, compact disks, USB flash drives, external hard
+                     drives, and other flash memory cards or drives that contain nonvolatile
                      memory).
           13.31.2.   Portable computing and communication devices with information
                      storage capability (for example, notebook/laptop computers, personal
@@ -1064,7 +1067,7 @@ State of Maine                  Of�ice of Information Technology              
                      an individual, able to wirelessly transmit or receive information, and
                      have local, nonremovable data storage and a self-contained power
                      source.
-13.32. Personally Identi�iable Information (PII): Information that can be used to
+13.32. Personally Identifiable Information (PII): Information that can be used to
        distinguish or trace an individual’s identity.
 13.33. Principle of Least Privilege: A security principle whereby users are assigned the
        minimum access necessary to perform their job responsibilities. Access is granted
@@ -1074,14 +1077,14 @@ State of Maine                  Of�ice of Information Technology              
        administrative access to networks and devices and are separate from users’
        administrative access to their own workstations.
 13.35. Remote Access: Access to State information assets initiated from outside a State of
-       Maine of�ice location.
+       Maine office location.
 13.36. Remote Access VPN: A Remote Access VPN differs from a Site-to-Site (S2S) VPN
-       (See https://www.maine.gov/oit/sites/maine.gov.oit/�iles/inline-
-       �iles/SiteToSiteVPNPolicy.pdf for more information). An S2S VPN connects two
+       (See https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-
+       files/SiteToSiteVPNPolicy.pdf for more information). An S2S VPN connects two
        different corporate networks through an encrypted tunnel. Whereas a Remote
        Access VPN connects an individual device to a corporate network through an
 
-State of Maine                   Of�ice of Information Technology                Page 25 of 27
+State of Maine                   Office of Information Technology                Page 25 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
@@ -1102,7 +1105,7 @@ State of Maine                   Of�ice of Information Technology             
 13.39. Session Termination: A system-enforced end to a logical session due to user logout,
        timeout, or security controls.
 13.40. Short-Term: Fewer than 30 days.
-13.41. Trust Relationship: A formal or implicit agreement de�ining the level of assurance
+13.41. Trust Relationship: A formal or implicit agreement defining the level of assurance
        between organizations, permitting limited reliance on each other’s security
        controls.
 14.0.     Abbreviations
@@ -1110,29 +1113,29 @@ State of Maine                   Of�ice of Information Technology             
 14.2.     AD:        Active Directory
 14.3.     AT:        Awareness and Training
 14.4.     CA:        Security Assessment and Authorization
-14.5.     CISO:      Chief Information Security Of�icer
-14.6.     CUI:       Controlled Unclassi�ied Information
+14.5.     CISO:      Chief Information Security Officer
+14.6.     CUI:       Controlled Unclassified Information
 14.7.     DAFS:      Department of Administrative and Financial Services
 14.8.     FOAA:      [Maine] Freedom of Access Act
 14.9.     GPO:       Group Policy Object
 14.10. HRMS:         Human Resources Management System
-14.11. ISO:          OIT Information Security Of�ice
+14.11. ISO:          OIT Information Security Office
 14.12. ITSM:         Information Technology Service Management (i.e. Enterprise
                      Ticketing System)
 14.13. MOA:          Memorandum of Agreement
 14.14. NIST:         National Institute of Standards and Technology
-14.15. OIT:          [Maine] Of�ice of Information Technology
+14.15. OIT:          [Maine] Office of Information Technology
 
-State of Maine                  Of�ice of Information Technology               Page 26 of 27
+State of Maine                  Office of Information Technology               Page 26 of 27
 
             Access Control Procedures for Users (AC-2, 3, 5, 6, 17, 18, and 19)
 
-14.16. PII:          Personally Identi�iable Information
+14.16. PII:          Personally Identifiable Information
 14.17. SLA:          Service Level Agreement
 14.18. VPN:          Virtual Private Network
 
-State of Maine                  Of�ice of Information Technology              Page 27 of 27
+State of Maine                  Office of Information Technology              Page 27 of 27
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters).
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to no character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered pages), not from a dictionary. Nothing else was changed for this.

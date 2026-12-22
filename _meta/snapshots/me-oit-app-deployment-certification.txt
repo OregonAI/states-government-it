@@ -39,7 +39,7 @@
         upload speeds. Broadband provides high speed internet access via multiple types of
         technologies including fiber optics, wireless, cable, Digital Subscriber Line (DSL), and
 
-State of Maine                   Of�ice of Information Technology                     Page 1 of 7
+State of Maine                   Office of Information Technology                     Page 1 of 7
 
         satellite.
 
@@ -91,7 +91,7 @@ State of Maine                   Of�ice of Information Technology             
 
 1 https://legislature.maine.gov/statutes/5/title5ch163sec0.html
 
-State of Maine                         Of�ice of Information Technology               Page 2 of 7
+State of Maine                         Office of Information Technology               Page 2 of 7
 
         Code-Low Code applications will apply to a selection of scalable and adaptive data
         management platforms. For No Code-Low Code applications, deployment certification
@@ -143,7 +143,7 @@ State of Maine                         Of�ice of Information Technology       
                Information Security Officer for Security, etc.), no further State personnel
                testing is required for that item. Should there be deficiencies, then additional
 
-State of Maine                    Of�ice of Information Technology                   Page 3 of 7
+State of Maine                    Office of Information Technology                   Page 3 of 7
 
                  testing must be conducted by either the vendor or by State personnel, until
                  acceptable results are achieved.
@@ -196,7 +196,7 @@ State of Maine                    Of�ice of Information Technology            
 
         5.2.2 Accessibility Test: The application must be tested to ensure its compliance
 
-State of Maine                     Of�ice of Information Technology                   Page 4 of 7
+State of Maine                     Office of Information Technology                   Page 4 of 7
 
                     with our Digital Accessibility Policy 2. The accessibility team establishes the
                     testing and assessment criteria and provides guidance. Testing may be
@@ -250,7 +250,7 @@ State of Maine                     Of�ice of Information Technology           
 3
     https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/DataClassificationPolicy.pdf
 
-State of Maine                             Of�ice of Information Technology                           Page 5 of 7
+State of Maine                             Office of Information Technology                           Page 5 of 7
 
                    Portability and Accountability Act (HIPAA), Family Educational Rights and
                    Privacy Act (FERPA), and Children's Online Privacy Protection Act (COPPA).
@@ -302,7 +302,7 @@ State of Maine                             Of�ice of Information Technology   
 4
     https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/VulnerablityScanningProcedure.pdf
 
-State of Maine                            Of�ice of Information Technology                               Page 6 of 7
+State of Maine                            Office of Information Technology                               Page 6 of 7
 
         5.2.9 End-to-End Test: This test is to prove out the functionality in an environment
               that replicates the production environment. To replicate a production
@@ -331,4 +331,4 @@ State of Maine                            Of�ice of Information Technology    
 6 http://maine.gov/oit/policies/waiver.pdf
 7 https://www.maine.gov/oit/policies-standards
 
-State of Maine                       Of�ice of Information Technology              Page 7 of 7
+State of Maine                       Office of Information Technology              Page 7 of 7

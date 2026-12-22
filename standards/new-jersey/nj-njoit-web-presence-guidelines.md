@@ -11,14 +11,16 @@ issuing_body: New Jersey Office of Information Technology
 source_url: https://www.nj.gov/it/docs/NJ_Web_Presence_Guidelines.pdf
 source_format: pdf
 retrieved: '2026-11-11'
-source_sha256: 1cecc9532da2bb6279eac77c4cbad3e1b0cc664ae45b967aff00fc1dafefc0ba
+source_sha256: 27a8db87872fc03f2dca206554b2fb20655532fbd76d86a4540e2d8b83080d7c
 effective_date: null
 source_version: ''
 status: current
 content_mode: verbatim
 conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
-  letters).
+  letters). The damaged leader lines of the table of contents on page 5 (a backspace and a run of U+FFFD
+  in the text layer) were replaced by spaces; every title and page number is kept, as are the leader lines
+  that read as underscores.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -116,63 +118,63 @@ A secure connection safeguards any sensitive data that is being sent between two
 preventing criminals from reading and modifying any information transferred, including personal
 identifiable information.
 
-                           Contents                                         Data Tables�������������������������������������������� 15
-                                                                            Hero Image�������������������������������������������� 16
-                                                                            Examples of Hero Image Sliders��������������������������� 17
+                           Contents                                         Data Tables                                              15
+                                                                            Hero Image                                              16
+                                                                            Examples of Hero Image Sliders                             17
 Identity____________________________________________________ 1
-                                                                          Navigation���������������������������������������������� 18
-  Header and Footer���������������������������������������� 1
-                                                                            Drop-down Menu��������������������������������������� 18
-    Desktop View Port��������������������������������������� 1
-                                                                            Drop-down Mega Menu��������������������������������� 18
-    Tablet and Phone View Ports������������������������������� 2
-                                                                            Hamburger Menu��������������������������������������� 19
-  Search�������������������������������������������������� 3
-                                                                            Breadcrumbs������������������������������������������ 19
-    Global State of NJ header with search open������������������� 3
-                                                                            Accordion Menu���������������������������������������� 20
-  Translate������������������������������������������������� 3
-                                                                            Accordion Menu with Tabs�������������������������������� 20
-    Global State of NJ header with translate open����������������� 3
-                                                                            In-Page Links������������������������������������������� 21
-  Logo Placement in Header���������������������������������� 4
-                                                                            Modal������������������������������������������������ 22
-    Primary navigation menu bar with color��������������������� 4
+                                                                          Navigation                                                18
+  Header and Footer                                          1
+                                                                            Drop-down Menu                                         18
+    Desktop View Port                                         1
+                                                                            Drop-down Mega Menu                                   18
+    Tablet and Phone View Ports                                 2
+                                                                            Hamburger Menu                                         19
+  Search                                                    3
+                                                                            Breadcrumbs                                            19
+    Global State of NJ header with search open                     3
+                                                                            Accordion Menu                                          20
+  Translate                                                   3
+                                                                            Accordion Menu with Tabs                                  20
+    Global State of NJ header with translate open                   3
+                                                                            In-Page Links                                             21
+  Logo Placement in Header                                    4
+                                                                            Modal                                                  22
+    Primary navigation menu bar with color                       4
                                                                         Compositions______________________________________________ 23
-    Primary navigation menu bar with no color������������������� 4
-                                                                          Cards with Slider����������������������������������������� 23
-  Division Header������������������������������������������� 5
-                                                                          Cards with no Slider�������������������������������������� 24
-  Program Header������������������������������������������ 6
-                                                                          Cards Grouped with Header�������������������������������� 25
-  Statewide Alert������������������������������������������� 7
-                                                                          Cards with no image�������������������������������������� 26
-  Department Alert����������������������������������������� 7
-                                                                          Large Feature Card��������������������������������������� 27
-  Typography���������������������������������������������� 8
-                                                                          Cards with Icons����������������������������������������� 28
+    Primary navigation menu bar with no color                     4
+                                                                          Cards with Slider                                           23
+  Division Header                                             5
+                                                                          Cards with no Slider                                        24
+  Program Header                                            6
+                                                                          Cards Grouped with Header                                  25
+  Statewide Alert                                             7
+                                                                          Cards with no image                                        26
+  Department Alert                                           7
+                                                                          Large Feature Card                                         27
+  Typography                                                8
+                                                                          Cards with Icons                                           28
 Components_______________________________________________ 10
-                                                                          Layout of logos only�������������������������������������� 28
-  Border Radius������������������������������������������� 10
-                                                                          Social Media Feeds��������������������������������������� 28
-  In-page Alerts������������������������������������������� 10
+                                                                          Layout of logos only                                        28
+  Border Radius                                             10
+                                                                          Social Media Feeds                                         28
+  In-page Alerts                                             10
                                                                           Spacing Between Rows of
-  Carousel/Slider Controls����������������������������������� 10
-                                                                          Composition Groups�������������������������������������� 29
-  Buttons������������������������������������������������� 11
+  Carousel/Slider Controls                                     10
+                                                                          Composition Groups                                        29
+  Buttons                                                   11
                                                                         Grid Layout________________________________________________ 30
-  Form��������������������������������������������������� 12
+  Form                                                     12
                                                                         Page Layout Examples_______________________________________ 31
-  Cards�������������������������������������������������� 13
+  Cards                                                    13
                                                                         Terminology, Usage, and Spelling______________________________ 34
-    Card with Image���������������������������������������� 13
+    Card with Image                                          13
                                                                         Application________________________________________________ 35
-    Card with out Image������������������������������������� 14
-                                                                          Branding ����������������������������������������������� 35
-    Card with Icon����������������������������������������� 14
-                                                                          Usability������������������������������������������������ 39
-    Card with List of Links����������������������������������� 14
-    Archive List�������������������������������������������� 15
+    Card with out Image                                       14
+                                                                          Branding                                                  35
+    Card with Icon                                           14
+                                                                          Usability                                                  39
+    Card with List of Links                                     14
+    Archive List                                              15
 
                 Identity                                                                                                                                                                                                                            NJ Web Presence Guidelines
 Header and Footer
@@ -1373,4 +1375,4 @@ help them correct mistakes.
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters).
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The damaged leader lines of the table of contents on page 5 (a backspace and a run of U+FFFD in the text layer) were replaced by spaces; every title and page number is kept, as are the leader lines that read as underscores.
