@@ -2,9 +2,12 @@
 infobank pages. Fixtures are cut from the bytes the sources served on 2026-11-11."""
 import importlib
 import json
+import re
 from pathlib import Path
 
 import pytest
+
+from src import states
 
 FX = Path(__file__).parent.parent / "fixtures" / "new-jersey"
 nj = importlib.import_module("src.states.new-jersey")
@@ -115,3 +118,34 @@ def test_an_order_takes_effect_on_the_day_it_prints_as_signed(printed, iso):
 def test_only_orders_get_a_date_from_their_signing_line():
     assert nj.effective_date("GIVEN, under my hand and seal this 1st day of June, Two Thousand and Seventeen", "policy") is nj.UNHANDLED
     assert nj.effective_date("no signing line here", "executive_order") is nj.UNHANDLED
+
+
+# ---- the leader lines of a table of contents (issue #89) ---------------------------------------
+
+# The committed snapshot itself: 20 MB, so not copied into fixtures.
+GUIDE = (Path(__file__).resolve().parents[2] / "_meta" / "snapshots" / "nj-njoit-web-presence-guidelines.pdf").read_bytes()
+
+# Every title and page number of the contents, read from page 5 rendered with pdftoppm.
+CONTENTS = """Identity:1 Header and Footer:1 Desktop View Port:1 Tablet and Phone View Ports:2 Search:3
+Global State of NJ header with search open:3 Translate:3 Global State of NJ header with translate open:3
+Logo Placement in Header:4 Primary navigation menu bar with color:4 Primary navigation menu bar with no color:4
+Division Header:5 Program Header:6 Statewide Alert:7 Department Alert:7 Typography:8 Components:10 Border Radius:10
+In-page Alerts:10 Carousel/Slider Controls:10 Buttons:11 Form:12 Cards:13 Card with Image:13 Card with out Image:14
+Card with Icon:14 Card with List of Links:14 Archive List:15 Data Tables:15 Hero Image:16
+Examples of Hero Image Sliders:17 Navigation:18 Drop-down Menu:18 Drop-down Mega Menu:18 Hamburger Menu:19
+Breadcrumbs:19 Accordion Menu:20 Accordion Menu with Tabs:20 In-Page Links:21 Modal:22 Compositions:23
+Cards with Slider:23 Cards with no Slider:24 Cards Grouped with Header:25 Cards with no image:26 Large Feature Card:27
+Cards with Icons:28 Layout of logos only:28 Social Media Feeds:28 Composition Groups:29 Grid Layout:30
+Page Layout Examples:31 Terminology, Usage, and Spelling:34 Application:35 Branding:35 Usability:39"""
+
+
+def test_the_contents_keeps_every_title_and_page_number_and_loses_the_damaged_leader_lines():
+    t = states.to_text(GUIDE, "pdf", "standard", "new-jersey")
+    assert "\ufffd" not in t and "\x08" not in t
+    start = t.index("Contents\n") if "Contents\n" in t else t.index("Contents")
+    contents = t[start:t.index("Branding", start) + 600]
+    entries = [e.strip().rsplit(":", 1) for e in re.split(r"(?<=:\d)\s+|(?<=:\d\d)\s+", CONTENTS)]
+    assert len(entries) == 56
+    for title, page in entries:
+        # the leader is gone (spaces), or is the underscore line that the text layer reads correctly
+        assert re.search(rf"{re.escape(title)} ?(?: +|_+ ?){page}(?!\d)", contents), (title, page)
