@@ -25,7 +25,8 @@ import re
 import subprocess
 from pathlib import Path
 
-from src.ingest_common import _LIGATURES, _squash, paragraph_html_to_text
+from src.ingest_common import (_LIGATURES, _squash, paragraph_html_to_text, restore_ligature_holes,
+                               tool_text)
 from src.states import UNHANDLED
 
 _FORMAT = "nmos-chapter-slice/1"
@@ -40,8 +41,8 @@ _RULE_BLOCK = 700
 
 def _pdf_pages(raw: bytes) -> list[str]:
     """`pdftotext -layout` of the chapter PDF, one string per page."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace")
+    text = tool_text(subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
+                                    check=True).stdout, "pdftotext")
     pages = text.split("\f")
     if len(pages) > 1 and not pages[-1].strip():
         pages.pop()
@@ -169,7 +170,7 @@ def _bundle_to_text(raw: bytes, slice_: dict | None) -> str:
 
 def to_text(raw, fmt, doc_type, slice_, host):
     if fmt == "json" and doc_type == "statute":
-        return _bundle_to_text(raw, slice_)
+        return restore_ligature_holes(_bundle_to_text(raw, slice_))      # the bundle holds PDF pages
     if fmt == "html" and doc_type == "rule":
         return paragraph_html_to_text(raw)          # the SRCA's NMAC pages are Word-exported HTML
     return None

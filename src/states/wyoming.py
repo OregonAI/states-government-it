@@ -9,7 +9,7 @@ import re
 import subprocess
 from pathlib import Path
 
-from src.ingest_common import _MONTHS, _squash, pdf_to_text
+from src.ingest_common import _MONTHS, _squash, pdf_to_text, tool_text
 from src.states import UNHANDLED
 
 
@@ -89,7 +89,7 @@ def slice_sections(text: str, start: str, end_before: str) -> str:
 
 
 def _pdf_moddate(raw: bytes) -> str:
-    out = subprocess.run(["pdfinfo", "-"], input=raw, capture_output=True, check=True).stdout.decode("utf-8", "replace")
+    out = tool_text(subprocess.run(["pdfinfo", "-"], input=raw, capture_output=True, check=True).stdout, "pdfinfo")
     m = re.search(r"^ModDate:\s*(.+)$", out, flags=re.M)
     return m.group(1).strip() if m else ""
 
