@@ -51,16 +51,45 @@ _LIGATURES = {"\ufb00": "ff", "\ufb01": "fi", "\ufb02": "fl", "\ufb03": "ffi",
               "\ufb04": "ffl", "\ufb05": "st", "\ufb06": "st"}
 
 
-def pdf_to_text(raw: bytes, no_text_pages=()) -> str:
+def restore_ligature_holes(text: str, holes: dict[str, str] | None = None) -> str:
+    """`text` with each word of `holes` (a word with U+FFFD in it, to the word it is) written as the word it is, then a
+    refusal if any U+FFFD is left. A font that maps a glyph to nothing (Cambria's short-hooked "f", a ligature) makes
+    pdftotext write the replacement character; a text with one is not the instrument's words, so the source becomes a
+    stub unless the caller has PROVEN what each word is from the PDF itself (the glyph's shape, the printed page) and
+    passes it here. A word is replaced only as a whole word (a run of letters), so it never reaches inside another."""
+    for hole, word in (holes or {}).items():
+        if "\ufffd" not in hole or "\ufffd" in word:
+            raise ValueError(f"a mapping must map a word holding U+FFFD to a word without it, not {hole!r}: {word!r}")
+        text = re.sub(rf"(?<![^\W\d_]){re.escape(hole)}(?![^\W\d_])", lambda _: word, text)
+    if "\ufffd" in text:
+        at = text.index("\ufffd")
+        raise ValueError(f"the PDF's text layer has a character no font maps (U+FFFD) near "
+                         f"{text[max(0, at - 20):at + 20]!r}: what it stands for is not proven, make the entry a stub")
+    return text
+
+
+def tool_text(stdout: bytes, tool: str) -> str:
+    """What a poppler tool printed, as text. Strict: the tools write UTF-8 (and write U+FFFD themselves for a glyph no
+    font maps, which stays for `restore_ligature_holes`). Bytes that are not UTF-8 are refused, never turned into
+    U+FFFD, where a mapping would restore them as if the PDF had drawn them."""
+    try:
+        return stdout.decode("utf-8")
+    except UnicodeDecodeError as e:
+        raise ValueError(f"{tool} wrote bytes that are not valid UTF-8 (byte 0x{stdout[e.start]:02x} at offset "
+                         f"{e.start}): its text cannot be read as the PDF's words, make the entry a stub") from None
+
+
+def pdf_to_text(raw: bytes, no_text_pages=(), ligature_holes: dict[str, str] | None = None) -> str:
     """`pdftotext -layout`, as the drift detector reads PDFs, with form feeds and trailing
     space removed and ligature glyphs written as their letters. Page headers, footers and
     column layout are kept: removing furniture per document would be editing the instrument.
     A page with no words (a scanned page) makes the whole PDF a refusal, because the text
     would silently lack that page; only pages the seed entry lists in `no_text_pages` (a
     figure, a blank page or a scanned form it has looked at) are let through, and a listed page
-    that does have text is refused too, so the list stays true."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace")
+    that does have text is refused too, so the list stays true. A text with U+FFFD is refused unless `ligature_holes`
+    names every such word, see `restore_ligature_holes`."""
+    text = tool_text(subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
+                                    check=True).stdout, "pdftotext")
     pages = text.split("\f")
     if len(pages) > 1 and not pages[-1].strip():
         pages.pop()
@@ -76,6 +105,7 @@ def pdf_to_text(raw: bytes, no_text_pages=()) -> str:
     text = text.translate(str.maketrans(_LIGATURES))
     text = "\n".join(line.rstrip() for line in text.replace("\f", "\n").split("\n"))
     text = re.sub(r"\n{3,}", "\n\n", text).strip("\n") + "\n"
+    text = restore_ligature_holes(text, ligature_holes)
     if len(text.split()) < MIN_PDF_WORDS:
         raise ValueError("PDF has no text layer (a scan): needs OCR, make the entry a stub")
     return text
