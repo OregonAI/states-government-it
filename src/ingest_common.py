@@ -7,6 +7,7 @@ import re
 import subprocess
 from html.parser import HTMLParser
 from pathlib import Path
+from typing import Callable
 
 from corpus_toolkit import config as config_mod
 
@@ -79,7 +80,8 @@ def tool_text(stdout: bytes, tool: str) -> str:
                          f"{e.start}): its text cannot be read as the PDF's words, make the entry a stub") from None
 
 
-def pdf_to_text(raw: bytes, no_text_pages=(), ligature_holes: dict[str, str] | None = None) -> str:
+def pdf_to_text(raw: bytes, no_text_pages=(), ligature_holes: dict[str, str] | None = None,
+                page_fixes: dict[int, Callable[[str], str]] | None = None) -> str:
     """`pdftotext -layout`, as the drift detector reads PDFs, with form feeds and trailing
     space removed and ligature glyphs written as their letters. Page headers, footers and
     column layout are kept: removing furniture per document would be editing the instrument.
@@ -87,7 +89,8 @@ def pdf_to_text(raw: bytes, no_text_pages=(), ligature_holes: dict[str, str] | N
     would silently lack that page; only pages the seed entry lists in `no_text_pages` (a
     figure, a blank page or a scanned form it has looked at) are let through, and a listed page
     that does have text is refused too, so the list stays true. A text with U+FFFD is refused unless `ligature_holes`
-    names every such word, see `restore_ligature_holes`."""
+    names every such word, see `restore_ligature_holes`. `page_fixes` rewrites the text of the pages it names (1 is the
+    first), for damage that is not a word: a page where marks are leader lines or unreadable drawing labels."""
     text = tool_text(subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
                                     check=True).stdout, "pdftotext")
     pages = text.split("\f")
@@ -102,6 +105,10 @@ def pdf_to_text(raw: bytes, no_text_pages=(), ligature_holes: dict[str, str] | N
     if [n for n in listed if n not in empty]:
         raise ValueError(f"seed entry lists page(s) {', '.join(str(n) for n in listed if n not in empty)} "
                          f"as no_text_pages but the PDF has text there")
+    if page_fixes:
+        for n, fix in page_fixes.items():
+            pages[n - 1] = fix(pages[n - 1])
+        text = "\f".join(pages)
     text = text.translate(str.maketrans(_LIGATURES))
     text = "\n".join(line.rstrip() for line in text.replace("\f", "\n").split("\n"))
     text = re.sub(r"\n{3,}", "\n\n", text).strip("\n") + "\n"

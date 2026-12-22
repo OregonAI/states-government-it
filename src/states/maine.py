@@ -173,6 +173,45 @@ _SHORT_F_PDFS = {      # sha256 of the eight PDFs the proof above was read from
 }
 
 
+# ---- marks that are not words (issue #89) -------------------------------------------------------
+
+def _without_marks(page):
+    """Executive Order 25 FY 20/21, page 3: the scan's recognised-text layer has two U+FFFD on the signature, where the
+    rendered page shows only the Governor's pen strokes above her printed name. They stand for no words."""
+    return page.replace("\ufffd", "")
+
+
+_FOOTER = ("STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION\n"
+           "TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS\n")
+_HREF = "See the official PDF at this document's source_url.]\n"
+
+
+def _wiring_page_50(page):
+    """Telecom wiring, page 50: three wiring diagrams whose labels read as U+FFFD and fragments. The page draws its
+    headings and footer twice over in the text layer, so they are written here once each, as the rendered page prints
+    them, around a note (the owner's ruling on issue #89)."""
+    return ("APPENDIX\n"
+            "TELECOMMUNICATIONS VOICE AND DATA OUTLET WIRING CONFIGURATION\n"
+            "EIA/TIA 568B STANDARD\n"
+            "[Wiring diagrams on page 50 of the official PDF are not reproduced: their labels do not read as text. "
+            + _HREF + _FOOTER + "REV 7.1-01/2024\nI\n")
+
+
+def _wiring_page_51(page):
+    """Telecom wiring, page 51: the room layout drawing, treated as page 50 is."""
+    return ("APPENDIX\n"
+            "TYPICAL BUILDING TELECOMMUNICATIONS MDF/IDF ROOM LAYOUT\n"
+            "PLAN VIEW (LARGE BUILDING)\n"
+            "[Room layout drawing on page 51 of the official PDF is not reproduced: its labels do not read as text. "
+            + _HREF + _FOOTER + "REV 7.1--01/2024\nII\n")
+
+
+_PAGE_FIXES = {        # sha256 of the PDF -> {page: fix}, each page rendered with pdftoppm and looked at
+    "e0ffad84fe88fb2d3613e3ec3264229d57f9ddfa4aa4c6d60f94ca2e4d9fa21e": {3: _without_marks},     # me-eo-25-fy-20-21
+    "2a75ac6577ef4a7663135106f26f05706a39a1e2eadc741fcb614209f490ba55": {50: _wiring_page_50, 51: _wiring_page_51},
+}
+
+
 # ---- hooks (see src/states/__init__.py) ----------------------------------------
 
 def to_text(raw, fmt, doc_type, slice_, host):
@@ -182,8 +221,11 @@ def to_text(raw, fmt, doc_type, slice_, host):
 
 
 def pdf_repairs(raw):
-    if hashlib.sha256(raw).hexdigest() in _SHORT_F_PDFS:
+    sha = hashlib.sha256(raw).hexdigest()
+    if sha in _SHORT_F_PDFS:
         return {"ligature_holes": LIGATURE_HOLES}
+    if sha in _PAGE_FIXES:
+        return {"page_fixes": _PAGE_FIXES[sha]}
     return None
 
 

@@ -226,3 +226,39 @@ def test_the_proof_holds_only_for_the_files_it_was_read_from():
     changed = (FIX / "oit-waiver.pdf").read_bytes() + b"\n% another revision\n"
     with pytest.raises(ValueError, match="U\\+FFFD"):
         ing.to_text(changed, "pdf", "policy", "maine")
+
+
+def test_executive_order_25_loses_its_two_signature_marks_and_nothing_else():
+    t = ing.to_text(EO25, "pdf", "executive_order", "maine")
+    assert "\ufffd" not in t
+    assert ("The effective date of this Order is January 13, 2021.\n\n"
+            "                                                 c\n"
+            "                                                  ;;Janet T. Mills\n"
+            "                                                     ,\n"
+            "                                                         Governor\n") in t
+
+
+def test_telecom_wiring_drawings_are_a_note_between_their_headings_and_footers():
+    t = states.to_text((FIX / "oit-telecom-wiring.pdf").read_bytes(), "pdf", "standard", "maine", no_text_pages=(45,))
+    assert "\ufffd" not in t
+    # page 50 and page 51 as they are printed, once each
+    assert ("APPENDIX\n"
+            "TELECOMMUNICATIONS VOICE AND DATA OUTLET WIRING CONFIGURATION\n"
+            "EIA/TIA 568B STANDARD\n"
+            "[Wiring diagrams on page 50 of the official PDF are not reproduced: their labels do not read as text. "
+            "See the official PDF at this document's source_url.]\n"
+            "STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION\n"
+            "TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS\n"
+            "REV 7.1-01/2024\n"
+            "I\n") in t
+    assert ("APPENDIX\n"
+            "TYPICAL BUILDING TELECOMMUNICATIONS MDF/IDF ROOM LAYOUT\n"
+            "PLAN VIEW (LARGE BUILDING)\n"
+            "[Room layout drawing on page 51 of the official PDF is not reproduced: its labels do not read as text. "
+            "See the official PDF at this document's source_url.]\n"
+            "STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION\n"
+            "TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS\n"
+            "REV 7.1--01/2024\n"
+            "II\n") in t
+    assert "Pililr4" not in t and "CENTER TERMINAL" not in t
+    assert "TYPICAL TELECOMMUNICATIONS MDF/IDF (SWITCH ROOM) RACK LAYOUT" in t      # page 52 is untouched
