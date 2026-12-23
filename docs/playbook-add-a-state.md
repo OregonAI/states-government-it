@@ -168,10 +168,10 @@ stub that has one (`src/ingest.py`; `src/check_seed_list.py`). `stub` and `watch
 
 ## 6. Shared code and state code
 
-- [ ] **State code is `src/states/<state>.py`.** It may import `src.ingest_common`, `src.ingest_docx` and `src.ingest_ocr`;
+- [ ] **State code is `src/states/<state>.py`.** It may import `src.ingest_common` and `src.ingest_ocr`;
   `tests/test_states.py` fails any state module that imports `src.ingest` or another state (#53).
 - [ ] **A reader problem that two states share goes to the shared module, not into a private copy.** Cleanup two states need
-  moves to `src/ingest_common.py` (`../src/CLAUDE.md`). Word and OCR reading were built in #52 and split into the shared modules `ingest_docx` and `ingest_ocr` in #53; the section-range slice
+  moves to `src/ingest_common.py` (`../src/CLAUDE.md`). Word and OCR reading were built in #52 and split into shared modules in #53 (Word reading is the toolkit's since corpus-toolkit#267); the section-range slice
   became available to every state in #67.
 - [ ] **A state PR does not edit shared code; the state says what it would like.** The PR bodies list "Shared changes this
   state would like (not made here)": Virginia's executive-order identity check (#54), New York's `slice` key set, keyed

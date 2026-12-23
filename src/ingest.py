@@ -12,8 +12,8 @@ the toolkit's honest User-Agent and per-host rate limit, `record_snapshot` write
 snapshot, both hashes and the drift baseline, `write_document` validates before it writes.
 This file is the shared flow: which entries (the seed list), the document and its notes, `--check`.
 How bytes become text, and what a state's pages print, is each state's module in `src/states/`
-(discovered by name, see its `__init__`); PDFs, Word files and scans are shared (`ingest_common`,
-`ingest_docx`, `ingest_ocr`).
+(discovered by name, see its `__init__`); PDFs and Word files are read by the toolkit (`ingest_common`,
+`states.to_text`) and scans by `ingest_ocr`.
 
 A refusal, a scan with no text layer, or a page that is not the cited instrument is reported
 and the entry is skipped: the seed entry is then marked a stub by hand, with the reason.
@@ -38,7 +38,6 @@ from corpus_toolkit.sources.snapshots import record_snapshot, retrieved_date
 
 from src import states
 from src.ingest_common import CONFIG, ROOT, _printed_version
-from src.ingest_docx import same_words
 from src.ingest_ocr import _ocr_warning, check_ocr, load_ocr_report, ocr_notes, ocr_scan, with_ocr, write_ocr_snapshot
 from src.states import check_identity, effective_date, source_version, to_text
 
@@ -232,6 +231,12 @@ def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
     path = doc_path(src, config)
     return write_document(config, path, frontmatter_for(src, fmt, text, snap, path, config, fresh),
                           body_for(src, text, conversion_notes(src, fmt, text), config))
+
+
+def same_words(a: str, b: str) -> bool:
+    """The same words in the same order, whatever the line breaks and spacing. How `--check`
+    compares a Word file's committed text with what the installed pandoc makes of it."""
+    return a.split() == b.split()
 
 
 def check(sources, config=CONFIG) -> list[str]:

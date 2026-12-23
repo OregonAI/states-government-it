@@ -1,0 +1,3 @@
+type: Fixed
+
+Six Word documents gain the title their published text lacked: Utah DTS policies 1000-0003, 1000-0019, 2000-0014, 4000-0008 and 5000-0002, and Oregon's Attachment A (Agency Artificial Intelligence Adoption Strategy, Template and Instructions). Each file prints its title in Word's Title style, which this repo's own Word reader dropped. Word files are now read by the toolkit's (`corpus_toolkit.docx_to_text`, corpus-toolkit#267) and `src/ingest_docx.py` is deleted. Two more documents (California SIMM 5310-C and North Carolina's procurement manual) lose a stray space at the start of some table rows; the other 30 Word documents are unchanged.

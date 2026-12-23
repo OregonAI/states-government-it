@@ -8,8 +8,9 @@
 - **One module per state: `src/states/<state>.py`**, found by name (no registry to edit). It
   defines only the hooks the state needs (`to_text`, `check_identity`, `effective_date`,
   `source_version`, `notes`, `extra_notes`, `snapshot`, `pdf_repairs`; the contract is in `src/states/__init__.py`).
-  It imports from `ingest_common`, `ingest_docx`, `ingest_ocr`, never from another state or
+  It imports from `ingest_common`, `ingest_ocr`, never from another state or
   `ingest.py`; cleanup two states need moves to `ingest_common.py`. PDFs, Word files and scans are shared.
+- **Word files are read by the toolkit** (`corpus_toolkit.docx_to_text`, ADR-0020). A change to how they are read is a toolkit change.
 - **PDFs are read by the toolkit** (`corpus_toolkit.pdf_to_text`, corpus-toolkit#267) through `ingest_common.pdf_to_text`. A fix to how
   they are read is a toolkit change. A PDF it refuses becomes a stub, or gets a repair proven from that very file (`pdf_repairs`).
   `PLAIN_READS` in `ingest_common.py` lists the few files read without one of its checks, by sha256, with the reason. Code that must run

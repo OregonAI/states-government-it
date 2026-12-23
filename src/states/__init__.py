@@ -27,7 +27,7 @@ hooks it needs. Every hook is optional; a state whose sources are all PDFs and W
     snapshot(src, fetcher, dest, refetch) -> (bytes, fresh)
         Fetching that is not one GET of the entry's url (California's bulk download slices).
 
-A state module imports from `src.ingest_common`, `src.ingest_docx` and `src.ingest_ocr`, never from
+A state module imports from `src.ingest_common` and `src.ingest_ocr`, never from
 another state and never from `src.ingest`. Cleanup two states need goes into `src.ingest_common`.
 Tests for a state live in `tests/<state>/`, its fixtures in `tests/fixtures/<state>/`.
 """
@@ -37,10 +37,11 @@ import importlib
 import pkgutil
 import re
 
+from corpus_toolkit.docx_to_text import docx_to_text
+
 from src.ingest_common import (_DATED, _EFFECTIVE_LABEL, _LONG_DATE, _MONTHS, _POLICY_NUMBER, _US_DATE,
                                _printed_version, _squash, pdf_to_text,
                                restore_ligature_holes)
-from src.ingest_docx import docx_to_text
 
 UNHANDLED = object()      # an `effective_date` hook's answer for "not mine: read the label"
 
