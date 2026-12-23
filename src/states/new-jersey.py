@@ -10,6 +10,7 @@ a seed entry names (its `sections` list; the shared seed check accepts a `slice`
 chunks, not the 41 MB zip (the same arrangement as California's)."""
 from __future__ import annotations
 
+import hashlib
 import io
 import json
 import re
@@ -111,6 +112,22 @@ def infobank_order_to_text(raw: bytes) -> str:
     return "\n".join(parser.lines) + "\n"
 
 
+# ---- the leader lines of one table of contents (issue #89) --------------------------------------
+
+# NJOIT's web presence guidelines draw most of the leader lines on page 5 (Contents) with a font whose text layer is a
+# backspace and a run of U+FFFD. The page, rendered with pdftoppm and looked at, prints a ruled line there and then the
+# page number; the few leaders the text layer reads as underscores are left as read. Proven for this file only.
+# `pdf_repairs` picks the repair by the file's bytes and `extra_notes` describes it by id, both from this table; a test
+# holds the committed snapshot to its hash.
+_GUIDE_ID = "nj-njoit-web-presence-guidelines"
+REPAIRED_PDFS = {_GUIDE_ID: "9730e84f6e53c3b25a93e8ed0f2b11dc2239229bdf1d0f763f8e5d6d42c6851c"}
+_DAMAGED_LEADER = re.compile("\x08\ufffd+")
+
+
+def _without_leaders(page):
+    return _DAMAGED_LEADER.sub(lambda m: " " * len(m.group()), page)      # spaces: the two columns stay where they are
+
+
 # ---- hooks (see src/states/__init__.py) ----------------------------------------
 
 def to_text(raw, fmt, doc_type, slice_, host):
@@ -118,6 +135,12 @@ def to_text(raw, fmt, doc_type, slice_, host):
         return statute_bundle_to_text(raw)
     if fmt == "html" and doc_type == "executive_order":
         return infobank_order_to_text(raw)
+    return None
+
+
+def pdf_repairs(raw):
+    if hashlib.sha256(raw).hexdigest() == REPAIRED_PDFS[_GUIDE_ID]:
+        return {"page_fixes": {5: _without_leaders}}
     return None
 
 
@@ -184,6 +207,10 @@ def source_version(text, doc_type, fmt):
 
 def extra_notes(src, fmt, text, eff, version):
     notes = ""
+    if src["id"] == _GUIDE_ID:
+        notes += (" The damaged leader lines of the table of contents on page 5 (a backspace and a run of U+FFFD in "
+                  "the text layer) were replaced by spaces; every title and page number is kept, as are the leader "
+                  "lines that read as underscores.")
     if src["doc_type"] == "executive_order" and eff:
         notes += (" effective_date is the day the Governor signed the order, as its closing paragraph prints it (this Nth "
                   "day of Month, Two Thousand and ...); the order prints no other date and says it takes effect immediately.")

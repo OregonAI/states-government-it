@@ -12,14 +12,17 @@ issuing_body: Maine Office of Information Technology (MaineIT), Department of Ad
 source_url: https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/Waiver.pdf
 source_format: pdf
 retrieved: '2026-11-12'
-source_sha256: 480c977bbe4d2bb099cc0a8617a29f4d79111bed92883ad5f9737b7ba2a6e8b2
+source_sha256: 6f47788347c9e9e1f04cb53c7b41ef0c0fd64f73e75c0f37a3dc844b54845038
 effective_date: null
 source_version: 'Latest Revision Date: May 15, 2026'
 status: current
 content_mode: verbatim
 conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
-  letters).
+  letters). The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to
+  no character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written
+  as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered pages),
+  not from a dictionary. Nothing else was changed for this.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -245,9 +248,9 @@ Business Owner: Sarah Johnson, Deputy Commissioner, Dept. of X
 
 5.1.2 Policy or Standard Provision Impacted:
 
-Identi�ication Authentication Policy – Section 8.1.4. (Multifactor Authentication Requirement)
+Identification Authentication Policy – Section 8.1.4. (Multifactor Authentication Requirement)
 
-5.1.3 Justi�ication:
+5.1.3 Justification:
 
 Legacy payroll system cannot support MFA; denial would delay payroll processing.
 
@@ -280,4 +283,4 @@ Assyst #987654; 75 internal / 300 public users
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters).
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to no character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered pages), not from a dictionary. Nothing else was changed for this.

@@ -12,14 +12,17 @@ issuing_body: Maine Office of Information Technology (MaineIT), Department of Ad
 source_url: https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/MobileApplicationPolicy.pdf
 source_format: pdf
 retrieved: '2026-11-12'
-source_sha256: 68b6528501e5f97fde5e57efc0ae769a0d9d7aae46d396a41ef96ffb1d85ce63
+source_sha256: d79c748d74181c521a5784118d2fc2a6590886fedf87eaae56f222ef915a1897
 effective_date: null
 source_version: 'Latest Revision Date: March 23, 2026'
 status: current
 content_mode: verbatim
 conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
-  letters).
+  letters). The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to
+  no character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written
+  as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered pages),
+  not from a dictionary. Nothing else was changed for this.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -84,7 +87,7 @@ Governance, security requirements and oversight for mobile applications that acc
 4 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/MobileDevicePolicy.pdf
 5 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/MobileDevicePolicy.pdf
 
-State of Maine                       Of�ice of Information Technology                       Page 1 of 15
+State of Maine                       Office of Information Technology                       Page 1 of 15
 
                                             Mobile Application Policy
 
@@ -130,7 +133,7 @@ State of Maine                       Of�ice of Information Technology         
 7
     https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-163r1.pdf
 
-State of Maine                            Of�ice of Information Technology             Page 2 of 15
+State of Maine                            Office of Information Technology             Page 2 of 15
 
                                        Mobile Application Policy
 
@@ -178,7 +181,7 @@ State of Maine                            Of�ice of Information Technology    
 8 https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf
 9 https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-163r1.pdf
 
-State of Maine                       Of�ice of Information Technology              Page 3 of 15
+State of Maine                       Office of Information Technology              Page 3 of 15
 
                                        Mobile Application Policy
 
@@ -228,7 +231,7 @@ Template.pdf
 13 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/ApplicationDeploymentCertification.pdf
 14 https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/DigitalAccessibilityPolicy.pdf
 
-State of Maine                       Of�ice of Information Technology                         Page 4 of 15
+State of Maine                       Office of Information Technology                         Page 4 of 15
 
                                    Mobile Application Policy
 
@@ -276,7 +279,7 @@ State of Maine                       Of�ice of Information Technology         
 15 https://reactnative.dev/
 16 https://flutter.dev/
 
-State of Maine                   Of�ice of Information Technology                   Page 5 of 15
+State of Maine                   Office of Information Technology                   Page 5 of 15
 
                                      Mobile Application Policy
 
@@ -324,7 +327,7 @@ State of Maine                   Of�ice of Information Technology             
 
 17 https://mas.owasp.org/MASVS/
 
-State of Maine                     Of�ice of Information Technology                   Page 6 of 15
+State of Maine                     Office of Information Technology                   Page 6 of 15
 
                                    Mobile Application Policy
 
@@ -370,7 +373,7 @@ State of Maine                     Of�ice of Information Technology           
                modified components; SA validates architectural changes; RM re-evaluates
                risk disposition.
 
-State of Maine                   Of�ice of Information Technology                   Page 7 of 15
+State of Maine                   Office of Information Technology                   Page 7 of 15
 
                                        Mobile Application Policy
 
@@ -420,7 +423,7 @@ State of Maine                   Of�ice of Information Technology             
 19
      https://csrc.nist.gov/projects/cprt/catalog#/cprt/framework/version/SP_800_53_511/home?element=AC
 
-State of Maine                       Of�ice of Information Technology                     Page 8 of 15
+State of Maine                       Office of Information Technology                     Page 8 of 15
 
                                    Mobile Application Policy
 
@@ -467,7 +470,7 @@ State of Maine                       Of�ice of Information Technology         
 5.9.    Security Impact Analysis: A structured assessment to determine how a change to an
         information system affects its security control posture. For the purposes of this
 
-State of Maine                   Of�ice of Information Technology                  Page 9 of 15
+State of Maine                   Office of Information Technology                  Page 9 of 15
 
                                     Mobile Application Policy
 
@@ -513,7 +516,7 @@ State of Maine                   Of�ice of Information Technology             
 6.31.   UAT: User Acceptance Testing
 6.32.   XML: Extensible Markup Language
 
-State of Maine                    Of�ice of Information Technology                   Page 10 of 15
+State of Maine                    Office of Information Technology                   Page 10 of 15
 
                                        Mobile Application Policy
 
@@ -528,7 +531,7 @@ State of Maine                    Of�ice of Information Technology            
 20 http://legislature.maine.gov/statutes/5/title5ch163sec0.html
 21 https://www.maine.gov/oit/policies-standards
 
-State of Maine                       Of�ice of Information Technology               Page 11 of 15
+State of Maine                       Office of Information Technology               Page 11 of 15
 
                                   Mobile Application Policy
 
@@ -573,7 +576,7 @@ determined by RM and executed by SOC with SA review.
     • SOC tests API authN/authZ, throttling, error handling, and input validation.
     • NIST mapping: AC-3, SC-7, SI-10/11.
 
-State of Maine                  Of�ice of Information Technology                   Page 12 of 15
+State of Maine                  Office of Information Technology                   Page 12 of 15
 
                                 Mobile Application Policy
 
@@ -591,7 +594,7 @@ State of Maine                  Of�ice of Information Technology              
     • SA validates updated architecture.
     • RM re-evaluates risk/disposition.
 
-State of Maine                Of�ice of Information Technology   Page 13 of 15
+State of Maine                Office of Information Technology   Page 13 of 15
 
                                   Mobile Application Policy
 
@@ -637,7 +640,7 @@ determined by RM and executed by SOC with SA review.
 
 7. Required Artifacts
 
-State of Maine                  Of�ice of Information Technology               Page 14 of 15
+State of Maine                  Office of Information Technology               Page 14 of 15
 
                                 Mobile Application Policy
 
@@ -654,8 +657,8 @@ State of Maine                  Of�ice of Information Technology              
     • SA validates design.
     • RM re-evaluates risk/disposition.
 
-State of Maine                Of�ice of Information Technology   Page 15 of 15
+State of Maine                Office of Information Technology   Page 15 of 15
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters).
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to no character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered pages), not from a dictionary. Nothing else was changed for this.

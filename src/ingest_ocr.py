@@ -13,7 +13,7 @@ from pathlib import Path
 from corpus_toolkit.repo import hash_snapshot
 from corpus_toolkit.sources.snapshots import record_snapshot
 
-from src.ingest_common import ROOT, _LIGATURES
+from src.ingest_common import ROOT, _LIGATURES, restore_ligature_holes, tool_text
 from src.states import check_identity
 
 
@@ -176,14 +176,14 @@ def ocr_tesseract_pages(raw: bytes, force_rotate: bool = False, psm: int | None 
 
 
 def _pdf_pages(raw: bytes) -> int:
-    out = subprocess.run(["pdfinfo", "-"], input=raw, capture_output=True, check=True).stdout.decode("utf-8", "replace")
+    out = tool_text(subprocess.run(["pdfinfo", "-"], input=raw, capture_output=True, check=True).stdout, "pdfinfo")
     return int(re.search(r"^Pages:\s+(\d+)", out, flags=re.M).group(1))
 
 
 def _layer_page(raw: bytes, n: int) -> str:
     """Page n's text layer as `pdf_to_text` reads it (pdftotext -layout, ligatures written as letters)."""
-    text = subprocess.run(["pdftotext", "-layout", "-f", str(n), "-l", str(n), "-", "-"], input=raw,
-                          capture_output=True, check=True).stdout.decode("utf-8", "replace")
+    text = tool_text(subprocess.run(["pdftotext", "-layout", "-f", str(n), "-l", str(n), "-", "-"], input=raw,
+                                    capture_output=True, check=True).stdout, "pdftotext")
     text = text.translate(str.maketrans(_LIGATURES)).replace("\f", "")
     return "\n".join(l.rstrip() for l in text.split("\n")).strip("\n")
 
@@ -281,6 +281,7 @@ def ocr_scan(src: dict, raw: bytes, config, paddle=None, vocab: set | None = Non
         text = _compose(raw, pages, ocr_pages)
     else:
         text = re.sub(r"\n{3,}", "\n\n", "\n\n".join(ocr_pages)).strip("\n") + "\n"
+    restore_ligature_holes(text)          # a text-layer page may hold U+FFFD: refused, as `pdf_to_text` refuses it
     check_identity(src, text, "pdf")
     contested = ocr_disagreements("\n\n".join(ocr_pages), cross)
     report = dict({k: (round(v, 4) if isinstance(v, float) else v) for k, v in score.items()},

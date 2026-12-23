@@ -12,15 +12,18 @@ issuing_body: Maine Office of Information Technology (MaineIT), Department of Ad
 source_url: https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/WiringSpecs.pdf
 source_format: pdf
 retrieved: '2026-11-12'
-source_sha256: a4e27586e086c7e77f6b387b06b35363c8f4feac8935189c631ae1fe6f9c6f30
+source_sha256: 5a32e1927d4d4d96ee4a5b258bbe3f1f656885d890e1ca7e66f49181ee322b56
 effective_date: null
 source_version: REVISED JANUARY 2024
 status: current
 content_mode: verbatim
-conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
+conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
   letters). Pages 45 of the PDF have no text layer (figures, blank pages or scanned forms) and add no
-  text here.
+  text here. The text of the drawings on pages 50, 51, 53 and 54 is replaced by a bracketed note: their
+  text layer is garbled (U+FFFD on pages 50 and 51; split, missing or fragmentary labels on all four).
+  Each of these pages'' heading, page number and footer are written once, as the page prints them (the
+  text layer holds them twice over).'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -2074,182 +2077,23 @@ TYPICAL TELECOMMUNICATIONS CONNECTIVITY LOGICAL DIAGRAM                         
                                           REV 7.1-01/2024
                                               48
 
-                                              APPENDIX
-                                              APPENDIX
+APPENDIX
+TELECOMMUNICATIONS VOICE AND DATA OUTLET WIRING CONFIGURATION
+EIA/TIA 568B STANDARD
+[Wiring diagrams on page 50 of the official PDF are not reproduced: their text layer is garbled. See the official PDF at this document's source_url.]
+STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION
+TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
+REV 7.1-01/2024
+I
 
-TELECOMMUNICATIONS
-TELECOMMUNICATIONS VOICE AND DATA
-                   VOICE AND DATA OUTLET
-                                  OUTLET WIRING
-                                         WIRING CONFIGURATION
-                                                CONFIGURATION
-
-                                         EIA/TIA
-                                         EIA/TIA 568B
-                                                 568B STANDARD
-                                                      STANDARD
-
-                                                EIA/TIA T 5 68B Straight Through Diagram
-
-                                                1 �                              Ga 1
-                                                2 ■                              ■
-                                                3 �                              � 3
-                                                4 �                              a
-                                                5 �                              a5
-                                                6■                               □6
-                             RJ-45 JACK         7a                               a7
-                       EIA/TIA 568B STANDARD    8 ■                              ■8
-
-      RJ45 Pinout
-                                                             Pair 2                        Pair 3
-        T-568B
-
-                                                  -xM3 IA I A                  A
-                                                                                  Pair 2� Pililr4
-
-          1. White Orarge
-          2. Orange
-                            5.whae BlLc
-                            6 Green
-                                                   P3TT7 UL  TS6BA                          75689
-          3. White Green    7. white BrcwTm
-          4. Blue           8. Hrcwri
-
-                                                                       2
-                                                                        1
-                                                                        3
-                                                                        5
-
-                                              TIA/EIA T568-B
-
-      STATE OF MAINE I/ OFFICE OF INFORMATION TECHNOLOGY I/ NETWORK SERVICES DIVISION
-                 TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
-                                        REV 7.1-01/2024
-
-                                                      I
-
-                                                                                                                    APPENDIX
-                  TYPICAL
-                  TYPICAL BUILDING
-                          BUILDING TELECOMMUNICATIONS
-                                   TELECOMMUNICATIONS MDF/IDF
-                                                      MDF/IDF ROOM
-                                                              ROOM LAYOUT
-                                                                   LAYOUT
-
-                                                                       PLAN VIEW (LARGE
-                                                                       PLAN VIEW ( LARGE BUILDING)
-                                                                                         BUILDING)
-
-l                        7
-                                                                                                                        8-1 1/2
-
-                                                                                                                                              /OICE RISER/STATION
-                      I
-    CENTER TERMINAL@
-    �                                     �
-                                                                                                                 8'-0"               -�
-    o             212
-                                                                                                                                     �
-     o                                                □
-                                                      e
-                                                      o
-                                                          .                                                                          1
-
-                                                                                                                                     �
-     O       �
-              .
-                                                                                                                                     -
-     o       e
-             e
-
-                                                                                                                               ---- � ---- ---...I
-             e
-             3                                                                                                      1° � � �                                   r-------------------..,I
-                                                                                                                    I                                          I
-                                                                                                                    I                             I            I                      I
-                                                                                                                    I                             I            I                      I
-                                                                                                                    I                             I            I                      I
-                                                                                                                    I                             I            I                      I
-
-             �
-                  I                              I    �
-                                                                                                    722 �
-                                                                                                    : 2� :
-                                                                                                    4 -
-                                                                                                    i s-: »Z
-                                                                                                      ; s- :
-                                                                                                             I I                es
-                                                                                                                                •
-                                                                                                                                          7   x  I    7222
-                                                                                                                                                      Z:¢ -
-                                                                                                                                                      253-
-                                                                                                                                                      z2: ':
-                                                                                                                                                      <gs -
-                                                                                                                                                      7 5i i 4% VVu          �� �
-                                                                                                                                                                                 I z2s:
-                                                                                                                                                                                   :2:-
-                                                                                                                                                                                          722 2
-                                                                                                                                                                                          22::
-                                                                                                                                                                                          3� �
-                                                                                                                                                                                                  □.
-                                                                                                    s
-                                                                                                    �a3�
-                                                                                                                  /'
-                                                                                                                                                      - 5::                               2%2-
-                                                                                                                         I                I 2-:- I I                             I
-                                                                                                                                                                                          --:-
-                                                                                                                                                                                                  65o
-
-                                                                                                    : : :
-                                                                                                                                                      ¢�7:                                ¢e7:
-         �                                                                                          ,;%                         II                                               I
-                                                                                                                    I                             I            I                      I
-                                                                                                                    I                             I            I                      I
-                                                                                                                    I
-                                                                                                                    I
-                                                                                                                         PATCH PANELS             I
-                                                                                                                                                  I
-                                                                                                                                                               I
-                                                                                                                                                               I
-                                                                                                                                                                   EQUIPMENT          I
-                                                                                                                                                                                      I
-                                                                                                                    I                             I            I                      I
-                                                                                                                    s�   ------------------a                   -�------------------a
-             ��� �
-                 - - -- � �                                                                                                                       FRONT
-                              "��
-                                    ���
-                                          �� �
-                                                 ��
-                                                      �
-                                                              �\
-                                                                   �
-                                                                       \
-                                                                        \
-                                                                            %
-                                                                                %
-                                                                                    %
-                                                                                        Y
-                                                                                            �%
-                                                                                            %
-
-                                                                                                 %
-                                                                                                  \
-                                                                                                   I
-                                                                                                    %
-                                                                                                        %
-                                                                                                         I
-
-     MINI-SPLIT (ABOVE DOOR)                                                                                                                          ELEC.
-                                                                                                             I
-                                                                                                             I
-
-                        STATE OF MAINE /I OFFICE OF INFORMATION TECHNOLOGY I/ NETWORK SERVICES DIVISION
-                                   TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
-                                                          REV 7.1--01/2024
-
-                                                                                                                                II
+APPENDIX
+TYPICAL BUILDING TELECOMMUNICATIONS MDF/IDF ROOM LAYOUT
+PLAN VIEW (LARGE BUILDING)
+[Room layout drawing on page 51 of the official PDF is not reproduced: its text layer is garbled. See the official PDF at this document's source_url.]
+STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION
+TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
+REV 7.1--01/2024
+II
 
                                               APPENDIX
         TYPICAL TELECOMMUNICATIONS MDF/IDF (SWITCH ROOM) RACK LAYOUT
@@ -2271,95 +2115,24 @@ Vertical Cabling Section(s)
 
                                                      III
 
-                                           APPENDIX
-TYPICAL
-TYPICAL TELECOMMUNICATIONS
-        TELECOMMUNICATIONS MDF/IDF
-                           MDF/IDF (SWITCH
-                                   (SWITCH ROOM)
-                                           ROOM) RACK
-                                                 RACK LAYOUT
-                                                      LAYOUT
-                 FOR EXTRA LARGE
-                 FOR EXTRA LARGE BUILDING
-                                  BUILDING
+APPENDIX
+TYPICAL TELECOMMUNICATIONS MDF/IDF (SWITCH ROOM) RACK LAYOUT
+FOR EXTRA LARGE BUILDING
+[Rack layout drawing on page 53 of the official PDF is not reproduced: its text layer is garbled. See the official PDF at this document's source_url.]
+THREE-RACK LAYOUT (TYP.)
+STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION
+TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
+REV 7.1--01/2024
+III
 
-       1U BLANK PAN EL                       6008 FIB E R SHELF                      1U B LAN K PANEL
-     NARROW WIRE MGR                                                               NARROW WIRE MGR
-
- 48-PORT 5E PATCH PA N EL 1-48                                                4 8 -PO RT 5E PATCH PA N EL 49-96
-                                              WIDE WIRE MGR
-        WIDE WI RE MGR                                                                WI DE WIRE MGR
-                                           NORTEL 470-48 SWITCH
-
-   48 -PORT 5E PATC H PANEL                   WIDE WIRE MGR                     48-PORT 5E PATC H PA N EL
-
-                                           NORTEL 470-48 SWITCH
-        WIDE WI RE MG R                                                               WI DE WIRE MGR
-                                              WI DE WIRE MGR
-   48 -PO RT 5E PATC H PA N EL                                                  48-PORT 5E PATC H PA N EL
-
-        WIDE WIRE MGR                         WIDE WIRE MGR                           WI DE WIRE MGR
-
-                                           NORTEL 470-48 SWITCH
-   48-PORT 5E PATCH PANEL                      •··-    ·. -··                   48-PORT 5E PATC H PANEL
-                                              WIDE WIRE MGR
-        WIDE WIRE MGR                                                                 WI DE WIRE MGR
-                                           NORTEL 470-48 SWITCH
-
-   48-PORT 5E PATCH PA N EL                   WIDE WIRE MGR                     48-PORT 5E PATCH PANEL
-
-                                           NORTEL 470-48 SWITCH
-        WIDE WIRE MGR                                                                 WI DE WIRE MGR
-                                              WI DE WI RE MGR
-
-                                              WI DE WIRE MGR
-
-                                              WIDE WIRE MGR
-
-                                                                                        X-FORMER
-                                            NARROW WIRE MGR
-
-                                                                                        X-FORMER
-
-                                                                                            UPS
-
-                                                                                       2 EBMUNITS
-
-                                 THREE-RACK LAYOUT {TYP.}
-
-            STATE OF MAINE /I OFFICE OF INFORMATION TECHNOLOGY I/ NETWORK SERVICES DIVISION
-                       TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
-                                              REV 7.1--01/2024
-
-                                                    III
-
-                                        APPENDIX
-
-    TYPICAL TELECOMMUNICATIONS LOGICAL CONNECTIVITY DIAGRAM
-
-[ = SERVICE PROVIDER-OWNED                                       [■ = cu sTOMER (STATE)-OWNED
-
-                   I-
-                   0
-                   0
-
-        □
-        □
-       J AC K           K
-                            DATA/VoIP
-
-         -DATAVoIP-
-
-                                   PREMISES (OFFICE BUILDING)
-
-         STATE OF MAINE /I OFFICE OF INFORMATION TECHNOLOGY /I NETWORK SERVICES
-                                                                       SERVICES DIVISION
-                    TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
-                                           REV 7.1-01/2024
-
-                                               IV
+APPENDIX
+TYPICAL TELECOMMUNICATIONS LOGICAL CONNECTIVITY DIAGRAM
+[Connectivity diagram on page 54 of the official PDF is not reproduced: its text layer is garbled. See the official PDF at this document's source_url.]
+STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION
+TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS
+REV 7.1-01/2024
+IV
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). Pages 45 of the PDF have no text layer (figures, blank pages or scanned forms) and add no text here.
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). Pages 45 of the PDF have no text layer (figures, blank pages or scanned forms) and add no text here. The text of the drawings on pages 50, 51, 53 and 54 is replaced by a bracketed note: their text layer is garbled (U+FFFD on pages 50 and 51; split, missing or fragmentary labels on all four). Each of these pages' heading, page number and footer are written once, as the page prints them (the text layer holds them twice over).

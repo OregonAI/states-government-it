@@ -8,6 +8,9 @@ hooks it needs. Every hook is optional; a state whose sources are all PDFs and W
         PDF and Word (those are shared). None: the state has no cleanup for this combination.
         Also called for a PDF source that carries a `slice` (a document that is part of a title
         PDF); None there is a refusal.
+    pdf_repairs(raw) -> dict | None
+        For a PDF read by the shared reader whose text layer is damaged: keyword arguments for `pdf_to_text`
+        (`ligature_holes`, `page_fixes`) carrying what was PROVEN from that very PDF. A PDF with U+FFFD and no repair is refused.
     check_identity(src, text, what_is) -> bool
         True when the state checked that the text is the instrument the seed entry cites (raise
         ValueError when it is not). False: use `default_identity`.
@@ -34,7 +37,8 @@ import pkgutil
 import re
 
 from src.ingest_common import (_DATED, _EFFECTIVE_LABEL, _LONG_DATE, _MONTHS, _POLICY_NUMBER, _US_DATE,
-                               _printed_version, _squash, pdf_to_text)
+                               _printed_version, _squash, pdf_to_text,
+                               restore_ligature_holes)
 from src.ingest_docx import docx_to_text
 
 UNHANDLED = object()      # an `effective_date` hook's answer for "not mine: read the label"
@@ -67,9 +71,10 @@ def to_text(raw: bytes, fmt: str, doc_type: str, jurisdiction: str = "oregon",
         if text is None:
             raise ValueError(f"no PDF slice for doc_type {doc_type!r} ({jurisdiction!r}): "
                              f"a slice would be ignored and the whole PDF committed")
-        return text
+        return restore_ligature_holes(text)      # a hook that reads the PDF itself is held to the same refusal
     if fmt == "pdf":
-        return pdf_to_text(raw, no_text_pages)
+        h = hook(jurisdiction, "pdf_repairs")
+        return pdf_to_text(raw, no_text_pages, **((h(raw) if h else None) or {}))
     if fmt == "docx":
         return docx_to_text(raw)
     h = hook(jurisdiction, "to_text")

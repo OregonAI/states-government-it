@@ -12,14 +12,17 @@ issuing_body: Maine Office of Information Technology (MaineIT), Department of Ad
 source_url: https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/GenAIPolicy.pdf
 source_format: pdf
 retrieved: '2026-11-12'
-source_sha256: 54a1af5c2e58af7d834d8f5d79270c1325906a27f757a2d35262a23289c8d627
+source_sha256: 693791c4b3108fb528d72f8216f6a3bcde14bf0f9da7f6573711c7341cf8101d
 effective_date: null
 source_version: 'Latest Revision Date: October 30, 2026'
 status: current
 content_mode: verbatim
 conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
-  letters).
+  letters). The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to
+  no character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written
+  as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered pages),
+  not from a dictionary. Nothing else was changed for this.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -89,7 +92,7 @@ The State's policy on generative AI: Guiding Principles and Directives for respo
 2.3.    Bundled Application: An end-user application whose primary purpose is NOT AI, but
         uses AI to deliver its primary purpose. Example: Canva is a end-user application for
 
-State of Maine                   Of�ice of Information Technology                      Page 1 of 9
+State of Maine                   Office of Information Technology                      Page 1 of 9
 
                           Generative Artificial Intelligence Policy
 
@@ -140,7 +143,7 @@ State of Maine                   Of�ice of Information Technology             
 2.12. Private GenAI: GenAI tools that are specific to an entity or organization and their
       data. Private GenAI tools are developed in-house by the State for its own use or
 
-State of Maine                    Of�ice of Information Technology                       Page 2 of 9
+State of Maine                    Office of Information Technology                       Page 2 of 9
 
                          Generative Artificial Intelligence Policy
 
@@ -190,7 +193,7 @@ State of Maine                    Of�ice of Information Technology            
 
 4.5.    OIT Account Managers:
 
-State of Maine                   Of�ice of Information Technology                 Page 3 of 9
+State of Maine                   Office of Information Technology                 Page 3 of 9
 
                             Generative Artificial Intelligence Policy
 
@@ -240,7 +243,7 @@ State of Maine                   Of�ice of Information Technology             
 
 1 https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
 
-State of Maine                       Of�ice of Information Technology                Page 4 of 9
+State of Maine                       Office of Information Technology                Page 4 of 9
 
                              Generative Artificial Intelligence Policy
 
@@ -290,7 +293,7 @@ State of Maine                       Of�ice of Information Technology         
 2
     https://www.maine.gov/future/sites/maine.gov.future/files/2025-10/_AI%20Report_DIGITAL.pdf
 
-State of Maine                       Of�ice of Information Technology                       Page 5 of 9
+State of Maine                       Office of Information Technology                       Page 5 of 9
 
                              Generative Artificial Intelligence Policy
 
@@ -341,7 +344,7 @@ State of Maine                       Of�ice of Information Technology         
 
 Security/Shared%20Documents/Policies/GenAIToolsandAcceptableUse.pdf
 
-State of Maine                        Of�ice of Information Technology                            Page 6 of 9
+State of Maine                        Office of Information Technology                            Page 6 of 9
 
                                 Generative Artificial Intelligence Policy
 
@@ -394,7 +397,7 @@ State of Maine                        Of�ice of Information Technology        
 7
     https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/GenAIToolsandAcceptableUse.pdf
 
-State of Maine                            Of�ice of Information Technology                            Page 7 of 9
+State of Maine                            Office of Information Technology                            Page 7 of 9
 
                                 Generative Artificial Intelligence Policy
 
@@ -446,7 +449,7 @@ State of Maine                            Of�ice of Information Technology    
 8
     https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/GS5Correspondence.pdf
 
-State of Maine                           Of�ice of Information Technology                      Page 8 of 9
+State of Maine                           Office of Information Technology                      Page 8 of 9
 
                             Generative Artificial Intelligence Policy
 
@@ -471,8 +474,8 @@ State of Maine                           Of�ice of Information Technology     
 10 https://www.maine.gov/oit/policies/waiver.pdf
 11 https://www.maine.gov/oit/policies-standards
 
-State of Maine                       Of�ice of Information Technology              Page 9 of 9
+State of Maine                       Office of Information Technology              Page 9 of 9
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters).
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The PDF's Cambria font draws the f that comes before an i or an l with a glyph it maps to no character, so pdftotext writes U+FFFD there; each such mark, in words and in printed URLs, is written as the f the page prints. The letter was proven from the PDF (the glyph's outline and the rendered pages), not from a dictionary. Nothing else was changed for this.

@@ -3,6 +3,7 @@ order page, MaineIT's Prohibited Technologies and Digital Signatures pages, the 
 page), the identity of statutes, rules and executive orders, and the dates the MaineIT PDFs print. Everything else
 Maine holds is a Word file or a PDF, which the shared readers handle. Fixtures are the real bytes the sites served
 on 2026-11-12, whole, with page furniture."""
+import hashlib
 from pathlib import Path
 
 import pytest
@@ -197,3 +198,113 @@ def test_conversion_notes_describe_the_web_page_reading():
     e = src(doc_type="policy", format="html", citation="c", title="Prohibited Technologies")
     n = ing.conversion_notes(e, "html", html(PROHIBITED, "policy"))
     assert "maine.gov" in n and "numbered" in n and "menus" in n
+
+
+# ---- the short-hooked "f" of MaineIT's Cambria (issue #89) -------------------------------------
+
+SNAPSHOTS = Path(__file__).resolve().parents[2] / "_meta" / "snapshots"
+
+
+@pytest.mark.parametrize("name, printed", [
+    ("waiver", ["Identification Authentication Policy", "5.1.3 Justification:"]),
+    ("access-control-users", ["Office of Information Technology", "Procedure Conflict", "fifteen", "workflows"]),
+    ("app-deployment-certification", ["Office of Information Technology"]),
+    ("genai", ["Office of Information Technology"]),
+    ("mobile-application", ["Office of Information Technology"]),
+    ("rules-of-behavior", ["Traffic Light", "confidential", "firewalls"]),
+    ("sa-system-services-acquisition", ["Certification", "financial services", "firmware",
+                                        "https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/sdlc-policy.pdf"]),
+    ("vulnerability-scanning", ["Misconfigurations", "https://www.first.org/cvss/"]),
+])
+def test_the_eight_policies_read_with_the_words_their_pages_print(name, printed):
+    t = ing.to_text((SNAPSHOTS / f"me-oit-{name}.pdf").read_bytes(), "pdf", "policy", "maine")
+    assert "\ufffd" not in t
+    for words in printed:
+        assert words in t
+
+
+def test_the_proof_holds_only_for_the_files_it_was_read_from():
+    changed = (FIX / "oit-waiver.pdf").read_bytes() + b"\n% another revision\n"
+    with pytest.raises(ValueError, match="U\\+FFFD"):
+        ing.to_text(changed, "pdf", "policy", "maine")
+
+
+def test_executive_order_25_loses_its_two_signature_marks_and_nothing_else():
+    t = ing.to_text(EO25, "pdf", "executive_order", "maine")
+    assert "\ufffd" not in t
+    assert ("The effective date of this Order is January 13, 2021.\n\n"
+            "                                                 c\n"
+            "                                                  ;;Janet T. Mills\n"
+            "                                                     ,\n"
+            "                                                         Governor\n") in t
+
+
+def test_telecom_wiring_drawings_are_a_note_between_their_headings_and_footers():
+    t = states.to_text((FIX / "oit-telecom-wiring.pdf").read_bytes(), "pdf", "standard", "maine", no_text_pages=(45,))
+    assert "\ufffd" not in t
+    # page 50 and page 51 as they are printed, once each
+    assert ("APPENDIX\n"
+            "TELECOMMUNICATIONS VOICE AND DATA OUTLET WIRING CONFIGURATION\n"
+            "EIA/TIA 568B STANDARD\n"
+            "[Wiring diagrams on page 50 of the official PDF are not reproduced: their text layer is garbled. "
+            "See the official PDF at this document's source_url.]\n"
+            "STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION\n"
+            "TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS\n"
+            "REV 7.1-01/2024\n"
+            "I\n") in t
+    assert ("APPENDIX\n"
+            "TYPICAL BUILDING TELECOMMUNICATIONS MDF/IDF ROOM LAYOUT\n"
+            "PLAN VIEW (LARGE BUILDING)\n"
+            "[Room layout drawing on page 51 of the official PDF is not reproduced: its text layer is garbled. "
+            "See the official PDF at this document's source_url.]\n"
+            "STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION\n"
+            "TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS\n"
+            "REV 7.1--01/2024\n"
+            "II\n") in t
+    assert "Pililr4" not in t and "CENTER TERMINAL" not in t
+    # page 53 and page 54: no U+FFFD, but the text layer is as garbled (doubled headings, split and missing labels)
+    assert ("APPENDIX\n"
+            "TYPICAL TELECOMMUNICATIONS MDF/IDF (SWITCH ROOM) RACK LAYOUT\n"
+            "FOR EXTRA LARGE BUILDING\n"
+            "[Rack layout drawing on page 53 of the official PDF is not reproduced: its text layer is garbled. "
+            "See the official PDF at this document's source_url.]\n"
+            "THREE-RACK LAYOUT (TYP.)\n"
+            "STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION\n"
+            "TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS\n"
+            "REV 7.1--01/2024\n"
+            "III\n") in t
+    assert ("APPENDIX\n"
+            "TYPICAL TELECOMMUNICATIONS LOGICAL CONNECTIVITY DIAGRAM\n"
+            "[Connectivity diagram on page 54 of the official PDF is not reproduced: its text layer is garbled. "
+            "See the official PDF at this document's source_url.]\n"
+            "STATE OF MAINE / OFFICE OF INFORMATION TECHNOLOGY / NETWORK SERVICES DIVISION\n"
+            "TELECOMMUNICATIONS FACILITIES & WIRING SPECIFICATIONS\n"
+            "REV 7.1-01/2024\n"
+            "IV\n") in t
+    assert "PA N EL" not in t and "cu sTOMER" not in t
+    assert "Rear view of" in t and "NEMA L5-30R 125 VAC" in t      # page 52, whose labels read as printed, is untouched
+
+
+def test_the_snapshot_each_note_describes_is_the_file_its_repair_was_proven_from():
+    # Notes are chosen by id and repairs by sha256: a revised PDF must fail here until its note is reviewed.
+    repaired = states.modules()["maine"].REPAIRED_PDFS
+    assert len(repaired) == 10
+    for sid, sha in repaired.items():
+        assert hashlib.sha256((SNAPSHOTS / f"{sid}.pdf").read_bytes()).hexdigest() == sha, sid
+
+
+@pytest.mark.parametrize("sid, says", [
+    *[(f"me-oit-{n}", "is written as the f the page prints") for n in (
+        "access-control-users", "app-deployment-certification", "genai", "mobile-application", "rules-of-behavior",
+        "sa-system-services-acquisition", "vulnerability-scanning", "waiver")],
+    ("me-eo-25-fy-20-21", "two U+FFFD marks on the signature on page 3 were removed"),
+    ("me-oit-telecom-wiring", "drawings on pages 50, 51, 53 and 54 is replaced by a bracketed note"),
+])
+def test_the_conversion_notes_say_what_was_changed(sid, says):
+    src = {"id": sid, "jurisdiction": "maine", "doc_type": "policy"}
+    assert says in ing.conversion_notes(src, "pdf", "text\n")
+
+
+def test_a_maine_pdf_nothing_was_changed_in_says_nothing_of_it():
+    src = {"id": "me-oit-sdlc", "jurisdiction": "maine", "doc_type": "policy"}
+    assert "U+FFFD" not in ing.conversion_notes(src, "pdf", "text\n")
