@@ -5,6 +5,9 @@ branch through PYTHONPATH; the gate and CI run at the v1.36.4 pin). Nothing here
 
 ## Word files (.docx)
 
+Since 2026-12-23 Word files are read by the toolkit (`corpus_toolkit.docx_to_text`, corpus-toolkit#267), which also reads a title set
+in Word's Title style, Oregon's Attachment A among them. What follows describes the reader this repo had before.
+
 - `src/ingest.py` reads a `.docx` with pandoc's docx reader into its JSON syntax tree and renders the tree itself: one
   line per paragraph, heading, list item and table row (cells joined by ` | `, as the CDT pages are), footnotes after the
   text. Pandoc's own plain-text writer was not used: its tables are wide grids and its layout changes between releases.

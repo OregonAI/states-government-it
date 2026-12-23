@@ -184,11 +184,10 @@ def test_the_firewall_policy_reads_as_its_pages_print():
     assert not re.search(r"confgur|frewall", t)
 
 
-def test_a_firewall_policy_page_without_the_words_its_repair_names_is_refused():
-    # The repair says how many times each word stands on the page; anything else is a page it was not proven from.
-    for fix in nj.pdf_repairs(FIREWALL)["page_fixes"].values():
-        with pytest.raises(ValueError, match="nj-njoit-15-03"):
-            fix("a page that reads firewalls correctly")
+def test_a_firewall_policy_text_without_the_words_its_repair_names_is_refused():
+    # The repair says how many times each word is in the text; anything else is a text it was not proven from.
+    with pytest.raises(ValueError, match="nj-njoit-15-03"):
+        nj.pdf_repairs(FIREWALL)["word_fixes"]("a text that reads firewalls correctly")
 
 
 def test_the_firewall_policys_conversion_notes_say_the_i_was_restored():

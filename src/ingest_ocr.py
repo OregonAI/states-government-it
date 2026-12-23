@@ -13,7 +13,7 @@ from pathlib import Path
 from corpus_toolkit.repo import hash_snapshot
 from corpus_toolkit.sources.snapshots import record_snapshot
 
-from src.ingest_common import ROOT, _LIGATURES, restore_ligature_holes, tool_text
+from src.ingest_common import ROOT, _LIGATURES, check_ligature_glyphs, restore_ligature_holes, tool_text
 from src.states import check_identity
 
 
@@ -181,7 +181,7 @@ def _pdf_pages(raw: bytes) -> int:
 
 
 def _layer_page(raw: bytes, n: int) -> str:
-    """Page n's text layer as `pdf_to_text` reads it (pdftotext -layout, ligatures written as letters)."""
+    """Page n's text layer (pdftotext -layout, ligatures written as letters)."""
     text = tool_text(subprocess.run(["pdftotext", "-layout", "-f", str(n), "-l", str(n), "-", "-"], input=raw,
                                     capture_output=True, check=True).stdout, "pdftotext")
     text = text.translate(str.maketrans(_LIGATURES)).replace("\f", "")
@@ -206,7 +206,8 @@ def _subset_pdf(raw: bytes, pages: list[int]) -> bytes:
 
 def _compose(raw: bytes, pages: list[int], ocr_pages: list[str]) -> str:
     """The text of a PDF with some scanned pages: each page in order, the text layer's where the page has
-    one and the OCR reading's where it is listed in `pages`."""
+    one and the OCR reading's where it is listed in `pages`. The text-layer pages are held to the toolkit's glyph check."""
+    check_ligature_glyphs(raw)
     by_page = dict(zip(pages, ocr_pages))
     blocks = [by_page[n] if n in by_page else _layer_page(raw, n) for n in range(1, _pdf_pages(raw) + 1)]
     return re.sub(r"\n{3,}", "\n\n", "\n\n".join(blocks)).strip("\n") + "\n"

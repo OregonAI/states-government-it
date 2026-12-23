@@ -15,7 +15,7 @@ from __future__ import annotations
 import re
 import subprocess
 
-from src.ingest_common import _clean_line, _decode, tool_text
+from src.ingest_common import _clean_line, _decode, check_ligature_glyphs, tool_text
 from src.states import UNHANDLED
 
 _SEGMENT = re.compile(r'(?=<div class="qs)')
@@ -117,6 +117,7 @@ def _chapter_pdf_lines(raw: bytes) -> tuple[list[str], str]:
     if proc.returncode != 0:
         raise ValueError("pdftotext could not read the Wisconsin statute chapter PDF")
     text = tool_text(proc.stdout, "pdftotext").replace("\f", "\n")
+    check_ligature_glyphs(raw)
     lines = [_clean_line(l) for l in text.splitlines()]
     lines = [l for l in lines if l]
     title = next((lines[i + 1] for i, l in enumerate(lines[:-1]) if re.fullmatch(r"CHAPTER \d+[A-Z]?", l)), "")

@@ -71,7 +71,7 @@ def test_a_state_with_no_module_gets_the_shared_checks_and_no_html_cleanup():
 
 def forbidden_imports(source: str, own: str, all_states: set) -> list:
     """Full module names a state module imports that it may not: the ingest flow and any other state.
-    `src.ingest_common`, `src.ingest_docx` and `src.ingest_ocr` are allowed."""
+    `src.ingest_common` and `src.ingest_ocr` are allowed."""
     import ast
     found = []
     for node in ast.walk(ast.parse(source)):
@@ -106,7 +106,7 @@ def test_the_import_rule_catches_every_way_to_import_the_ingest_flow_or_another_
 @pytest.mark.parametrize("line", [
     "from src.ingest_common import _squash",
     "from src.ingest_ocr import ocr",
-    "from src import ingest_docx",
+    "from src import ingest_ocr",
     "from src.states import UNHANDLED",
     "from src.states.oregon import x",        # itself
     "import re",

@@ -2,6 +2,7 @@
 configuration. Nothing here is one state's: a state's cleanup lives in `src/states/<state>.py`."""
 from __future__ import annotations
 
+import hashlib
 import html as html_mod
 import re
 import subprocess
@@ -10,15 +11,16 @@ from pathlib import Path
 from typing import Callable
 
 from corpus_toolkit import config as config_mod
+from corpus_toolkit import pdf_to_text as toolkit_pdf
+from corpus_toolkit.pdf_ligatures import check_ligature_glyphs
+from corpus_toolkit.pdf_to_text import LIGATURES as _LIGATURES
+from corpus_toolkit.pdf_to_text import MIN_PDF_WORDS, restore_ligature_holes, tool_text
 
 
 ROOT = Path(__file__).resolve().parent.parent
 
 
 CONFIG = config_mod.load(ROOT / "_meta" / "corpus.yml")
-
-
-MIN_PDF_WORDS = 30   # below this a PDF is a scan (or an image-only page), not a text document
 
 
 # ---- bytes to text: one function per source format --------------------------------------
@@ -46,42 +48,51 @@ def paragraph_html_to_text(raw: bytes) -> str:
     return "\n".join(lines) + "\n"
 
 
-# pdftotext emits a typographic ligature glyph where a PDF used one ("conﬁgured"). It is the
-# same letters, but keyword search cannot match "conﬁgured" against "configured".
-_LIGATURES = {"\ufb00": "ff", "\ufb01": "fi", "\ufb02": "fl", "\ufb03": "ffi",
-              "\ufb04": "ffl", "\ufb05": "st", "\ufb06": "st"}
-
-
-def restore_ligature_holes(text: str, holes: dict[str, str] | None = None) -> str:
-    """`text` with each word of `holes` (a word with U+FFFD in it, to the word it is) written as the word it is, then a
-    refusal if any U+FFFD is left. A font that maps a glyph to nothing (Cambria's short-hooked "f", a ligature) makes
-    pdftotext write the replacement character; a text with one is not the instrument's words, so the source becomes a
-    stub unless the caller has PROVEN what each word is from the PDF itself (the glyph's shape, the printed page) and
-    passes it here. A word is replaced only as a whole word (a run of letters), so it never reaches inside another."""
-    for hole, word in (holes or {}).items():
-        if "\ufffd" not in hole or "\ufffd" in word:
-            raise ValueError(f"a mapping must map a word holding U+FFFD to a word without it, not {hole!r}: {word!r}")
-        text = re.sub(rf"(?<![^\W\d_]){re.escape(hole)}(?![^\W\d_])", lambda _: word, text)
-    if "\ufffd" in text:
-        at = text.index("\ufffd")
-        raise ValueError(f"the PDF's text layer has a character no font maps (U+FFFD) near "
-                         f"{text[max(0, at - 20):at + 20]!r}: what it stands for is not proven, make the entry a stub")
-    return text
-
-
-def tool_text(stdout: bytes, tool: str) -> str:
-    """What a poppler tool printed, as text. Strict: the tools write UTF-8 (and write U+FFFD themselves for a glyph no
-    font maps, which stays for `restore_ligature_holes`). Bytes that are not UTF-8 are refused, never turned into
-    U+FFFD, where a mapping would restore them as if the PDF had drawn them."""
-    try:
-        return stdout.decode("utf-8")
-    except UnicodeDecodeError as e:
-        raise ValueError(f"{tool} wrote bytes that are not valid UTF-8 (byte 0x{stdout[e.start]:02x} at offset "
-                         f"{e.start}): its text cannot be read as the PDF's words, make the entry a stub") from None
+# PDFs the toolkit's reader refuses and this corpus reads with plain `pdftotext -layout`: sha256 -> (id, the check that refuses it,
+# why that is no loss). "glyphs" is the wide-glyph check, "pages" the page repair; a file refused by "pages" still gets the
+# glyph check. Each was looked at. By sha256, so a revised or new PDF always gets the toolkit's reader; a test
+# holds each entry to its committed snapshot and to still being refused.
+PLAIN_READS = {
+    "e0ffad84fe88fb2d3613e3ec3264229d57f9ddfa4aa4c6d60f94ca2e4d9fa21e": (
+        "me-eo-25-fy-20-21", "glyphs", "a scan with the publisher's recognised-text layer, whose glyph widths mean nothing; page 3 has a page fix"),
+    "2a75ac6577ef4a7663135106f26f05706a39a1e2eadc741fcb614209f490ba55": (
+        "me-oit-telecom-wiring", "glyphs", "the wide glyphs are drawing labels: page 41's text was read and lacks no letter, and page fixes "
+        "replace the damaged drawings on pages 50, 51, 53 and 54 by a note"),
+    "9730e84f6e53c3b25a93e8ed0f2b11dc2239229bdf1d0f763f8e5d6d42c6851c": (
+        "nj-njoit-web-presence-guidelines", "pages", "page 7 shows two mocked-up screens side by side, which the two-panel page repair cannot "
+        "rewrite letter for letter; page 5 has a page fix"),
+    "be0e6314a68a537bf9a4c059588f9c21fd15b8deeea02c9ba6c50bae0f6eb90c": (
+        "la-ots-end-user-agreement", "pages", "the file forbids copying its text, so pdftohtml, which the page checks need, will not open it"),
+}
 
 
 def pdf_to_text(raw: bytes, no_text_pages=(), ligature_holes: dict[str, str] | None = None,
+                ligature_glyphs: dict[tuple[str, int], dict[int, int]] | None = None,
+                word_fixes: Callable[[str], str] | None = None,
                 page_fixes: dict[int, Callable[[str], str]] | None = None) -> str:
+    """A PDF's text, by the toolkit's reader (`corpus_toolkit.pdf_to_text`; contract in its docs/format-readers.md), or
+    ValueError. `no_text_pages`, `ligature_holes` and `ligature_glyphs` are passed on; the last only lets a PDF with a proven
+    wide glyph be read, and `word_fixes` then rewrites the words it proved, so neither is taken without the other.
+
+    A file in `PLAIN_READS` is read with plain `pdftotext -layout` instead, under the same refusals but for the
+    check its entry names. Only there `page_fixes` rewrites the text of the pages it names (1 is the first), for damage that is not a word: a
+    page where marks are leader lines or unreadable drawing labels. An argument the file's reader does not take is refused."""
+    if bool(ligature_glyphs) != bool(word_fixes):
+        raise ValueError("ligature_glyphs and word_fixes go together: the proof lets the PDF be read, the fixes write the words it proved")
+    plain = PLAIN_READS.get(hashlib.sha256(raw).hexdigest())
+    if plain:
+        if ligature_glyphs:
+            raise ValueError("ligature_glyphs and word_fixes are for the toolkit's reader, and this PDF is in PLAIN_READS")
+        if plain[1] != "glyphs":
+            check_ligature_glyphs(raw)
+        return _plain_pdf_to_text(raw, no_text_pages, ligature_holes, page_fixes)
+    if page_fixes:
+        raise ValueError("page_fixes are for a PDF in PLAIN_READS: the toolkit's reader does not take them")
+    text = toolkit_pdf.pdf_to_text(raw, no_text_pages, ligature_holes, ligature_glyphs)
+    return word_fixes(text) if word_fixes else text
+
+
+def _plain_pdf_to_text(raw: bytes, no_text_pages, ligature_holes, page_fixes) -> str:
     """`pdftotext -layout`, as the drift detector reads PDFs, with form feeds and trailing
     space removed and ligature glyphs written as their letters. Page headers, footers and
     column layout are kept: removing furniture per document would be editing the instrument.

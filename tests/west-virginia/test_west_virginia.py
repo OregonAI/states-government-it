@@ -7,7 +7,7 @@ from pathlib import Path
 import pytest
 
 from src import states
-from src.ingest_docx import docx_to_text
+from corpus_toolkit.docx_to_text import docx_to_text
 from src.ingest_common import pdf_to_text
 
 FX = Path(__file__).resolve().parent.parent / "fixtures" / "west-virginia"

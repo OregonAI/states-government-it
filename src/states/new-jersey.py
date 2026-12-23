@@ -133,21 +133,19 @@ def _without_leaders(page):
     return _DAMAGED_LEADER.sub(lambda m: " " * len(m.group()), page)      # spaces: the two columns stay where they are
 
 
-# One font of the firewall policy (MyriadPro-Regular, glyph 0x1D) maps its "fi" ligature to a bare "f": the glyph is 1.79
-# times as wide as the font's own "f" and is drawn five times, all in section 6. Pages 3 and 4, rendered with pdftoppm and
-# looked at, print "configure", "firewalls" and "configuration" there. page -> {word as read: (word as printed, times)}
-_LOST_I = {3: {"confgure": ("configure", 1), "frewalls": ("firewalls", 2)},
-           4: {"confguration": ("configuration", 1), "frewalls": ("firewalls", 1)}}
+# One font of the firewall policy maps its "fi" ligature to a bare "f": the glyph is 1.79 times as wide as the font's own "f"
+# and is drawn five times, all in section 6. Pages 3 and 4, rendered with pdftoppm and looked at, print "configure",
+# "firewalls" and "configuration" there. The glyph (page -> times), and word as read -> (word as printed, times).
+_LOST_I_GLYPH = {("JMVXCA+MyriadPro-Regular", 0x1D): {3: 3, 4: 2}}
+_LOST_I = {"confgure": ("configure", 1), "confguration": ("configuration", 1), "frewalls": ("firewalls", 3)}
 
 
-def _with_the_lost_i(words):
-    def fix(page):
-        for read, (printed, times) in words.items():
-            page, n = re.subn(rf"\b{read}\b", printed, page)
-            if n != times:
-                raise ValueError(f"{_FIREWALL_ID}: {read!r} is on the page {n} times, not the {times} its repair was proven from")
-        return page
-    return fix
+def _with_the_lost_i(text):
+    for read, (printed, times) in _LOST_I.items():
+        text, n = re.subn(rf"\b{read}\b", printed, text)
+        if n != times:
+            raise ValueError(f"{_FIREWALL_ID}: {read!r} is in the text {n} times, not the {times} its repair was proven from")
+    return text
 
 
 # ---- hooks (see src/states/__init__.py) ----------------------------------------
@@ -165,7 +163,7 @@ def pdf_repairs(raw):
     if sha == REPAIRED_PDFS[_GUIDE_ID]:
         return {"page_fixes": {5: _without_leaders}}
     if sha == REPAIRED_PDFS[_FIREWALL_ID]:
-        return {"page_fixes": {n: _with_the_lost_i(words) for n, words in _LOST_I.items()}}
+        return {"ligature_glyphs": _LOST_I_GLYPH, "word_fixes": _with_the_lost_i}
     return None
 
 

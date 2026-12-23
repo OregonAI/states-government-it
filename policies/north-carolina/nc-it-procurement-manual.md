@@ -254,10 +254,10 @@ Delegated authority is subject to review by the Statewide IT Procurement Office 
 
 Chapter 1 Resources |
 North Carolina Administrative Code (NCAC) Rules | 09 NCAC 06B .0313 DIVISION OF COMMODITIES AND SERVICE NEEDS |
- | 09 NCAC 06B .0301 PROCUREMENT PROCEDURES (d)(5)). http://it.nc.gov/short-term-it-staffing-contract
- | 09 NCAC 06B .0902 APPROVAL AND DOCUMENTATION |
- | 09 NCAC 06B .1402 PROCUREMENT FILE RECORDS |
- | 09 NCAC 06B .0314 ADVERTISEMENT AND NOTICE |
+| 09 NCAC 06B .0301 PROCUREMENT PROCEDURES (d)(5)). http://it.nc.gov/short-term-it-staffing-contract
+| 09 NCAC 06B .0902 APPROVAL AND DOCUMENTATION |
+| 09 NCAC 06B .1402 PROCUREMENT FILE RECORDS |
+| 09 NCAC 06B .0314 ADVERTISEMENT AND NOTICE |
 
 THE PROCUREMENT PROCESS
 
@@ -281,7 +281,7 @@ Procurements of IT-related goods and services are divided into the following maj
 
 Chapter 2 Resources
 North Carolina Administrative Code (NCAC) Rules | 09 NCAC 06B .0701 CONTRACTS ESTABLISHED BY DIT
- | 09 NCAC 06B .0316 NEGOTIATION http://it.nc.gov/short-term-it-staffing-contract |
+| 09 NCAC 06B .0316 NEGOTIATION http://it.nc.gov/short-term-it-staffing-contract |
 Statewide IT Procurement Resources | Statewide Contracts
 
 AGENCY IT PROCUREMENT PROCESS
@@ -357,15 +357,15 @@ All State Agency information technology projects subject to N.C.G.S. §§143B-13
 
 Chapter 3 Resources
 North Carolina Administrative Code (NCAC) Rules | 09 NCAC 06B .0316 NEGOTIATION
- | 09 NCAC 06B .1006 COOPERATIVE PURCHASING
- | 09 NCAC 06B .0301 PROCUREMENT PROCEDURES
- | 09 NCAC 06B .1304 GENERAL DELEGATIONS
+| 09 NCAC 06B .1006 COOPERATIVE PURCHASING
+| 09 NCAC 06B .0301 PROCUREMENT PROCEDURES
+| 09 NCAC 06B .1304 GENERAL DELEGATIONS
 North Carolina General Statute | N.C.G.S. §§143B Procurement of Information Technology
 Statewide IT Procurement Resources | Statewide Contracts
- | Statewide IT Forms and Templates
- | Short Term Contracts
- | Term Contracts
- | Statewide IT Procurement Checklist for Agencies
+| Statewide IT Forms and Templates
+| Short Term Contracts
+| Term Contracts
+| Statewide IT Procurement Checklist for Agencies
 Enterprise Project Management Office (EMPO) Resources | EPMO Overview
 
 Statewide IT Procurement Office PROCESS
@@ -388,7 +388,7 @@ When a request is assigned, the Contract Specialist will notify the end user wit
 
 Chapter 4 Resources
 Statewide IT Procurement Resources | Exception Process
- | Overview of the Exception Process
+| Overview of the Exception Process
 
 Statewide IT Checklist for Internal Staff
 
@@ -479,7 +479,7 @@ Please refer to section 12 for more details on the evaluation process.
 Chapter 5 Resources
 North Carolina General Statute | N.C.G.S. 143-135.9 Best Value Procurements
 Statewide IT Procurement Resources | Statewide Technical Architecture
- | Statewide IT Forms and Templates
+| Statewide IT Forms and Templates
 
 SPECIFICATIONS
 
@@ -604,7 +604,7 @@ DIT may debar vendors as authorized by 9 NCAC 06B.1206. See, 9 NCAC 06B.0602. Ag
 
 Chapter 7 Resources
 North Carolina Administrative Code (NCAC) Rules | 09 NCAC 06B .1206 DEFAULT PROCEEDINGS; DISQUALIFICATION; AND DEBARMENT
- | 09 NCAC 06B .0602 REPORT TO ITS
+| 09 NCAC 06B .0602 REPORT TO ITS
 
 DEBRIEFING VENDORS
 
@@ -840,8 +840,8 @@ Chapter 12 Resources
 Statewide IT Procurement Resources | Statewide IT Forms and Templates Statewide Technical Architecture
 IPS Website | www.ips.state.nc.us
 North Carolina Administrative Code (NCAC) Rules | 09 NCAC 06B .0304 RECALL OF OFFERS
- | 9 NCAC 6A
- | 09 NCAC 06B .0302 METHODS OF SOURCE SELECTION
+| 9 NCAC 6A
+| 09 NCAC 06B .0302 METHODS OF SOURCE SELECTION
 North Carolina General Statute | N.C.G.S 143-135.9. Best Value procurements
 Enterprise Project Management Office (EMPO) Resources | EPMO Overview
 
@@ -961,11 +961,11 @@ Contract closeout is the responsibility of the Agency that issued the award. Clo
 
 Chapter 17 Resources
 North Carolina Administrative Code (NCAC) Rules | 09 NCAC 06B .0501 RESPONSIBILITY
- | 09 NCAC 06B .0502 INSPECTION
- | 09 NCAC 06B .0601 ENFORCEMENT
- | 09 NCAC 06B .0603 RESPONSIBILITY OF PURCHASING AGENCY
- | 09 NCAC 06B .0504 MODIFICATIONS TO CONTRACT SPECIFICATIONS
- | 9 NCAC 06B.0703 Extension of Contract Termination Dates
+| 09 NCAC 06B .0502 INSPECTION
+| 09 NCAC 06B .0601 ENFORCEMENT
+| 09 NCAC 06B .0603 RESPONSIBILITY OF PURCHASING AGENCY
+| 09 NCAC 06B .0504 MODIFICATIONS TO CONTRACT SPECIFICATIONS
+| 9 NCAC 06B.0703 Extension of Contract Termination Dates
 Statewide IT Procurement Resources | Vendor Complaint Form
 
 MISCELLANEOUS PROCEDURES
@@ -1023,7 +1023,7 @@ See IT Procurement rule 09 NCAC 06B.1305 for an overview of the compliance revie
 
 Chapter 18 Resources
 North Carolina Administrative Code (NCAC) Rules | 09 NCAC 06B .1402 PROCUREMENT FILE RECORDS
- | 09 NCAC 06B .1305 COMPLIANCE REVIEWS
+| 09 NCAC 06B .1305 COMPLIANCE REVIEWS
 
 EMERGENCY/PRESSING NEED PURCHASES
 

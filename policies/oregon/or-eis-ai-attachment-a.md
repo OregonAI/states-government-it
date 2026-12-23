@@ -12,7 +12,7 @@ issuing_body: Enterprise Information Services
 source_url: https://www.oregon.gov/eis/Documents/Attachment-A-AI-Adoption-Strategy-Template.docx
 source_format: docx
 retrieved: '2026-11-11'
-source_sha256: 0046a033b4d124e2582b9b773b0acd637bc9a15d784e825786d73cb4b4dbba29
+source_sha256: 07cf7ce0122085e5dfda4cca1045417ae2a6677e2ffe4de5a2c70aaa12d9763d
 effective_date: null
 source_version: Version 1.0, June 12, 2026
 status: current
@@ -47,6 +47,10 @@ tags:
 Supporting attachment to statewide policy 107-004-190 listed on the EIS Artificial Intelligence page under 'Responsible AI Usage Policy - Supporting Attachments'; the instructions, required components and revision history of the Agency AI Adoption Strategy the policy directs each agency to write. Judged an instrument, not a blank form (it is guidance with ten required components). The attachment letter is not printed in the file; it comes from the official file name (Attachment-A-...docx). The cover title sits in a text box the Word reader does not read.
 
 ## Full text
+
+Agency Artificial Intelligence Adoption Strategy
+
+Template and Instructions
 
 Contents
 

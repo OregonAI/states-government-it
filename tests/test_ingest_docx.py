@@ -1,5 +1,5 @@
 """Seams: src.ingest.derive / docx_to_text / check for the instruments an agency publishes only as a
-Word file (.docx). The text is read with pandoc (JSON syntax tree, rendered here), one line per
+Word file (.docx). The text is read with pandoc by the toolkit's reader (corpus_toolkit.docx_to_text, tested there), one line per
 paragraph, heading, list item and table row, cells joined by ` | `, the same shape as the Department of
 Technology pages.
 
@@ -14,9 +14,9 @@ import pytest
 
 from seedutil import write_seed
 from src import ingest as ing
-from src import ingest_docx as docx
 from src import states
 
+ROOT = Path(__file__).resolve().parent.parent
 FIX = Path(__file__).resolve().parent / "fixtures"      # shared tests read each state's fixtures
 METADATA = (FIX / "washington/wa-metadata-standard-187-10.docx").read_bytes()
 DESIGNATION = (FIX / "washington/wa-enterprise-service-185-10.docx").read_bytes()
@@ -68,37 +68,18 @@ def test_a_word_file_that_is_not_the_cited_instrument_is_refused():
         ing.derive(dict(SRC, identity_text="Standard 162.00"), METADATA)
 
 
-def test_bytes_that_are_not_a_word_file_are_refused_not_guessed():
-    with pytest.raises(ValueError):
-        docx.docx_to_text(b"PK\x03\x04 not really a word file")
-
-
-def test_an_unknown_construct_in_the_syntax_tree_is_refused(monkeypatch):
-    tree = {"pandoc-api-version": [1, 23], "meta": {}, "blocks": [{"t": "Mystery", "c": []}]}
-    with pytest.raises(ValueError, match="Mystery"):
-        docx.render_pandoc_ast(tree)
-
-
-def test_the_rendering_of_lists_notes_and_inlines():
-    s = lambda w: {"t": "Str", "c": w}
-    sp = {"t": "Space"}
-    para = lambda *w: {"t": "Para", "c": list(w)}
-    tree = {"blocks": [
-        para(s("Intro"), sp, {"t": "Note", "c": [para(s("A"), sp, s("note"))]}),
-        {"t": "OrderedList", "c": [[3, {"t": "LowerAlpha"}, {"t": "OneParen"}],
-                                   [[para(s("first"))], [para(s("second")), {"t": "BulletList", "c": [[para(s("inner"))]]}]]]},
-        {"t": "HorizontalRule"},
-        para(s("Link:"), sp, {"t": "Link", "c": [["", [], []], [s("text")], ["https://x", ""]]},
-             {"t": "LineBreak"}, {"t": "Image", "c": [["", [], []], [s("logo")], ["a.png", ""]]}, s("end")),
-    ]}
-    assert docx.render_pandoc_ast(tree) == (
-        "Intro [1]\n\nc) first\nd) second\n   • inner\n\nLink: text\nend\n\n[1] A note\n")
+@needs_pandoc
+def test_a_title_styled_first_paragraph_is_text():
+    # Utah's policies and Oregon's Attachment A print their title in Word's Title style. pandoc puts it in the file's metadata,
+    # and the reader this repo had until corpus-toolkit#267 dropped it: the published text began after its own title.
+    raw = (ROOT / "_meta" / "snapshots" / "ut-dts-1000-0003.docx").read_bytes()
+    assert states.to_text(raw, "docx", "policy", "utah").splitlines()[0] == "Acceptable Use of Information Technology Resources"
 
 
 def test_same_words_in_a_different_layout_are_the_same_text():
-    assert docx.same_words("a | b\n\nc d\n", "a  |  b c\nd")
-    assert not docx.same_words("a | b c", "a | b d")
-    assert not docx.same_words("a b", "a b c")
+    assert ing.same_words("a | b\n\nc d\n", "a  |  b c\nd")
+    assert not ing.same_words("a | b c", "a | b d")
+    assert not ing.same_words("a b", "a b c")
 
 
 # ---- the Department of Technology's Word files --------------------------------------------
@@ -141,8 +122,6 @@ from corpus_toolkit import config as config_mod
 from corpus_toolkit.repo import parse_frontmatter
 from corpus_toolkit.sources.fetch import Fetcher
 
-ROOT = Path(__file__).resolve().parent.parent
-
 
 def _ingested(tmp_path):
     (tmp_path / "_meta").mkdir()
@@ -172,7 +151,7 @@ def test_check_passes_when_another_pandoc_lays_the_same_words_out_differently(tm
     cfg = _ingested(tmp_path)
     src = dict(SRC, tags=["data"], why_relevant="Metadata for open data.", issuing_body="WaTech")
     assert ing.check([src], cfg) == []
-    real = docx.docx_to_text
+    real = states.docx_to_text
     monkeypatch.setattr(states, "docx_to_text", lambda raw: " ".join(real(raw).split("\n")) + "\n")
     assert ing.check([src], cfg) == []
 
@@ -189,7 +168,7 @@ def test_check_fails_when_one_word_of_the_committed_text_differs(tmp_path):
 def test_without_pandoc_the_word_file_is_refused_with_the_remedy(monkeypatch):
     monkeypatch.setenv("PATH", "")
     with pytest.raises(ValueError, match="pandoc is not installed"):
-        docx.docx_to_text(METADATA)
+        states.docx_to_text(METADATA)
 
 
 # ---- the date a Word file prints, when it prints no effective date ------------------------------------
@@ -212,7 +191,7 @@ def test_a_revision_history_table_gives_its_last_row_as_the_source_version():
 @needs_pandoc
 def test_a_cdt_standard_prints_its_last_review_date_in_a_table_at_the_top():
     raw = (FIX / "california/cdt-simm-5310-c.docx").read_bytes()
-    text = docx.docx_to_text(raw)
+    text = states.docx_to_text(raw)
     assert "Last Review Date | July 2024" in text
     assert ing.source_version(text, "standard", "california", "docx") == "Last Review Date: July 2024"
 

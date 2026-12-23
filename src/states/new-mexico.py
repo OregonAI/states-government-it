@@ -25,7 +25,7 @@ import re
 import subprocess
 from pathlib import Path
 
-from src.ingest_common import (_LIGATURES, _squash, paragraph_html_to_text, restore_ligature_holes,
+from src.ingest_common import (_LIGATURES, _squash, check_ligature_glyphs, paragraph_html_to_text, restore_ligature_holes,
                                tool_text)
 from src.states import UNHANDLED
 
@@ -40,9 +40,11 @@ _RULE_BLOCK = 700
 # ---- statute slices ---------------------------------------------------------------------------
 
 def _pdf_pages(raw: bytes) -> list[str]:
-    """`pdftotext -layout` of the chapter PDF, one string per page."""
+    """`pdftotext -layout` of the chapter PDF, one string per page, held to the toolkit's glyph check (the bundle does not
+    keep the PDF, so this is the only place it can run)."""
     text = tool_text(subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
                                     check=True).stdout, "pdftotext")
+    check_ligature_glyphs(raw)
     pages = text.split("\f")
     if len(pages) > 1 and not pages[-1].strip():
         pages.pop()
