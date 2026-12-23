@@ -109,21 +109,21 @@ ATTN: Directors of Administration and Agency IT Managers
         The State of New Jersey
 
         6.1.1    The Wide Area Network Unit within the Office of Information Technology
-                 will confgure and manage the State's frewalls in accordance with best
+                 will configure and manage the State's firewalls in accordance with best
                  practices and industry standards in order to protect the state's networks.
                  Department and Agency staff members are responsible for the
-                 management of agency frewalls, unless an agreement has been made with
+                 management of agency firewalls, unless an agreement has been made with
 
 15-03-NJOIT, 165-Firewall Management Policy                                                 Page 3 of 5
 
                 Oil's WAN unit for management of said device(s). Any Departments, Agencies,
                 State Authorities, "in but not of" entities, requiring deviations from the
-                standard confguration must formally request these changes and take
+                standard configuration must formally request these changes and take
                 responsibility to provide compensating controls to ensure the security of
                 the state's networks.
 
         6.1.2   The Statewide Information Security Office within the Office of Information
-                Technology will set up and manage the authentication of frewalls and
+                Technology will set up and manage the authentication of firewalls and
                 perform the administrative functions in order to maintain the lifecycle
                 management processes in accordance with best practices and industry
                 standards.

@@ -164,3 +164,33 @@ def test_the_snapshot_the_guides_note_describes_is_the_file_its_repair_was_prove
 def test_the_guides_conversion_notes_say_the_leader_lines_were_removed():
     src = {"id": "nj-njoit-web-presence-guidelines", "jurisdiction": "new-jersey", "doc_type": "standard"}
     assert "leader lines of the table of contents on page 5" in ing.conversion_notes(src, "pdf", "text\n")
+
+
+# ---- the "fi" glyph one font of the firewall policy maps to a bare "f" --------------------------
+
+FIREWALL = (SNAPSHOTS / "nj-njoit-15-03.pdf").read_bytes()
+
+# The five lines as pages 3 and 4 print them, read from the pages rendered with pdftoppm.
+PRINTED = ["will configure and manage the State's firewalls in accordance with best",
+           "management of agency firewalls, unless an agreement has been made with",
+           "standard configuration must formally request these changes and take",
+           "Technology will set up and manage the authentication of firewalls and"]
+
+
+def test_the_firewall_policy_reads_as_its_pages_print():
+    t = states.to_text(FIREWALL, "pdf", "policy", "new-jersey")
+    for line in PRINTED:
+        assert line in t, line
+    assert not re.search(r"confgur|frewall", t)
+
+
+def test_a_firewall_policy_page_without_the_words_its_repair_names_is_refused():
+    # The repair says how many times each word stands on the page; anything else is a page it was not proven from.
+    for fix in nj.pdf_repairs(FIREWALL)["page_fixes"].values():
+        with pytest.raises(ValueError, match="nj-njoit-15-03"):
+            fix("a page that reads firewalls correctly")
+
+
+def test_the_firewall_policys_conversion_notes_say_the_i_was_restored():
+    src = {"id": "nj-njoit-15-03", "jurisdiction": "new-jersey", "doc_type": "policy"}
+    assert "five words on pages 3 and 4" in ing.conversion_notes(src, "pdf", "text\n")

@@ -112,20 +112,42 @@ def infobank_order_to_text(raw: bytes) -> str:
     return "\n".join(parser.lines) + "\n"
 
 
-# ---- the leader lines of one table of contents (issue #89) --------------------------------------
+# ---- damaged PDF text layers (issue #89) --------------------------------------------------------
+
+# Each repair is proven for one file only. `pdf_repairs` picks it by the file's bytes and `extra_notes` describes it by
+# id, both from this table; a test holds each committed snapshot to its hash.
+_GUIDE_ID = "nj-njoit-web-presence-guidelines"
+_FIREWALL_ID = "nj-njoit-15-03"
+REPAIRED_PDFS = {
+    _GUIDE_ID: "9730e84f6e53c3b25a93e8ed0f2b11dc2239229bdf1d0f763f8e5d6d42c6851c",
+    _FIREWALL_ID: "331788a360711b37fe398d007f03a315b57425d4be38f672075f55b141c3d87b",
+}
 
 # NJOIT's web presence guidelines draw most of the leader lines on page 5 (Contents) with a font whose text layer is a
 # backspace and a run of U+FFFD. The page, rendered with pdftoppm and looked at, prints a ruled line there and then the
-# page number; the few leaders the text layer reads as underscores are left as read. Proven for this file only.
-# `pdf_repairs` picks the repair by the file's bytes and `extra_notes` describes it by id, both from this table; a test
-# holds the committed snapshot to its hash.
-_GUIDE_ID = "nj-njoit-web-presence-guidelines"
-REPAIRED_PDFS = {_GUIDE_ID: "9730e84f6e53c3b25a93e8ed0f2b11dc2239229bdf1d0f763f8e5d6d42c6851c"}
+# page number; the few leaders the text layer reads as underscores are left as read.
 _DAMAGED_LEADER = re.compile("\x08\ufffd+")
 
 
 def _without_leaders(page):
     return _DAMAGED_LEADER.sub(lambda m: " " * len(m.group()), page)      # spaces: the two columns stay where they are
+
+
+# One font of the firewall policy (MyriadPro-Regular, glyph 0x1D) maps its "fi" ligature to a bare "f": the glyph is 1.79
+# times as wide as the font's own "f" and is drawn five times, all in section 6. Pages 3 and 4, rendered with pdftoppm and
+# looked at, print "configure", "firewalls" and "configuration" there. page -> {word as read: (word as printed, times)}
+_LOST_I = {3: {"confgure": ("configure", 1), "frewalls": ("firewalls", 2)},
+           4: {"confguration": ("configuration", 1), "frewalls": ("firewalls", 1)}}
+
+
+def _with_the_lost_i(words):
+    def fix(page):
+        for read, (printed, times) in words.items():
+            page, n = re.subn(rf"\b{read}\b", printed, page)
+            if n != times:
+                raise ValueError(f"{_FIREWALL_ID}: {read!r} is on the page {n} times, not the {times} its repair was proven from")
+        return page
+    return fix
 
 
 # ---- hooks (see src/states/__init__.py) ----------------------------------------
@@ -139,8 +161,11 @@ def to_text(raw, fmt, doc_type, slice_, host):
 
 
 def pdf_repairs(raw):
-    if hashlib.sha256(raw).hexdigest() == REPAIRED_PDFS[_GUIDE_ID]:
+    sha = hashlib.sha256(raw).hexdigest()
+    if sha == REPAIRED_PDFS[_GUIDE_ID]:
         return {"page_fixes": {5: _without_leaders}}
+    if sha == REPAIRED_PDFS[_FIREWALL_ID]:
+        return {"page_fixes": {n: _with_the_lost_i(words) for n, words in _LOST_I.items()}}
     return None
 
 
@@ -211,6 +236,10 @@ def extra_notes(src, fmt, text, eff, version):
         notes += (" The damaged leader lines of the table of contents on page 5 (a backspace and a run of U+FFFD in "
                   "the text layer) were replaced by spaces; every title and page number is kept, as are the leader "
                   "lines that read as underscores.")
+    if src["id"] == _FIREWALL_ID:
+        notes += (" One font of the PDF maps its fi ligature to a bare f, so five words on pages 3 and 4 (configure, "
+                  "configuration and firewalls three times) read without their i in the text layer; the i is restored, "
+                  "as the rendered pages print it. Nothing else was changed for this.")
     if src["doc_type"] == "executive_order" and eff:
         notes += (" effective_date is the day the Governor signed the order, as its closing paragraph prints it (this Nth "
                   "day of Month, Two Thousand and ...); the order prints no other date and says it takes effect immediately.")

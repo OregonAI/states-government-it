@@ -11,14 +11,16 @@ issuing_body: New Jersey Office of Information Technology
 source_url: https://www.nj.gov/it/docs/ps/15-03-NJOIT_165-Firewall_Management_Policy.pdf
 source_format: pdf
 retrieved: '2026-11-11'
-source_sha256: d134456a9ce648ff0df4b8b3800505f77e948297c78fa8cae72c4204d287adc9
+source_sha256: bfa90cacf39d5d10ccaae7c2ef85c033224840a1582c4a1db14d4a052b1113ba
 effective_date: '2015-01-22'
 source_version: ''
 status: current
 content_mode: verbatim
 conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
-  letters).
+  letters). One font of the PDF maps its fi ligature to a bare f, so five words on pages 3 and 4 (configure,
+  configuration and firewalls three times) read without their i in the text layer; the i is restored,
+  as the rendered pages print it. Nothing else was changed for this.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -154,21 +156,21 @@ ATTN: Directors of Administration and Agency IT Managers
         The State of New Jersey
 
         6.1.1    The Wide Area Network Unit within the Office of Information Technology
-                 will confgure and manage the State's frewalls in accordance with best
+                 will configure and manage the State's firewalls in accordance with best
                  practices and industry standards in order to protect the state's networks.
                  Department and Agency staff members are responsible for the
-                 management of agency frewalls, unless an agreement has been made with
+                 management of agency firewalls, unless an agreement has been made with
 
 15-03-NJOIT, 165-Firewall Management Policy                                                 Page 3 of 5
 
                 Oil's WAN unit for management of said device(s). Any Departments, Agencies,
                 State Authorities, "in but not of" entities, requiring deviations from the
-                standard confguration must formally request these changes and take
+                standard configuration must formally request these changes and take
                 responsibility to provide compensating controls to ensure the security of
                 the state's networks.
 
         6.1.2   The Statewide Information Security Office within the Office of Information
-                Technology will set up and manage the authentication of frewalls and
+                Technology will set up and manage the authentication of firewalls and
                 perform the administrative functions in order to maintain the lifecycle
                 management processes in accordance with best practices and industry
                 standards.
@@ -216,4 +218,4 @@ Version      Published          CTO       Sections Modified      Description of 
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters).
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). One font of the PDF maps its fi ligature to a bare f, so five words on pages 3 and 4 (configure, configuration and firewalls three times) read without their i in the text layer; the i is restored, as the rendered pages print it. Nothing else was changed for this.
