@@ -101,7 +101,8 @@ jobs:
       # The hybrid leg needs the embeddings and torch, which CI does not have; run it with --report.
       - run: python3 src/eval_questions.py --check
       # Every committed snapshot .txt and document is re-derived offline from its raw
-      # snapshot (src/ingest.py --check). The PDFs go through pdftotext, a system binary.
+      # snapshot (src/ingest.py --check). The PDFs go through the toolkit's reader, which runs pdftotext and
+      # pdftohtml, system binaries.
       #
       # Word files (.docx) are read with pandoc, a system binary like pdftotext. The committed text
       # was made with pandoc 3.11, and CI installs that same release (below). Ubuntu 24.04's own

@@ -10,7 +10,8 @@ hooks it needs. Every hook is optional; a state whose sources are all PDFs and W
         PDF); None there is a refusal.
     pdf_repairs(raw) -> dict | None
         For a PDF read by the shared reader whose text layer is damaged: keyword arguments for `pdf_to_text`
-        (`ligature_holes`, `page_fixes`) carrying what was PROVEN from that very PDF. A PDF with U+FFFD and no repair is refused.
+        (`ligature_holes`, `ligature_glyphs` with `word_fixes`, `page_fixes`) carrying what was PROVEN from that very PDF. A PDF
+        with U+FFFD, or with a glyph as wide as two letters read as one, and no repair is refused.
     check_identity(src, text, what_is) -> bool
         True when the state checked that the text is the instrument the seed entry cites (raise
         ValueError when it is not). False: use `default_identity`.

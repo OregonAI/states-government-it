@@ -2,6 +2,7 @@
 section pages), the Governor's executive order PDF, and the dates the ETSS policies print. Fixtures are real bytes, page
 furniture included: chapter 11-49.3's index and seven section pages, one section of chapter 42-11, the order's PDF and
 one ETSS policy PDF."""
+import subprocess
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -105,8 +106,18 @@ def test_identity_accepts_the_cited_chapter_and_section_and_refuses_the_wrong_pa
         ri.check_identity(SRC_CH, section, "page")
 
 
+EO_24_06 = (FIX / "eo-24-06.pdf").read_bytes()
+
+
+def test_the_scanned_order_is_refused_by_the_reader_as_its_seed_entry_says_a_stub():
+    # A scan with the copier's recognised-text layer, whose letter widths the shared reader cannot vouch for.
+    with pytest.raises(ValueError, match="glyph code"):
+        pdf_to_text(EO_24_06, ())
+
+
 def test_identity_for_an_order_is_its_own_heading_not_a_mention_of_its_number():
-    text = pdf_to_text((FIX / "eo-24-06.pdf").read_bytes(), ())
+    # Read with plain pdftotext: only its heading matters here, and the shared reader refuses this scan (above).
+    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=EO_24_06, capture_output=True, check=True).stdout.decode()
     assert ri.check_identity(EO_SRC, text, "PDF") is True
     other = dict(EO_SRC, citation="Executive Order 24-05")
     with pytest.raises(ValueError, match="24-05"):
