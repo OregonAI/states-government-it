@@ -113,7 +113,7 @@ sources:
     found_via: "Executive Orders index on govdocs.nebraska.gov (row 25-04, filed 03/05/25); the link on the index is eofiles/25-04.pdf"
     why_relevant: "Directs the Office of the Chief Information Officer to investigate and prevent the download and use of applications, software and platforms of China-based companies on state-owned or operated devices, networks and infrastructure. Dated March 5, 2025 (Governor Jim Pillen); no later order on the index rescinds it."
   - id: ne-eo-96-1
-    sha256: ""
+    sha256: "1fab3854d20a6d897b484712cb584cfeefd81475538da01161371a1389d139d1"
     url: "http://govdocs.nebraska.gov/docs/pilot/pubs/eofiles/96-1.pdf"
     format: pdf
     citation: "Executive Order No. 96-1"
@@ -1429,7 +1429,7 @@ sources:
     found_via: "Standards and Guidelines index at nitc.nebraska.gov/standards/ (row 8-906)"
     why_relevant: "NITC Technical Standards and Guidelines section 8-906, adopted by the Commission under Neb. Rev. Stat. 86-516 and applying to state agencies, boards and commissions (1-102), in the Information Security Policy of chapter 8, whose scope is all IT systems for which the state has administrative responsibility (8-102)."
   - id: ne-nac-209-1
-    sha256: ""
+    sha256: "73fccdb7fc823808b52abbddff55c854ce2ebf403724603d71408488c003ec0b"
     url: "https://rules.nebraska.gov/"
     format: html
     citation: "209 NAC 1"
@@ -1443,7 +1443,7 @@ sources:
     stub_reason: "The only official source of the codified rule is the Secretary of State's rules portal, https://rules.nebraska.gov/. The Fetcher got HTTP 200 and 803 bytes from it: an empty script shell (\"You need to enable JavaScript to run this app.\", one script bundle), no rule text, and the same 803 bytes from the static-looking paths tried under www.nebraska.gov/rules-and-regs/regsearch/. The text is reachable only through the portal's own JavaScript, which is not a page a visitor's link points to and is not called. The rule exists: the Commission's hearing notice (https://nitc.nebraska.gov/about/legal/docs/2025/notice-of-public-hearing-209-nac-1.pdf, read) proposes it as implementing Neb. Rev. Stat. 84-712.05(26), and the certificate of adoption in the July 11, 2025 meeting packet (https://nitc.nebraska.gov/commission/meetings/docs/2025/07-11-2025-docs.pdf, read) says the Commission adopted it on July 11, 2025. The NITC legal page (https://nitc.nebraska.gov/about/legal/) offers only the DRAFT (209-20nac-201-draft-2025-02-24.pdf, headed \"209 NAC 1 (DRAFT)\"), which is not the text of record, so it is not mirrored."
     why_relevant: "The only administrative rule found for the Commission: it lists the categories of cybersecurity records a public entity may withhold under Neb. Rev. Stat. 84-712.05(26) (personnel, risk management, technical controls, monitoring logs, incident response and others)."
   - id: ne-watch-nitc-standards
-    sha256: ""
+    sha256: "80481d7d0c5d6c2c848a571b878c60f4cf3e36f4707eaf3a035f6f4cbbc0366f"
     url: "https://nitc.nebraska.gov/standards/"
     format: html
     citation: "NITC Standards and Guidelines index"
@@ -1455,7 +1455,7 @@ sources:
     watch_only: true
     why_relevant: "The statewide IT policy and standards library; each in-force section is seeded, and the watch sees sections added, repealed or renumbered."
   - id: ne-watch-governor-eo-index
-    sha256: ""
+    sha256: "953a47e4a6fe73309d4c11286e8f9d7383bfa3340569849bbe24dccc2f028dee"
     url: "http://govdocs.nebraska.gov/docs/pilot/pubs/eoindex.html"
     format: html
     citation: "Governor executive orders index"
@@ -1467,7 +1467,7 @@ sources:
     watch_only: true
     why_relevant: "The Governor's order list of all governors, linked from governor.nebraska.gov; the watch sees new orders."
   - id: ne-watch-nitc-legal
-    sha256: ""
+    sha256: "6d0e44f534d06199564ea9566774719f8afbb52cd3c18ab7bbdb2d95b2c2e335"
     url: "https://nitc.nebraska.gov/about/legal/"
     format: html
     citation: "NITC legal page (rulemaking)"

@@ -165,6 +165,7 @@ sources:
     recheck: monthly
     why_relevant: "Bounds the duties of 43.386.020-.060: \"Nothing in this chapter applies to the use of a facial recognition matching system by the department of licensing pursuant to RCW 46.20.037.\" Kept as the exemption that scopes those IT governance duties. One section of chapter 43.386 RCW (facial recognition), seeded as a section page under owner decision 1 of 2026-11-13; the rest of the chapter is left out, see the left-out notes. Cited by WaTech policy DATA-03."
   - id: wa-law-2026-c167
+    sha256: "5726408db8a00a12fdb371610d5b8d59345568b0aec8a296b48c6dd1c0a8001b"
     url: "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/1170-S2.SL.pdf"
     format: pdf
     citation: "Chapter 167, Laws of 2026 (E2SHB 1170), section 6"
@@ -613,6 +614,7 @@ sources:
     identity_text: "Criteria for Developing Principles for Decision Making"
     why_relevant: "Item of the WaTech policy library, chapter '3. Enterprise Architecture' (listed as type Standards). Listed at https://watech.wa.gov/policies/criteria-developing-principles-decision-making."
   - id: wa-ea-01-01-s
+    sha256: "e9713a33b5b035f78ade0594d53f9628a7f2f80070826f4c2816120a90905211"
     url: "https://watech.wa.gov/sites/default/files/2023-09/171_10.doc"
     format: doc
     citation: "WaTech Standard EA-01-01-S"
@@ -1799,6 +1801,7 @@ sources:
 
   # ---- Washington index pages to watch (additions and removals go through seed-list review)
   - id: wa-watch-watech-policies-page-1
+    sha256: "76fc5c2fe972acafbc36de2fd09fe9b225a8b9e6cd431b590aacf55e3c48e4b4"
     url: "https://watech.wa.gov/policies?page=0"
     format: html
     citation: "WaTech policy library listing"
@@ -1810,6 +1813,7 @@ sources:
     watch_only: true
     why_relevant: "The WaTech technology policy library index (109 items on 2026-11-10: 50 + 50 + 9). A policy added, removed or rescinded here raises a review-the-seed-list report. Rescinded items stay listed with 'Rescinded' in the title."
   - id: wa-watch-watech-policies-page-2
+    sha256: "95b13107b73fabc5adaadb2208cd9a88c4363e6d0d70dd69e5665d936fb2fae2"
     url: "https://watech.wa.gov/policies?page=1"
     format: html
     citation: "WaTech policy library listing"
@@ -1821,6 +1825,7 @@ sources:
     watch_only: true
     why_relevant: "The WaTech technology policy library index (109 items on 2026-11-10: 50 + 50 + 9). A policy added, removed or rescinded here raises a review-the-seed-list report. Rescinded items stay listed with 'Rescinded' in the title."
   - id: wa-watch-watech-policies-page-3
+    sha256: "3c31d6a8719fd03d21df7f69f3bae9caf6933e418c1acb3c4b89213917a7d71b"
     url: "https://watech.wa.gov/policies?page=2"
     format: html
     citation: "WaTech policy library listing"
@@ -1832,6 +1837,7 @@ sources:
     watch_only: true
     why_relevant: "The WaTech technology policy library index (109 items on 2026-11-10: 50 + 50 + 9). A policy added, removed or rescinded here raises a review-the-seed-list report. Rescinded items stay listed with 'Rescinded' in the title."
   - id: wa-watch-watech-ai-resources
+    sha256: "ba73a24f61c4479e65f43513c06e365d27168e4a9f16bce72692e7b64716d886"
     url: "https://watech.wa.gov/artificial-intelligence-resources"
     format: html
     citation: "WaTech AI Resources page"
@@ -1843,6 +1849,7 @@ sources:
     watch_only: true
     why_relevant: "Lists the AI policy, Executive Order 24-01 deliverables and ADS guidance; additions here mean a new AI instrument."
   - id: wa-watch-governor-eo-active-list-1
+    sha256: "9ed4a519f55d3d245a942614086a416ad4f8a5646502d1c64366e62fb570104a"
     url: "https://governor.wa.gov/office-governor/office/official-actions/executive-orders?governor=All&field_executive_order_status_target_id=221"
     format: html
     citation: "Governor's executive order list (all governors, status Active)"
@@ -1854,6 +1861,7 @@ sources:
     watch_only: true
     why_relevant: "Index of every Active executive order (122 on 2026-11-10, 25 per page). The page's default view shows only the sitting governor's orders, which would hide an earlier governor's order still in force; this filtered view lists all. A new or changed order raises a review report."
   - id: wa-watch-governor-eo-active-list-2
+    sha256: "52bdda2798c3dd5a19537d39821b79909dc5880d533c7f756b99a851c696a63f"
     url: "https://governor.wa.gov/office-governor/office/official-actions/executive-orders?governor=All&field_executive_order_status_target_id=221&page=1"
     format: html
     citation: "Governor's executive order list (all governors, status Active)"
@@ -1865,6 +1873,7 @@ sources:
     watch_only: true
     why_relevant: "Index of every Active executive order (122 on 2026-11-10, 25 per page). The page's default view shows only the sitting governor's orders, which would hide an earlier governor's order still in force; this filtered view lists all. A new or changed order raises a review report."
   - id: wa-watch-governor-eo-active-list-3
+    sha256: "0b06e67e424e2828480b32ed96ccf82a464b9886a8dc62ec609a93439d687008"
     url: "https://governor.wa.gov/office-governor/office/official-actions/executive-orders?governor=All&field_executive_order_status_target_id=221&page=2"
     format: html
     citation: "Governor's executive order list (all governors, status Active)"
@@ -1876,6 +1885,7 @@ sources:
     watch_only: true
     why_relevant: "Index of every Active executive order (122 on 2026-11-10, 25 per page). The page's default view shows only the sitting governor's orders, which would hide an earlier governor's order still in force; this filtered view lists all. A new or changed order raises a review report."
   - id: wa-watch-governor-eo-active-list-4
+    sha256: "71dbfdead83c8222ad3111a0e4368d121df2b51bd3f99fc54d5c80958fa5dc18"
     url: "https://governor.wa.gov/office-governor/office/official-actions/executive-orders?governor=All&field_executive_order_status_target_id=221&page=3"
     format: html
     citation: "Governor's executive order list (all governors, status Active)"
@@ -1887,6 +1897,7 @@ sources:
     watch_only: true
     why_relevant: "Index of every Active executive order (122 on 2026-11-10, 25 per page). The page's default view shows only the sitting governor's orders, which would hide an earlier governor's order still in force; this filtered view lists all. A new or changed order raises a review report."
   - id: wa-watch-governor-eo-active-list-5
+    sha256: "0cfb5d0e4c8f93532c105023b21a025ac810f3cd2976fab9d36b64df0b95abde"
     url: "https://governor.wa.gov/office-governor/office/official-actions/executive-orders?governor=All&field_executive_order_status_target_id=221&page=4"
     format: html
     citation: "Governor's executive order list (all governors, status Active)"
@@ -1898,6 +1909,7 @@ sources:
     watch_only: true
     why_relevant: "Index of every Active executive order (122 on 2026-11-10, 25 per page). The page's default view shows only the sitting governor's orders, which would hide an earlier governor's order still in force; this filtered view lists all. A new or changed order raises a review report."
   - id: wa-watch-wac-title-143
+    sha256: "4fbe7673ab49c51cba64db81c2a97b844a22744a755b63db4bb94cda8dd9a15a"
     url: "https://app.leg.wa.gov/wac/default.aspx?cite=143"
     format: html
     citation: "WAC Title 143"
@@ -1909,6 +1921,7 @@ sources:
     watch_only: true
     why_relevant: "Table of contents of WaTech's rule title. It holds two chapters on 2026-11-10 (143-06 public records procedure, 143-10 SEPA guidelines), neither IT governance; a new chapter here would be a candidate rule."
   - id: wa-watch-rcw-43-105-listing
+    sha256: "e404bbc425af518430b256d8b0e290fe507a8acaf627f9ee98c03ad6ae63f4c5"
     url: "https://app.leg.wa.gov/rcw/default.aspx?cite=43.105"
     format: html
     citation: "RCW chapter 43.105 section list"

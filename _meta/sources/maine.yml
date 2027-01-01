@@ -307,7 +307,7 @@ sources:
   recheck: monthly
 
 - id: me-oit-app-deployment-certification-templates
-  sha256: ''
+  sha256: "d7aca931fecfbda053a98ec35729d94b5de16e4eb53d2dabf5788f30240f1ec9"
   url: https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/OIT_App_Deployment_Certification_Signoff_Template.pdf
   format: pdf
   citation: MaineIT Application Deployment Certification Templates
@@ -734,7 +734,7 @@ sources:
   recheck: monthly
 
 - id: me-oit-power-platform-escalation-path
-  sha256: ''
+  sha256: "ef9e1219ac09e9a1962d8495562c33d2d0b99f40254fcf6ef2fd7e4904fa6270"
   url: https://www.maine.gov/oit/sites/maine.gov.oit/files/inline-files/PowerPlatformEscalationPath.pdf
   format: pdf
   citation: 'MaineIT Microsoft Power Platform: Escalation Path'
@@ -1334,7 +1334,7 @@ sources:
   recheck: monthly
 
 - id: me-watch-oit-policies-standards
-  sha256: ''
+  sha256: "5c2a83c641579de8bfc846a1a0c0840b8f16ad4913f5e270dc4db9f888be5d06"
   url: https://www.maine.gov/oit/policies-standards
   format: html
   citation: MaineIT Policies & Standards library
@@ -1348,7 +1348,7 @@ sources:
   recheck: monthly
 
 - id: me-watch-oit-architecture
-  sha256: ''
+  sha256: "1e8fd473123e51b8e761673764ce8a34057c9312c11458272f8f5f092d613bea"
   url: https://www.maine.gov/oit/architecture
   format: html
   citation: MaineIT Architecture and Policy page
@@ -1363,7 +1363,7 @@ sources:
   recheck: monthly
 
 - id: me-watch-governor-official-documents
-  sha256: ''
+  sha256: "f46ca719d812ac7edb36b6da695b37b0a35b7b1bf2cf816e0ad1cbc61a4ab38d"
   url: https://www.maine.gov/governor/mills/official_documents
   format: html
   citation: 'Governor Mills: Official Documents (executive orders by fiscal year)'
@@ -1377,7 +1377,7 @@ sources:
   recheck: monthly
 
 - id: me-watch-sos-rules-secretary-of-state
-  sha256: ''
+  sha256: "81745d7329e12fcaa86442689d084eef31a2130ab90fd110555da7ea4b2f9ab2"
   url: https://www.maine.gov/sos/rulemaking/agency-rules/department-secretary-state-rules
   format: html
   citation: Department of the Secretary of State rules (29-250, 29-255)
@@ -1392,7 +1392,7 @@ sources:
   recheck: monthly
 
 - id: me-watch-sos-rules-dafs
-  sha256: ''
+  sha256: "09bb0ac58d94ff06207d9f8e41b39446b22621fb64139b71d248f116a9771c59"
   url: https://www.maine.gov/sos/rulemaking/agency-rules/department-administrative-financial-services
   format: html
   citation: Department of Administrative and Financial Services rules (18-xxx)
@@ -1406,7 +1406,7 @@ sources:
   recheck: monthly
 
 - id: me-watch-title5-contents
-  sha256: ''
+  sha256: "fad93122c59c8c9b504579c1133e26da614bebd4c5283cd37e4686cd41a00441"
   url: https://legislature.maine.gov/statutes/5/title5ch0sec0.html
   format: html
   citation: Maine Revised Statutes, Title 5 contents
@@ -1421,7 +1421,7 @@ sources:
   recheck: monthly
 
 - id: me-watch-title1-contents
-  sha256: ''
+  sha256: "e8848984c5b883945dc6f334b22e8581a2be81a6514e7595f9edf09c8c59a872"
   url: https://legislature.maine.gov/statutes/1/title1ch0sec0.html
   format: html
   citation: Maine Revised Statutes, Title 1 contents

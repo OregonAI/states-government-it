@@ -266,7 +266,7 @@ sources:
   identity_text: User Guide for NCDIT Employees
 
 - id: nc-continuous-monitoring-plan-2016
-  sha256: ''
+  sha256: "bfef21f90b6b84247cea1ebd8b8532d51f324adf7f207bab9735fc95a322e06b"
   url: https://it.nc.gov/documents/files/2016-continuous-monitoring-plan-memo/download?attachment
   format: pdf
   citation: 'NCDIT: Continuous Monitoring Plan (2016)'
@@ -339,7 +339,7 @@ sources:
   identity_text: SCIO-SEC-321-00
 
 - id: nc-secure-cloud-storage-phase-1
-  sha256: ''
+  sha256: "bfd383de442beab0f955fe84ba24111024be505216005f9d28ebb11830952197"
   url: https://it.nc.gov/documents/files/secure-cloud-storage-policy/download?attachment
   format: pdf
   citation: 'NCDIT: Secure Cloud Storage, File Sharing and Collaboration - Phase I'
@@ -910,7 +910,7 @@ sources:
   identity_text: Project Closeout
 
 - id: nc-epmo-roles-responsibilities
-  sha256: ''
+  sha256: "570f635568980a45e673577c7852baeab7fc4ee4c2fe8d45bbd6a9eaef915be6"
   url: https://it.nc.gov/documents/files/project-management-roles-responsibilities-authorities/download?attachment
   format: pdf
   citation: 0300-0300-005-A
@@ -1330,7 +1330,7 @@ sources:
   identity_text: Data Collection and Documentation Standards
 
 - id: nc-watch-it-policies
-  sha256: ''
+  sha256: "b65607e21e0ad707978ea41112817d713f6a5ae67ded66d010d14d7124fe7ab2"
   url: https://it.nc.gov/resources/state-it-policies
   format: html
   citation: 'NCDIT page: State IT Policies'
@@ -1344,7 +1344,7 @@ sources:
   why_relevant: The statewide IT policy library, in five groups (Artificial Intelligence, IT Procurement, Privacy & Data Protection, Security, Technology) plus Annual Security Training. A policy added, replaced or removed raises a review-the-seed-list report.
 
 - id: nc-watch-it-standards
-  sha256: ''
+  sha256: "71ac2195195b56064aee6d9f92499c418c3b5b814e8a269db66785180c29416d"
   url: https://it.nc.gov/resources/state-it-standards
   format: html
   citation: 'NCDIT page: State IT Standards'
@@ -1358,7 +1358,7 @@ sources:
   why_relevant: The statewide IT standards library (domain management, geographic information services, identity and access management, IT project management, vendor engagement). A standard added, replaced or removed raises a review-the-seed-list report. The identity and access management standard is text on this page itself.
 
 - id: nc-watch-sism-policies
-  sha256: ''
+  sha256: "874ca02f004016a7bf3165947f885e2abe7cd69ba705ac1d361246d94c3d4060"
   url: https://it.nc.gov/programs/cybersecurity-risk-management/esrmo-initiatives/statewide-information-security-policies
   format: html
   citation: 'NCDIT page: Statewide Information Security Policies'
@@ -1372,7 +1372,7 @@ sources:
   why_relevant: The Statewide Information Security Manual and the 18 SCIO-SEC policies, a second listing of security policies that the State IT Policies page only partly repeats.
 
 - id: nc-watch-procurement-policies
-  sha256: ''
+  sha256: "caa870a72d1ffd7b0cfc4cad11b0904f71764e12ce077cd6d27039501f2f1605"
   url: https://it.nc.gov/resources/statewide-it-procurement/it-procurement-policies-procedures
   format: html
   citation: 'NCDIT page: IT Procurement Policies & Procedures'
@@ -1386,7 +1386,7 @@ sources:
   why_relevant: Links the procurement manual, the IT procurement rules page, the GSA purchasing procedures and the pressing-needs guidance.
 
 - id: nc-watch-ai-policy
-  sha256: ''
+  sha256: "90db915ca6f9f566789af7fb3b475b5e995a96c1960ac854c979b87564f86b4d"
   url: https://it.nc.gov/programs/ai-policy
   format: html
   citation: 'NCDIT page: AI & Policy'
@@ -1400,7 +1400,7 @@ sources:
   why_relevant: Where NCDIT links its AI framework, principles, generative AI guidance, inventory requirements and strategic roadmap; a new AI instrument would appear here.
 
 - id: nc-watch-governor-executive-orders
-  sha256: ''
+  sha256: "bb0d69583eb7f1559f9b9739e4c297d3251b510322702475a28707814a03311f"
   url: https://governor.nc.gov/news/executive-orders
   format: html
   citation: Governor's executive order list
@@ -1414,7 +1414,7 @@ sources:
   why_relevant: The Governor's list of executive orders (22 pages on 2026-11-11, 20 rows a page, January 2017 to the present); it shows the newest 20 on its first page, so the watch sees additions.
 
 - id: nc-watch-oah-title-09-chapter-06
-  sha256: ''
+  sha256: "14f7900ca537c5bf7b6a2c91b31ea80d69dd9ebdfa4c39c700d9012de81f46bd"
   url: http://reports.oah.state.nc.us/ncac.asp?folderName=%5CTitle%2009%20-%20Governor%20and%20Lt.%20Governor%5CChapter%2006%20-%20Office%20of%20Information%20and%20Technology%20Services
   format: html
   citation: 'OAH page: 09 NCAC Chapter 06'
@@ -1428,7 +1428,7 @@ sources:
   why_relevant: 'The Administrative Code index of the IT agency''s chapter: subchapters 06A and 06B and their rules.'
 
 - id: nc-eo-254
-  sha256: ''
+  sha256: "ce99a6e83b5fa140fe5162fb4b2fb5824bacd39336bbb50fc3b2c834c86b4e11"
   url: https://governor.nc.gov/executive-order-no-254/open
   format: pdf
   citation: Executive Order No. 254
@@ -1443,7 +1443,7 @@ sources:
   stub_reason: 'The official PDF is a scan of the signed order carrying an embedded text layer that is itself poor OCR output: pdftotext reads the letterhead as ''fair nf nrf @arnlina'' and the body with dropped letters (''orth Carolina'', ''oflnformation Technology'', ''ational Guard''), measured 2026-11-11. Committing that layer would not be the order, and the shared OCR path refuses a PDF that already has a text layer (ocrmypdf PriorOcrFoundError), so it cannot be re-read. The Governor''s page for the order holds only the PDF. Becomes a document when the shared reader can force OCR on a defective text layer (see the PR body). In force: Section 4 says it remains in effect until rescinded, and no order on the list rescinds it.'
 
 - id: nc-eo-249
-  sha256: ''
+  sha256: "bcd5e185de9c1b8f700f095a27d2613772d25c9c55f04bf92fd28e91b65d8d96"
   url: https://governor.nc.gov/executive-order-no-249/open
   format: pdf
   citation: Executive Order No. 249
@@ -1458,7 +1458,7 @@ sources:
   stub_reason: 'The official PDF (4 pages, 729,504 bytes through the Fetcher, 2026-11-11, produced by Adobe Acrobat Pro DC Paper Capture) is a scan of the signed order carrying an embedded OCR text layer. Measured with pdftotext 24.02 -layout, the body reads cleanly but for a few errors, some in figures and citations: the letterhead is ''~faf£ of ~orf~ Qlarolina'', the statute chapter 116E is printed ''Chapter l 16E'', the year 2011 ''20 11'', ''Department oflnformation Technology'' runs words together, a quotation mark prints as two apostrophes in ''(''NCDIT"), ''06D. 0101'' has a stray space, and the Secretary of State''s attestation is ''all Elaine F. M ;''. The letters ''orth Carolina'' and ''ational Guard'' are intact (the wording of EO 254''s damage does not apply to this file). Committing a layer with errors in a citation and a year would not be the order, and the shared OCR path refuses a PDF that already has a text layer (ocrmypdf PriorOcrFoundError), so it cannot be re-read (ocrmypdf re-run 2026-11-11 on this file: PriorOcrFoundError). OWNER DECISION (borderline): take the layer as served, with these errors noted, as a document. Becomes a document when the shared reader can force OCR on a defective text layer (see the PR body). In force: Section 6 says it remains in effect until December 31, 2029, pursuant to G.S. 147-16.2(a), or until earlier rescinded or replaced.'
 
 - id: nc-eo-276
-  sha256: ''
+  sha256: "5ca3d9b2b0812dbeab85f3eba47cbf765855b8437d72d62af73b27296542ed3f"
   url: https://governor.nc.gov/executive-order-no-276/open
   format: pdf
   citation: Executive Order No. 276

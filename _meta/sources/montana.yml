@@ -248,6 +248,7 @@ sources:
   jurisdiction: montana
   recheck: monthly
 - id: mt-eo-9-2016
+  sha256: "dd76cd16e42d02bf013653c64f55c262915351a51cfafe151ea172bc7a7a3393"
   url: https://formergovernors.mt.gov/bullock/docs/2016EOs/EO-09-2016%20Convergence%20Plan.pdf
   format: pdf
   stub: true
@@ -280,6 +281,7 @@ sources:
   jurisdiction: montana
   recheck: monthly
 - id: mt-gov-memo-2023-05-17
+  sha256: "84bfdfa9b9625060c93ccd894cd72d0c3e87350954b7889f10ddced7862412cf"
   url: https://gov.mt.gov/_docs/governor/Governors-Memo-to-CIO-Agency-Directors-Prohibiting-the-Use-of-Apps-Tied-To-Foreign-Adversaries.pdf
   format: pdf
   stub: true
@@ -296,6 +298,7 @@ sources:
   jurisdiction: montana
   recheck: monthly
 - id: mt-gov-memo-2022-12-16
+  sha256: "5ca4a04517b75e5d338f8149ae54df9d5ae29283190c7ef2f8910d509324661c"
   url: https://gov.mt.gov/_docs/governor/MEMO_221216_Banning_TikTok_on_State_Devices.pdf
   format: pdf
   stub: true
@@ -328,6 +331,7 @@ sources:
   jurisdiction: montana
   recheck: monthly
 - id: mt-watch-sitsd-home
+  sha256: "da9f4ec69b780dbf9b6ff367e7b3a0c7c65cee73e1bac09594b393d18124c638"
   url: https://sitsd.mt.gov/SITSD/index
   format: html
   citation: State Information Technology Services Division home page (links the Policies portal, IT Board, strategic plans, accessibility and cybersecurity pages)
@@ -340,6 +344,7 @@ sources:
   jurisdiction: montana
   recheck: monthly
 - id: mt-watch-governor-eos
+  sha256: "3b6f9968d0d552a2b4664efd3d2ede99c98d9b3b15104a4ac9b92db29eed00ad"
   url: https://governor.mt.gov/Newsroom/ExecutiveOrders
   format: html
   citation: Governor's executive order list (2021 to date)
@@ -352,6 +357,7 @@ sources:
   jurisdiction: montana
   recheck: monthly
 - id: mt-watch-doa-rules
+  sha256: "b63fbec5d7883c8f6dfcc380e8db8cfde7f6cceb6758068eeeee922f774f4cd4"
   url: https://sitsd.mt.gov/About/administrative-rules
   format: html
   citation: Department of Administration administrative rule notices (SITSD section)
@@ -364,6 +370,7 @@ sources:
   jurisdiction: montana
   recheck: monthly
 - id: mt-watch-mca-2-17-p5
+  sha256: "8901102dd07910b047a0b1f231bfa0ab06ff59c2ad8ed2a88fcb1528fe81efa5"
   url: https://mca.legmt.gov/bills/mca/title_0020/chapter_0170/part_0050/sections_index.html
   format: html
   citation: 'MCA Title 2, chapter 17, part 5: Information Technology -- Internet Privacy (section index)'
@@ -376,6 +383,7 @@ sources:
   jurisdiction: montana
   recheck: monthly
 - id: mt-watch-mca-2-17-p11
+  sha256: "1c1744612b1dd49d666bd39de24d58b6f46067dc827cc1924f6f0d7d5d125a56"
   url: https://mca.legmt.gov/bills/mca/title_0020/chapter_0170/part_0110/sections_index.html
   format: html
   citation: 'MCA Title 2, chapter 17, part 11: Montana Digital Government Services Act (section index)'
@@ -388,6 +396,7 @@ sources:
   jurisdiction: montana
   recheck: monthly
 - id: mt-watch-mca-2-6-p15
+  sha256: "e77e165f81cfcfca56ac21ee2c5ff61b105030b71b2d203f2f65694d13a32f58"
   url: https://mca.legmt.gov/bills/mca/title_0020/chapter_0060/part_0150/sections_index.html
   format: html
   citation: 'MCA Title 2, chapter 6, part 15: State Agency Protection of Personal Information (section index)'
@@ -400,6 +409,7 @@ sources:
   jurisdiction: montana
   recheck: monthly
 - id: mt-watch-mca-2-21-p1
+  sha256: "9b35769a00f735a6b6bf42d2e24a89de2a683010954e2afef97ccf6924d7b045"
   url: https://mca.legmt.gov/bills/mca/title_0020/chapter_0210/part_0010/sections_index.html
   format: html
   citation: 'MCA Title 2, chapter 21, part 1: Government Use of Artificial Intelligence (section index)'
@@ -412,6 +422,7 @@ sources:
   jurisdiction: montana
   recheck: monthly
 - id: mt-watch-mca-2-15-p1
+  sha256: "9217c2778736a942b15791daf9a8411bd55d312cc808913ef5c1daf5c95734f9"
   url: https://mca.legmt.gov/bills/mca/title_0020/chapter_0150/part_0010/sections_index.html
   format: html
   citation: 'MCA Title 2, chapter 15, part 1: General Provisions (section index)'
@@ -424,6 +435,7 @@ sources:
   jurisdiction: montana
   recheck: monthly
 - id: mt-watch-mca-2-15-p10
+  sha256: "00d61d3e0a01b49609f45c22618ccd54d2dace7460ea884062c95575513a061a"
   url: https://mca.legmt.gov/bills/mca/title_0020/chapter_0150/part_0100/sections_index.html
   format: html
   citation: 'MCA Title 2, chapter 15, part 10: Department of Administration (section index)'
@@ -436,6 +448,7 @@ sources:
   jurisdiction: montana
   recheck: monthly
 - id: mt-watch-mca-18-5-p6
+  sha256: "d3bc832312d1c018a28b02c70911ec3dad906f2cf0adfb855e040aea1e5ba68d"
   url: https://mca.legmt.gov/bills/mca/title_0180/chapter_0050/part_0060/sections_index.html
   format: html
   citation: 'MCA Title 18, chapter 5, part 6: Nonvisual Access Technology Procurement (section index)'

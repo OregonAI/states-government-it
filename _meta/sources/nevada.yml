@@ -655,6 +655,7 @@ sources:
   jurisdiction: nevada
   recheck: monthly
 - id: nv-gto-ai-policy
+  sha256: "b57ba00e1f8578d55b076b4b396133dd86295190230098863d6638c250f66c0f"
   url: https://it.nv.gov/uploadedFiles/itnewnvgov/content/Governance/Policy on the Responsible and Ethical Use of Artificial Intelligence in Nevada - CIO Signed.pdf
   format: pdf
   citation: Policy on the Responsible and Ethical Use of Artificial Intelligence in Nevada State Government Executive Branch
@@ -750,6 +751,7 @@ sources:
   jurisdiction: nevada
   recheck: monthly
 - id: nv-itab-bylaws
+  sha256: "f20edac75b3c91c9b8a32bfad8745385edf0760185da056006d8ec1707c95139"
   url: https://it.nv.gov/uploadedFiles/itnewnvgov/content/Governance/ITAB/Signed ITAB By-Laws 2023.pdf
   format: pdf
   citation: Information Technology Advisory Board Bylaws (2023)
@@ -794,6 +796,7 @@ sources:
   jurisdiction: nevada
   recheck: monthly
 - id: nv-watch-gto-governance
+  sha256: "63bf212f514d2add607cb47848323fb06b01ce80985203ff12110f9be83feedd"
   url: https://it.nv.gov/governance/
   format: html
   citation: 'Governor''s Technology Office: Governance'
@@ -807,6 +810,7 @@ sources:
   jurisdiction: nevada
   recheck: monthly
 - id: nv-watch-gto-security-library
+  sha256: "99de1d01de30cee53f7a038292bb4ed8e3fa15b2beaeb89fbb1a2cc6044d9ee6"
   url: https://it.nv.gov/governance/security-policies-standards--procedures/
   format: html
   citation: 'Governor''s Technology Office: Security Policies, Standards & Procedures'
@@ -820,6 +824,7 @@ sources:
   jurisdiction: nevada
   recheck: monthly
 - id: nv-watch-gto-itab
+  sha256: "c6fd294e68c9798f90d07389678b53ec33cd46513aff1327663537f72cc17224"
   url: https://it.nv.gov/governance/itab/
   format: html
   citation: 'Governor''s Technology Office: ITAB'
@@ -834,6 +839,7 @@ sources:
   jurisdiction: nevada
   recheck: monthly
 - id: nv-watch-gto-tie
+  sha256: "f9750ddab0e5eccbce3a54137c71591d6e22ab1949da4cf6f7107bcc6140e043"
   url: https://it.nv.gov/tie/it-project-submission-update/
   format: html
   citation: 'Governor''s Technology Office: IT Project Submission Update'
@@ -847,6 +853,7 @@ sources:
   jurisdiction: nevada
   recheck: monthly
 - id: nv-watch-eo-index
+  sha256: "4fed8aa545e7ce161de3dabfab1d78cd5894e97fb7e6440b1eacd5f927995c6d"
   url: https://gov.nv.gov/executive-actions/executive-orders/
   format: html
   citation: Governor's executive orders index
@@ -860,6 +867,7 @@ sources:
   jurisdiction: nevada
   recheck: monthly
 - id: nv-watch-eo-2026
+  sha256: "28f0c695002b6ba96f9c0f36c01805059fabd8dd4da85e6e517a0e7cc5b08740"
   url: https://gov.nv.gov/executive-actions/executive-orders/2026-executive-orders/
   format: html
   citation: Governor's 2026 executive orders
@@ -873,6 +881,7 @@ sources:
   jurisdiction: nevada
   recheck: monthly
 - id: nv-watch-ada-resources
+  sha256: "f7e4aaca1732124575e183b578c52db66e68bac3a4102ca5bb7f4f9316ce0dd3"
   url: https://ada.nv.gov/resources/
   format: html
   citation: Nevada digital accessibility resources

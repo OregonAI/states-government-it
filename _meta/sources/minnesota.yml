@@ -473,7 +473,7 @@ sources:
   found_via: https://www.lrl.mn.gov/execorders/eoresults.aspx?gov=all (the Legislative Reference Library's list of all executive orders, 1,359 rows read)
   why_relevant: Directs state agencies to patch critical vulnerabilities and document exceptions with MNIT, and directs MNIT and the Department of Public Safety to update the emergency operations plan and run a cybersecurity tabletop exercise. Amended by Executive Order 24-07 (the definition of 'state agencies'); in force until rescinded or until it expires under Minn. Stat. 4.035, subd. 3. The Governor's own site (mn.gov/governor) answers a bot-check page to the Fetcher, so the text comes from the Legislative Reference Library's archive copy of the filed order; the entry says so.
 - id: mn-eo-24-07
-  sha256: ""
+  sha256: "88ba293d032261085bf5d384556a8b71b2cf254adbc1dad409e2889c269fde19"
   url: https://www.lrl.mn.gov/archive/execorders/24-07.pdf
   format: pdf
   citation: Executive Order 24-07
@@ -489,7 +489,7 @@ sources:
   stub_reason: 'The PDF has a text layer (2 pages, 681 words) but its font encodes the ''ti'' ligature without a Unicode map, so pdftotext prints a space in its place: ''Execu ve Order'', ''Cons tu on'', ''sec on''. The text of record would be unfaithful in every word with ''ti'' (measured: the opening sentence reads ''issue the following execu ve order''). A shared change is needed (see the PR''s shared changes) or the owner can allow OCR. Content, read as discovery only: it amends the definition of ''state agencies'' in 22-20 (adds the Office of Cannabis Management) and amends five unrelated orders.'
   why_relevant: Amends paragraph 1.f of Executive Order 22-20, the cybersecurity order, so that its 'state agencies' definition includes the Office of Cannabis Management; the same order amends five orders that are not about IT.
 - id: mn-watch-lrl-eo-walz
-  sha256: ''
+  sha256: "42dee90b6603d4287892fffdda7755efd490d02ac137a914aad98a6d5b4be15b"
   url: https://www.lrl.mn.gov/execorders/eoresults.aspx?gov=44
   format: html
   citation: 'LRL list: executive orders of Governor Tim Walz'
@@ -504,7 +504,7 @@ sources:
   watch_only: true
   why_relevant: 'The Legislative Reference Library''s list of the current governor''s executive orders (title, notes, dates, PDF link). A new order on state IT, cybersecurity, data or AI, or a rescission or amendment of 22-20, raises a review-the-seed-list report. Orders of earlier governors are not watched: they expire 90 days after the governor leaves office (Minn. Stat. 4.035, subd. 3).'
 - id: mn-watch-revisor-rules-agencies
-  sha256: ''
+  sha256: "8e9ac157e070fa99b0daa3eb43ad4dcc3626a04f18ccbeb7d642eb2ea0d480a4"
   url: https://www.revisor.mn.gov/rules/
   format: html
   citation: 'Revisor: Minnesota Rules agency table'
@@ -517,7 +517,7 @@ sources:
   watch_only: true
   why_relevant: The 105-row table of agencies and rule chapters. A new rule chapter of MNIT or another IT body would appear here; none exists on 2026-11-11.
 - id: mn-watch-revisor-rules-admin
-  sha256: ''
+  sha256: "2ac8ea66f738794895d108e1289d6f197f92b7aadbf75a804c09da5a902457c9"
   url: https://www.revisor.mn.gov/rules/agency/103
   format: html
   citation: 'Revisor: Department of Administration rule chapters'
@@ -530,7 +530,7 @@ sources:
   watch_only: true
   why_relevant: The Department of Administration's chapters, which include 1205 (Data Practices); a new or repealed chapter raises a review report.
 - id: mn-watch-revisor-statutes-admin-finance
-  sha256: ''
+  sha256: "c078797bb8c95b9d9ed575eb2e9761cdfb02009d2b299fd00066b4562e0c8fb5"
   url: https://www.revisor.mn.gov/statutes/part/ADMINISTRATION+AND+FINANCE
   format: html
   citation: 'Revisor: Minnesota Statutes, Administration and Finance chapters'

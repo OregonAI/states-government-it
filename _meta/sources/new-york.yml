@@ -87,6 +87,7 @@ sources:
     recheck: "monthly"
     why_relevant: "ITS's regulation under the Personal Privacy Protection Law (Public Officers Law article 6-A): what personal information ITS keeps and how a person asks to see or correct it (Title 9, Subtitle N Office for Technology, Part 551). Taken from ITS's own page: the official NYCRR on Westlaw refused the Fetcher (HTTP 403, Cloudflare managed challenge, 2026-11-11)."
   - id: "ny-nycrr-540"
+    sha256: "749d64795d856a1b0b64aad03317fa565c9583fb74487cb324768f1e69255968"
     url: "https://its.ny.gov/electronic-signatures-and-records-act-esra-regulation"
     format: "html"
     citation: "9 NYCRR Part 540"
@@ -112,6 +113,7 @@ sources:
     recheck: "annual"
     why_relevant: "Issued 2002-01-28 by Governor Pataki: creates the State CIO, who oversees the Office for Technology and coordinates statewide IT policies, protocols and standards for State government. Listed on the Governor's page of prior executive orders that remain in effect, and cited as continued (by Executive Order 6 of 2021) in the footnotes of ITS policies. Text is ITS's own page of the order: the Governor's PDF of it is a scan that did not pass the OCR gates (figure agreement 43% of 14, bar 90%; tesseract page-segmentation modes 3, 4 and 6 tried, 2026-11-11)."
   - id: "ny-eo-95"
+    sha256: "ebe756408cb201f15ba9206376832a475d596fe4d30a60a343c12ba6dbd7baa5"
     url: "https://www.governor.ny.gov/sites/default/files/atoms/files/EO95_0.pdf"
     format: "pdf"
     citation: "Executive Order No. 95"
@@ -884,6 +886,7 @@ sources:
 
   # ---- Index pages (watch only)
   - id: "ny-watch-its-policies-page-1"
+    sha256: "67f8c0e5adcc4e8a0eef9e61f900b7e06cd68d3dbeca973d3ce1fe865fb8ee7c"
     url: "https://its.ny.gov/policies?page=0"
     format: "html"
     citation: "ITS policy library listing"
@@ -895,6 +898,7 @@ sources:
     watch_only: true
     why_relevant: "The ITS statewide technology policy and standards library index (64 results on 2026-11-11, 10 a page, newest modification first). An item added, removed or changed here raises a review-the-seed-list report."
   - id: "ny-watch-its-policies-page-2"
+    sha256: "028cfdb03eae909c562366aafc6812d0083c2ea7103412112fbdb99ff0c302a6"
     url: "https://its.ny.gov/policies?page=1"
     format: "html"
     citation: "ITS policy library listing"
@@ -906,6 +910,7 @@ sources:
     watch_only: true
     why_relevant: "The ITS statewide technology policy and standards library index (64 results on 2026-11-11, 10 a page, newest modification first). An item added, removed or changed here raises a review-the-seed-list report."
   - id: "ny-watch-its-policies-page-3"
+    sha256: "49795d92c1da5a74b2a77c81935caaeb6d0ac0d58729ba7d69873bbd345a3720"
     url: "https://its.ny.gov/policies?page=2"
     format: "html"
     citation: "ITS policy library listing"
@@ -917,6 +922,7 @@ sources:
     watch_only: true
     why_relevant: "The ITS statewide technology policy and standards library index (64 results on 2026-11-11, 10 a page, newest modification first). An item added, removed or changed here raises a review-the-seed-list report."
   - id: "ny-watch-its-policies-page-4"
+    sha256: "639e8853ddece64e90dfcf0eb74e06d6beb9deb195d2b0ea6d250c1de241d8cd"
     url: "https://its.ny.gov/policies?page=3"
     format: "html"
     citation: "ITS policy library listing"
@@ -928,6 +934,7 @@ sources:
     watch_only: true
     why_relevant: "The ITS statewide technology policy and standards library index (64 results on 2026-11-11, 10 a page, newest modification first). An item added, removed or changed here raises a review-the-seed-list report."
   - id: "ny-watch-its-policies-page-5"
+    sha256: "45d22815d7606e58663ff2b0dba6225e36d9b060877e6bf029f2d61a2a5c917d"
     url: "https://its.ny.gov/policies?page=4"
     format: "html"
     citation: "ITS policy library listing"
@@ -939,6 +946,7 @@ sources:
     watch_only: true
     why_relevant: "The ITS statewide technology policy and standards library index (64 results on 2026-11-11, 10 a page, newest modification first). An item added, removed or changed here raises a review-the-seed-list report."
   - id: "ny-watch-its-policies-page-6"
+    sha256: "e04aa1f120141d113c732429a1df59f7ef2797c0d446d413e1b90296cd465b5b"
     url: "https://its.ny.gov/policies?page=5"
     format: "html"
     citation: "ITS policy library listing"
@@ -950,6 +958,7 @@ sources:
     watch_only: true
     why_relevant: "The ITS statewide technology policy and standards library index (64 results on 2026-11-11, 10 a page, newest modification first). An item added, removed or changed here raises a review-the-seed-list report."
   - id: "ny-watch-its-policies-page-7"
+    sha256: "3e42387fb5bc0d139307c531069ac70f970a2c602303a8034b6bdf02e40c463c"
     url: "https://its.ny.gov/policies?page=6"
     format: "html"
     citation: "ITS policy library listing"
@@ -961,6 +970,7 @@ sources:
     watch_only: true
     why_relevant: "The ITS statewide technology policy and standards library index (64 results on 2026-11-11, 10 a page, newest modification first). An item added, removed or changed here raises a review-the-seed-list report."
   - id: "ny-watch-its-laws"
+    sha256: "3e5060cffe3ada7328e90df2f074598c2c775c1bf4173c45f94b31cb9c0b4e89"
     url: "https://its.ny.gov/laws-regulations-and-notices"
     format: "html"
     citation: "ITS Laws, Regulations, and Notices page"
@@ -972,6 +982,7 @@ sources:
     watch_only: true
     why_relevant: "ITS's own list of the State Technology Law, ESRA, Executive Order 117, its NYCRR parts and notices: the page that names the rules and orders this seed list covers."
   - id: "ny-watch-governor-executive-orders-page-1"
+    sha256: "8857a396ac258ca93add3865b302e4096bc13402eccbfd213275e997f6597e67"
     url: "https://www.governor.ny.gov/executive-orders?items_per_page=100&page=0"
     format: "html"
     citation: "Governor executive orders listing"
@@ -983,6 +994,7 @@ sources:
     watch_only: true
     why_relevant: "The Governor's list of current-administration executive orders (238 on 2026-11-11, 100 a page). No order on state IT, cybersecurity, data or AI was found among them; an addition raises a review-the-seed-list report."
   - id: "ny-watch-governor-executive-orders-page-2"
+    sha256: "c9ea1fe2ccdf2cec2876b010cc6726f495ebdca9924fd0a36706767b8512ad65"
     url: "https://www.governor.ny.gov/executive-orders?items_per_page=100&page=1"
     format: "html"
     citation: "Governor executive orders listing"
@@ -994,6 +1006,7 @@ sources:
     watch_only: true
     why_relevant: "The Governor's list of current-administration executive orders (238 on 2026-11-11, 100 a page). No order on state IT, cybersecurity, data or AI was found among them; an addition raises a review-the-seed-list report."
   - id: "ny-watch-governor-executive-orders-page-3"
+    sha256: "bd44e689b303245dff9a1b3fe75e2085f71e1a370c2b5f6baa709b2e49222d10"
     url: "https://www.governor.ny.gov/executive-orders?items_per_page=100&page=2"
     format: "html"
     citation: "Governor executive orders listing"
@@ -1005,6 +1018,7 @@ sources:
     watch_only: true
     why_relevant: "The Governor's list of current-administration executive orders (238 on 2026-11-11, 100 a page). No order on state IT, cybersecurity, data or AI was found among them; an addition raises a review-the-seed-list report."
   - id: "ny-watch-governor-past-executive-orders"
+    sha256: "479ef65dc071dbbd745d3e7bd04d8ea74e200b9487edea556951356faa482616"
     url: "https://www.governor.ny.gov/past-executive-orders"
     format: "html"
     citation: "Governor prior executive orders page"

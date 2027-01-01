@@ -159,7 +159,7 @@ sources:
   recheck: monthly
   why_relevant: Missouri's breach-notification statute. It is seeded because its definition of 'person' includes 'government, governmental subdivision, governmental agency, governmental instrumentality', so it binds state agencies that own or license personal information of Missouri residents (notice to the affected consumer, to the attorney general and to consumer reporting agencies, after a breach of computerized personal information). The same section binds private persons; the page serves the whole section.
 - id: mo-1-csr-10-2
-  sha256: ''
+  sha256: "e54ac1e6d29ecb06fc72205f5773dde9fc89cd4886b4854b9991c0672cc69981"
   url: https://www.sos.mo.gov/cmsimages/adrules/csr/current/1csr/1c10-2.pdf
   format: pdf
   citation: 1 CSR 10-2
@@ -1622,7 +1622,7 @@ sources:
   recheck: monthly
   why_relevant: Listed on the Governor's executive-order list (https://governor.mo.gov/actions/executive-orders, 01/13/2026) and on the Secretary of State's 2026 index; the text is the Secretary of State's page (the page also links a scan of the signed order). Directs the Office of Administration to develop a strategic framework for the safe and effective integration of AI into state government operations, with the Departments of Economic Development and of Higher Education and Workforce Development reviewing the business environment, energy and workforce effects; reports are due to the Governor's Office by November 30, 2026, so the order is in force.
 - id: mo-watch-itsd-approved-standards
-  sha256: ''
+  sha256: "8e4d7ecf5564ac51ca958bf0f98d2a137c22a6c12942c4480ff02e6cf8f75cc5"
   url: https://itsd.oa.mo.gov/it-governance/enterprise-architecture/security-domain/approved-standards-security-domain
   format: html
   citation: 'ITSD page: Approved Standards (Security Domain)'
@@ -1636,7 +1636,7 @@ sources:
   watch_only: true
   why_relevant: 'The statewide IT standards library: 97 viewer-page links (3 disciplines, 22 technology areas and 72 compliance components) grouped by discipline. A standard added, replaced or removed raises a review-the-seed-list report.'
 - id: mo-watch-itsd-epmo
-  sha256: ''
+  sha256: "a1f5d62e7a4e57dc184152a611733834e0a509d185bfab84bb6e0baf401962d9"
   url: https://itsd.oa.mo.gov/it-governance/enterprise-project-management-office
   format: html
   citation: 'ITSD page: Enterprise Project Management Office'
@@ -1650,7 +1650,7 @@ sources:
   watch_only: true
   why_relevant: EPMO's helpful links, which hold the ITSD Change Control Policy and the project forms. A policy added or removed raises a review-the-seed-list report.
 - id: mo-watch-statewide-policies
-  sha256: ''
+  sha256: "7fcdd909e76ad34ca57b659cfb251c3bf4d6e831450a9136a5ddf7e65b2f9d3e"
   url: https://oa.mo.gov/commissioners-office/policies/statewide
   format: html
   citation: 'OA page: Statewide Policies'
@@ -1664,7 +1664,7 @@ sources:
   watch_only: true
   why_relevant: The statewide administrative policies (ITPS-001, SP-01 to SP-19 and the Purchasing Card manual). The IT rows are ITPS-001, SP-03, SP-18 and SP-19. A policy added, replaced or removed raises a review-the-seed-list report.
 - id: mo-watch-oa-administrative-policies
-  sha256: ''
+  sha256: "233cf10474fc6d3329ad584e555ac4e19970951f6389f9948a2b23c170cdfd7c"
   url: https://oa.mo.gov/commissioners-office/policies/administrative
   format: html
   citation: 'OA page: OA Administrative Policies'
@@ -1678,7 +1678,7 @@ sources:
   watch_only: true
   why_relevant: The Office of Administration's own policies (B, C and OA series). The IT rows are C-09, C-12, C-16, C-17 and C-19. A policy added or removed raises a review-the-seed-list report.
 - id: mo-watch-eo-secretary-of-state
-  sha256: ''
+  sha256: "448ece5296861f2473fdd6059d607c287a0eca82135ec790bf96d527d44110be"
   url: https://www.sos.mo.gov/library/reference/orders
   format: html
   citation: 'Secretary of State page: Governor''s Executive Orders'
@@ -1692,7 +1692,7 @@ sources:
   watch_only: true
   why_relevant: The index of every executive order by year, 1980 to 2026, all governors. An order added raises a review-the-seed-list report.
 - id: mo-watch-eo-governor
-  sha256: ''
+  sha256: "0f20f63ea5c5f51c8bb0271c9dbd0fc7fa28496a41ba2ddcf11419d792c70173"
   url: https://governor.mo.gov/actions/executive-orders
   format: html
   citation: 'Governor''s page: Executive Orders'
@@ -1706,7 +1706,7 @@ sources:
   watch_only: true
   why_relevant: The governor's list of orders with one-line summaries, newest first. An order added raises a review-the-seed-list report.
 - id: mo-watch-csr-title-1
-  sha256: ''
+  sha256: "74fff5e22f1b6e32fed91c0b7eedcebb897bf9f49aac0276fbad466a0a10aa04"
   url: https://www.sos.mo.gov/adrules/csr/current/1csr/1csr
   format: html
   citation: 'Secretary of State page: Code of State Regulations, Title 1'
@@ -1720,7 +1720,7 @@ sources:
   watch_only: true
   why_relevant: The chapter list of Title 1 (Office of Administration), which holds 1 CSR 10-2. A chapter added or removed raises a review-the-seed-list report.
 - id: mo-watch-revisor-chapter-37
-  sha256: ''
+  sha256: "149b84ad91ed1686c8b4c7def6b9833a39d293e68dce26767ea9d80874cf2429"
   url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=37
   format: html
   citation: 'Revisor page: Chapter 37, Office of Administration'
@@ -1734,7 +1734,7 @@ sources:
   watch_only: true
   why_relevant: The section list of RSMo Chapter 37, which holds 37.005, 37.110 and 37.920. A section added or removed raises a review-the-seed-list report.
 - id: mo-watch-revisor-chapter-41
-  sha256: ''
+  sha256: "bd1f2a8034f00dcd110f430535d0dd84c8b04908c0d15261da967c2f73c59099"
   url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=41
   format: html
   citation: 'Revisor page: Chapter 41, Military Forces'

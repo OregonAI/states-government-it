@@ -245,6 +245,7 @@ sources:
   ocr: true
   why_relevant: "Governor's order, on the Governor's executive order list as 'Executive Order 2022-06 : Banning TikTok on State Devices', that bars the TikTok application from state-owned devices and networks. The only order on the list whose subject is state IT or cybersecurity (see the left-out notes for how the other 88 order PDFs were checked). SUNSET: Idaho Code 67-802 says each executive order \"must prescribe a date after which it shall cease to be effective, which shall be within four (4) calendar years of the effective date of such order, and if no date after which such order shall cease to be effective is contained in the order, then such order shall cease to be effective four (4) calendar years from the issuance thereof, unless renewed by subsequent executive order\". The scan's text prints no sunset date and was signed 'on this 14 day of December in the year of our Lord two thousand twenty-two', so it ceases to be effective on 14 December 2026 at the latest unless renewed by a later order; at the next re-check after that date, move it to left_out. The PDF is a scan with no text layer, so it is read by the two-engine OCR procedure."
 - id: "id-its-information-security-policy-manual"
+  sha256: "f96b49db9b324b90f32a414fbb135cdf140b9ef0081cf09bb9a9008c74ac2fd9"
   url: "https://its.idaho.gov/wp-content/uploads/2025/10/2025-ITS-Information-Security-Policy-Manual-4.0.FINAL_.pdf"
   format: "pdf"
   citation: "ITS Information Security Policy Manual v4.0"
@@ -1918,6 +1919,7 @@ sources:
   identity_text: "G580 – CYBERSECURITY BREACH NOTIFICATION"
   why_relevant: "Item of the ITA statewide policies, standards and guidelines library (ita.idaho.gov/policies), category 'G500 - Security Procedures, Guidelines', a guideline (advisory, filed as a standard because the corpus has no guideline type; see the left-out notes). The library's own summary: \"…\""
 - id: "id-watch-ita-policies"
+  sha256: "0dbfd783abdd60504b6523d78ed6b9e71e6df12f9ca443640523fd87d64c31b4"
   url: "https://ita.idaho.gov/policies/"
   format: "html"
   citation: "ITA policies, standards and guidelines library"
@@ -1930,6 +1932,7 @@ sources:
   watch_only: true
   why_relevant: "The ITA's statewide policy, standard and guideline library index (128 rows on 2026-11-11: 126 seeded, 1 template and 1 form left out). A row added, removed or replaced here raises a review-the-seed-list report."
 - id: "id-watch-its-policy-governance"
+  sha256: "f62efd0638d63ac120e6d64fe2059ed0d17d34a66f092bb624cde9bc852d7ca6"
   url: "https://its.idaho.gov/policy-governance/"
   format: "html"
   citation: "ITS Policy & Governance page"
@@ -1943,6 +1946,7 @@ sources:
   watch_only: true
   why_relevant: "Lists the ITS policy documents (Information Security Policy Manual, AI Policy, Standard, and Guideline) and links to the ITA library. A document added or replaced here raises a review-the-seed-list report."
 - id: "id-watch-governor-executive-orders"
+  sha256: "7e879d53e22ad8c98b2e692d8a655e0ff019e2e6db14b2aa1e5c6f0dd86321e2"
   url: "https://gov.idaho.gov/executive-orders/"
   format: "html"
   citation: "Governor's executive order list"
@@ -1955,6 +1959,7 @@ sources:
   watch_only: true
   why_relevant: "The Governor's executive order list (89 order PDFs and 4 attachments linked on 2026-11-11, 2019 to 2026; of the 89, 34 have a text layer and 55 are scans). An order added here raises a review-the-seed-list report."
 - id: "id-watch-title-67-chapter-8"
+  sha256: "9212c7747eea7849f1946bad09df83851535df2ee82ed5e36510b5784b275648"
   url: "https://legislature.idaho.gov/statutesrules/idstat/Title67/T67CH8/"
   format: "html"
   citation: "Idaho Code title 67, chapter 8 (section list)"
@@ -1967,6 +1972,7 @@ sources:
   watch_only: true
   why_relevant: "Section list of the chapter that holds the ITS and ITA sections (67-827 to 67-837). A section added or repealed here raises a review-the-seed-list report."
 - id: "id-watch-title-28-chapter-51"
+  sha256: "eb60850340c36aee4e038f2015fc91144c1e0f894a7d645ac7a9a6f7df059c35"
   url: "https://legislature.idaho.gov/statutesrules/idstat/Title28/T28CH51/"
   format: "html"
   citation: "Idaho Code title 28, chapter 51 (section list)"

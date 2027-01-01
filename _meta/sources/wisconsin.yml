@@ -262,6 +262,7 @@ sources:
 
   # ---- Executive orders. All four are scans with a machine-read text layer, so each is a stub (see its reason). Status: no rescission appears in the LRB subject index (January 2026) or the Legislature's lists.
   - id: wi-eo-evers-184
+    sha256: "c3f652be1c80ef8d6ce4babb808bdfd603512ae5939febf0ff7fc19cc6b055ca"
     url: "https://docs.legis.wisconsin.gov/document/executiveorders/2023/184.pdf"
     format: pdf
     citation: "Executive Order #184 (Evers)"
@@ -275,6 +276,7 @@ sources:
     stub_reason: "Text not committed, measured 2026-11-12. The Legislature's PDF is a page scan (a full-page image on every page, about 300 ppi, per pdfimages) with a hidden text layer that is a machine reading and holds recognition errors, so it is not text of record (the layer opens with the noise ':,., ww,, a,,' and reads 'recogruzmg' for 'recognizing', 'Chieflnformation' for 'Chief Information' and 'ofDOA-DET' for 'of DOA-DET'). The corpus's two-engine OCR procedure (src/ingest_ocr.py) runs ocrmypdf without --force-ocr and so stops on any page that already has text (ingest run 2026-11-12: 'PriorOcrFoundError: page already has text!'); it needs a shared-code option to set the layer aside (Colorado's executive order stub met the same layer problem). Becomes a document when that option exists and the two engines clear the word and figure bars."
     why_relevant: "Governor Evers' January 2023 order directing DOA-DET, under Wis. Stat. 16.971 to 16.975, to continue investigating and to bar certain foreign technologies on state systems. Cited by the DET standards handbook as an authority. Found on the Legislature's executive-order archive for 2019- (Tony Evers) and the LRB index entry 'Cybersecurity and prohibiting the use of certain foreign technologies'."
   - id: wi-eo-thompson-242
+    sha256: "d3afc5ceec8061dd94f9e97a0fea01535661d5613c5589aec9b3272990b04dbb"
     url: "https://docs.legis.wisconsin.gov/document/executiveorders/1995/242.pdf"
     format: pdf
     citation: "Executive Order #242 (Thompson)"
@@ -288,6 +290,7 @@ sources:
     stub_reason: "Text not committed, measured 2026-11-12. The Legislature's PDF is a page scan (a full-page image on every page, about 300 ppi, per pdfimages) with a hidden text layer that is a machine reading and holds recognition errors, so it is not text of record (the layer reads 'WHERE~S', 'ilIl.1§lra,led' and 'c9Hsolij:lation' for words of the second and fifth recitals). The corpus's two-engine OCR procedure (src/ingest_ocr.py) runs ocrmypdf without --force-ocr and so stops on any page that already has text (ingest run 2026-11-12: 'PriorOcrFoundError: page already has text!'); it needs a shared-code option to set the layer aside (Colorado's executive order stub met the same layer problem). Becomes a document when that option exists and the two engines clear the word and figure bars."
     why_relevant: "Governor Thompson's 1995 statement of direction: the Department of Administration plans and administers the state's information technology on an enterprise basis and prepares an enterprise infrastructure assessment. Still on the LRB index with no rescission found; whether it remains operative is an OWNER DECISION."
   - id: wi-eo-thompson-408
+    sha256: "bf8c22df503d8995ee456071e84dbdf5673ebdc4e1868174eec19d76eafaeabb"
     url: "https://docs.legis.wisconsin.gov/document/executiveorders/2000/408.pdf"
     format: pdf
     citation: "Executive Order No. 408 (Thompson)"
@@ -301,6 +304,7 @@ sources:
     stub_reason: "Text not committed, measured 2026-11-12. The Legislature's PDF is a page scan (a full-page image on every page, about 300 ppi, per pdfimages) with a hidden text layer that is a machine reading and holds recognition errors, so it is not text of record (the layer is largely unreadable, for example 'Rel:llill~ to tile Uc\\\"dllllllleJlI' for the first words of the order's title). The corpus's two-engine OCR procedure (src/ingest_ocr.py) runs ocrmypdf without --force-ocr and so stops on any page that already has text (ingest run 2026-11-12: 'PriorOcrFoundError: page already has text!'); it needs a shared-code option to set the layer aside (Colorado's executive order stub met the same layer problem). Becomes a document when that option exists and the two engines clear the word and figure bars."
     why_relevant: "Governor Thompson's 2000 order directing executive branch agencies to provide electronic government services and the Secretary of Administration to create an Internet-based service center. LRB index: 'Electronic government services for Internet: executive branch agencies to work with the Dept. of Administration to develop and implement'. No rescission found; whether it remains operative is an OWNER DECISION."
   - id: wi-eo-thompson-416
+    sha256: "924efed81993434520b28e781f414989d7dea20e715a6159342f5472039ff614"
     url: "https://docs.legis.wisconsin.gov/document/executiveorders/2001/416.pdf"
     format: pdf
     citation: "Executive Order No. 416 (Thompson)"
@@ -316,6 +320,7 @@ sources:
 
   # ---- Index pages, watched so the monthly drift run reports additions and removals
   - id: wi-watch-det-policies
+    sha256: "342d38dc8a491b4ac34b13d6b166693be23480d8adc87cf2c46a0e626c1cf9fc"
     url: "https://det.wi.gov/Pages/policies.aspx"
     format: html
     citation: "DET Policies and Standards page"
@@ -327,6 +332,7 @@ sources:
     watch_only: true
     why_relevant: "The statewide IT policy and standards library index: 4 items on 2026-11-12 (the Acceptable Technology Use, Access, and Security Policy, the IT Security Policy Handbook, the IT Security Standards Handbook and the Flaw Remediation (SI-2) Security Standard), each with its last-revised date. An item added, removed or revised here raises a review-the-seed-list report."
   - id: wi-watch-det-vendor-cloud-brokerage
+    sha256: "0ce57c7582db46eed4f0b9d59dd387f440a0690f10fea9b26b4e28463ae36935"
     url: "https://det.wi.gov/Pages/Vendor_Cloud_Brokerage-.aspx"
     format: html
     citation: "DET Vendor Cloud Brokerage page"
@@ -338,6 +344,7 @@ sources:
     watch_only: true
     why_relevant: "DET's page of cloud requirements and the review process for vendors that provide or seek to provide cloud services to the state. Not on the Policies page and an HTML page with attached forms, so it is watched, not ingested (OWNER DECISION, see the left-out record)."
   - id: wi-watch-adm-chapters
+    sha256: "0fa391571f8636923bad3f744e963e6f1160d5cb2ade8b8512e99a80d233edcf"
     url: "https://docs.legis.wisconsin.gov/code/admin_code/adm"
     format: html
     citation: "Wisconsin Administrative Code, Department of Administration chapters"
@@ -349,6 +356,7 @@ sources:
     watch_only: true
     why_relevant: "The Legislature's list of the Department of Administration's chapters (Adm 1 to Adm 95, 46 chapters on 2026-11-12). Read for IT rules: only ch. Adm 12 (electronic records) is IT. A chapter added here raises a review-the-seed-list report."
   - id: wi-watch-evers-eo-legislature
+    sha256: "ff521e94dee4d4ad3964b528e6fe1cefaa110929daadbbbf84ce8bfccd8f6721"
     url: "https://docs.legis.wisconsin.gov/code/executive_orders/2019_tony_evers"
     format: html
     citation: "Governor Evers executive orders (Legislature's archive)"
@@ -360,6 +368,7 @@ sources:
     watch_only: true
     why_relevant: "The Legislature's list of every executive order of the current governor, by year and number (no titles; the numbered links go to the signed PDFs). A new order raises a review-the-seed-list report. Orders of earlier governors are not watched: they cannot gain new orders."
   - id: wi-watch-evers-eo-governor
+    sha256: "ac5b46bbfb879055f25b8fc7715450b51c58ba459345b9d82e6691f73005a039"
     url: "https://evers.wi.gov/Pages/Newsroom/Executive-Orders.aspx"
     format: html
     citation: "Governor's executive orders page"

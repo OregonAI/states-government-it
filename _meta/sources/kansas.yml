@@ -742,6 +742,7 @@ sources:
   stub_reason: 'The official host refuses the toolkit Fetcher: ebit.ks.gov answers HTTP 403 (measured 2026-11-12, see ks-itec-policies-library). The number and the title are read from this address, which every page of admin.ks.gov (fetched 2026-11-12) links in its footer as ''Accessibility Policy''; the title is the address''s own words, not a printed title, and the instrument''s text, status and version are unread.'
   why_relevant: The statewide ICT accessibility standard that the Department of Administration's own footer names as its accessibility policy.
 - id: ks-watch-ksa-composite
+  sha256: "5d4bd5f63bf581d9744774d7d049dcb0a35b9cc9d15748a0c143607c752a0817"
   url: https://www.ksrevisor.gov/rpts/2026NewAmendsAndRepealsKSAOrder.pdf
   format: pdf
   citation: 2026 Composite Listing of New, Amended and Repealed Statutes (K.S.A. Order)
@@ -753,6 +754,7 @@ sources:
   watch_only: true
   why_relevant: 'The Revisor''s list, dated August 13, 2026, of every statute the 2026 Legislature added, amended or repealed, with effective dates. It is the watch page for session-law amendments: the chapter contents pages and section pages lag a session (the 2026 amendments of 16 seeded sections, effective 7/1/2026, were not on them), so the contents-page watch entries below cannot show them until the Revisor republishes.'
 - id: ks-watch-ksa-ch75
+  sha256: "47976dc12179fb14522e48ba25db2b1ee8a38af27387f1a7e3ca977d1bc6bce6"
   url: https://www.ksrevisor.gov/statutes/ksa_ch75.html
   format: html
   citation: K.S.A. chapter 75 contents
@@ -764,6 +766,7 @@ sources:
   watch_only: true
   why_relevant: 'The Revisor''s contents page for chapter 75 (3,039 section links on 2026-11-12): it lists article 47 (OITS) and article 72 (information technology, cybersecurity) and shows a new, renumbered or repealed section in them.'
 - id: ks-watch-ksa-ch74
+  sha256: "ba7461b1262fe19b5adf05746cfc5103f55dcb879f1f80647230d94643e671c6"
   url: https://www.ksrevisor.gov/statutes/ksa_ch74.html
   format: html
   citation: K.S.A. chapter 74 contents

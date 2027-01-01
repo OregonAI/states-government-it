@@ -711,6 +711,7 @@ sources:
 
   # ---- Index pages to watch (additions and removals go through seed-list review)
   - id: or-watch-eis-policies-page
+    sha256: "6a4397b72cbacfcf95cd76bb14890e583a5d1e305594dd34afd15559ad14b1c2"
     url: https://www.oregon.gov/eis/pages/policies.aspx
     format: html
     citation: EIS policy page
@@ -724,6 +725,7 @@ sources:
       Statewide Standards and EIS Guidance; the EIS Policies table is script-rendered (see the feed entry
       below).
   - id: or-watch-eis-policy-list-feed
+    sha256: "5be534521b847fd30b95bac7fbe26c55faf24f58926c088ef1f16c729d1782c7"
     url: https://www.oregon.gov/eis/_api/web/GetList('%2Feis%2FLists%2FEIS%20Policy')/items?%24select=Title,Title0,fr9a,Related_x0020_Materials&%24orderby=ID&%24top=500
     format: xml
     citation: EIS Policy list (SharePoint REST feed)
@@ -737,6 +739,7 @@ sources:
       show a policy added to it. An official oregon.gov REST endpoint, read-only, no login. Its stability
       under repeated fetch is unproven (see the PR notes).
   - id: or-watch-das-it-policy-list-feed
+    sha256: "4632a5caf49d26a627c4bd3f253985aca3c7003e79557303c6f4173464e106c2"
     url: https://www.oregon.gov/das/_api/web/GetList('%2Fdas%2FPolicies')/items?%24filter=Category%20eq%20'IT'&%24select=Number,Show,Title_x0020_of_x0020_Policy,Effective_x0020_date,FileRef&%24orderby=ID&%24top=500
     format: xml
     citation: DAS Policies library, Category IT (SharePoint REST feed)
@@ -749,6 +752,7 @@ sources:
     why_relevant: Data source of the IT views on the DAS policies page (script-rendered). Filtered to Category
       IT so HR, facilities and procurement churn does not raise IT reports.
   - id: or-watch-das-policies-page
+    sha256: "8d4220c6e5311270230c06a342b6ce7199c1666bec2d5231a6a01b4f7ba1d4f6"
     url: https://www.oregon.gov/das/Pages/policies.aspx
     format: html
     citation: DAS policies page
@@ -761,6 +765,7 @@ sources:
     why_relevant: The DAS statewide policies index; its tables are script-rendered, so this page mostly
       watches page furniture. The feed entry above carries the IT list.
   - id: or-watch-eis-ai-page
+    sha256: "b95de6ce43c26709cf287219c98d55875cfb9e9d4d13b11cd04d507a8019a355"
     url: https://www.oregon.gov/eis/privacy-and-artificial-intelligence/Pages/Artificial-Intelligence.aspx
     format: html
     citation: EIS Artificial Intelligence page
@@ -773,6 +778,7 @@ sources:
     why_relevant: Lists the AI policy, procedure, Copilot policy and supporting attachments A-G; additions
       here mean a new AI instrument.
   - id: or-watch-governor-eo-page
+    sha256: "2bd0a17257c18dd94e48396a023bc6abb1205446164c60b50dec98013af6651e"
     url: https://www.oregon.gov/gov/Pages/executive-orders.aspx
     format: html
     citation: Governor's executive orders page
@@ -784,6 +790,7 @@ sources:
     watch_only: true
     why_relevant: Index of executive orders; the table is script-rendered (see the feed entry below).
   - id: or-watch-governor-eo-list-feed
+    sha256: "99551a35fb6a00042f83b509a42580d1eb24f365feaa4f6b95c792e92ec4452f"
     url: https://www.oregon.gov/gov/_api/web/GetList('%2Fgov%2Feo')/items?%24select=Order0,Document_x0020_Description,FileRef&%24orderby=ID&%24top=1000
     format: xml
     citation: Governor's executive order list (SharePoint REST feed)
@@ -796,6 +803,7 @@ sources:
     why_relevant: Data source of the executive order table (540 orders, 2003-2026 when fetched); a new order
       or a changed description raises a review report. Large because it covers every order.
   - id: or-watch-oar-chapter-128
+    sha256: "32358219d765117a5791035662e10b22c68c32c94718b05ea0eabbd7ce926243"
     url: https://secure.sos.state.or.us/oard/displayChapterRules.action?selectedChapter=239
     format: html
     citation: OAR chapter 128

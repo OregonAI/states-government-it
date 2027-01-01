@@ -471,7 +471,7 @@ sources:
   found_via: https://apps.legislature.ky.gov/law/kar/titles/200/041 (the chapter page, status Current) and https://apps.legislature.ky.gov/law/kar/titles/200/041/010 (the regulation page; its Download PDF link; the page is reached by the pattern /law/kar/titles/<title>/<chapter>, not from a link on titles.htm)
   why_relevant: 'An administrative regulation of the Division of Geographic Information Systems within the Commonwealth Office of Technology, promulgated under KRS 42.650(5) and 1.020(2): defines and sets the zones, datums and conversion constants of the Kentucky State Plane Coordinate System. Status Current. OWNER DECISION: see KRS 42.650; it is a geodetic mapping standard, and the owner may prefer it out of scope as a survey standard rather than state IT.'
 - id: ky-eo-2012-880
-  sha256: ''
+  sha256: "2566aedef5539fb0032f2c3eb5620c0e85e03faf90ae59aa0a3d021a0f8b15d0"
   url: https://technology.ky.gov/Executive%20Orders/Executive%20Order%202012-880.pdf
   format: pdf
   citation: Executive Order 2012-880
@@ -1287,7 +1287,7 @@ sources:
   found_via: https://technology.ky.gov/about-the-agency/Pages/kits.aspx (the "KITS Library" link)
   why_relevant: 'The statewide technology standards library, which COT''s KITS page says is a PDF export of the whole library, searchable for any product or technology: each row has an enterprise architecture standards code, category, the standard, its KITS category and hierarchy, a description and approved products. The file is titled ''KITS Export'' and prints its export date on each page. OWNER DECISION: a 55-page table, seeded as one standard because the official source serves the library only as this export; its text layout is the table as pdftotext prints it.'
 - id: ky-watch-cot-policies
-  sha256: ''
+  sha256: "31c160ee6d58f14499cf4fc3bda2b453cd62eeb46000c3ce68c0acd5f8deeeab"
   url: https://technology.ky.gov/policies-and-procedures/Pages/policies.aspx
   format: html
   citation: 'COT page: Policies'
@@ -1301,7 +1301,7 @@ sources:
   watch_only: true
   why_relevant: 'The statewide IT policy and standards library (50 rows on 2026-11-12: 43 CIO policies and 7 ENT standards). A policy added, replaced or removed raises a review-the-seed-list report.'
 - id: ky-watch-cot-procedures
-  sha256: ''
+  sha256: "e70ce6a07138b2079a2eb721f8c215051ed85643d0afef5e738619c4ad609b65"
   url: https://technology.ky.gov/policies-and-procedures/Pages/procedures.aspx
   format: html
   citation: 'COT page: Procedures'
@@ -1315,7 +1315,7 @@ sources:
   watch_only: true
   why_relevant: 'The Procedures list of the library (2 rows on 2026-11-12: Agency Incident Response Guidelines and the Enterprise Identity Management User Manual).'
 - id: ky-watch-cot-executive-orders
-  sha256: ''
+  sha256: "267fd0ae4d0df39a4e91c1c29956b32b41e10c6ab5bde55ea99407bca305d39e"
   url: https://technology.ky.gov/Pages/Executive-Orders.aspx
   format: html
   citation: 'COT page: Executive Orders'
@@ -1329,7 +1329,7 @@ sources:
   watch_only: true
   why_relevant: COT's list of executive orders (7 rows on 2026-11-12, 2005 to 2013).
 - id: ky-watch-cot-kits
-  sha256: ''
+  sha256: "f587f27ed8e9a836bcb8a5a7bff6d466c15fcfb46045fade2b969b50739e7324"
   url: https://technology.ky.gov/about-the-agency/Pages/kits.aspx
   format: html
   citation: 'COT page: KITS'
@@ -1343,7 +1343,7 @@ sources:
   watch_only: true
   why_relevant: The KITS page, which links the KITS library export that is seeded. A change in its text or links raises a report.
 - id: ky-watch-krs-42
-  sha256: ''
+  sha256: "25b003d3aaf3272192ba8befc004fdc5c3ef1de98978b25b8b206c195daf8468"
   url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37225
   format: html
   citation: KRS Chapter 42 (section list)
@@ -1357,7 +1357,7 @@ sources:
   watch_only: true
   why_relevant: The chapter that holds the Commonwealth Office of Technology statutes (KRS 42.720 to 42.747). A section added, repealed or renumbered raises a report.
 - id: ky-watch-krs-61
-  sha256: ''
+  sha256: "306172965434877f7093aaa591f5645f51a6f67c3afe361fbb3e44ce87347219"
   url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37294
   format: html
   citation: KRS Chapter 61 (section list)
@@ -1371,7 +1371,7 @@ sources:
   watch_only: true
   why_relevant: The chapter that holds the personal information security law (KRS 61.931 to 61.934), the TikTok bar (61.9307) and the technology access law (61.980 to 61.988).
 - id: ky-watch-kar-200-1
-  sha256: ''
+  sha256: "7d7c6588b3f2d4fe307a126d8f5f74a1e2cbe56c25ce75065de64c1b9359cca9"
   url: https://apps.legislature.ky.gov/law/kar/titles/200/001
   format: html
   citation: 200 KAR Chapter 1 (regulation list)
@@ -1385,7 +1385,7 @@ sources:
   watch_only: true
   why_relevant: The chapter that holds the Commonwealth Office of Technology regulation 200 KAR 1:016. A regulation added, expired or repealed raises a report.
 - id: ky-watch-kar-200
-  sha256: ''
+  sha256: "2e468523f61909058c8967f9a50d70a0687e822592e8cea906e45f2e90e37967"
   url: https://apps.legislature.ky.gov/law/kar/titles/200
   format: html
   citation: 200 KAR (chapter list)

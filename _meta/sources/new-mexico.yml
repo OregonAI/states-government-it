@@ -648,6 +648,7 @@ sources:
   found_via: 'Row of the Governor''s executive order archive (2022 list); the same bytes are linked from DoIT''s policies page. A scan: read by OCR.'
   why_relevant: Establishes the New Mexico Cyber Security Planning Committee, chaired by the Secretary of Information Technology, to coordinate state, local, tribal and private-sector cybersecurity planning.
 - id: nm-eo-2008-011
+  sha256: "1d1c18cb1c67f738173311565edfa0005eb06ad94d03e44a51b2f6431b3b8129"
   url: https://www.doit.nm.gov/files/docs/EO2008-011.pdf
   format: pdf
   citation: Executive Order 2008-011
@@ -665,6 +666,7 @@ sources:
   found_via: "Linked from the 'Executive Orders' table of DoIT's 'DoIT ACT, Policies & Rules' page (DoIT is the only host found for it: the Governor's pages hold 2019 and later). The OCR heading read 'EXECUTIVE ORDER NO. 2008-011' and the title as seed, by tesseract only."
   why_relevant: "Richardson-era order clarifying the consolidation of executive-agency IT operations and governance under the Department of Information Technology; DoIT's EPMO pages still apply it as the exception process for IT purchases. Held as a stub because DoIT lists it as current and no revocation was found (OWNER DECISION if its status needs checking elsewhere)."
 - id: nm-doit-telecom-standards
+  sha256: "cf12acc85451ea3b08764c43048e2e5ccf14c3d580793c9fc0a0cc4dfed40f03"
   url: https://www.doit.nm.gov/files/docs/WiringStandards.pdf
   format: pdf
   citation: Telecommunications Building and Campus Distribution Systems
@@ -680,6 +682,7 @@ sources:
   found_via: Row of the 'Telecommunications Standards' table of DoIT's 'DoIT ACT, Policies & Rules' page.
   why_relevant: DoIT's telecommunications building and campus distribution (wiring) standard as listed in its policy page; held as a stub.
 - id: nm-watch-doit-act-policies-rules
+  sha256: "ab6edda970310199559e5a909c296ad1022f87c7fe557d035b89aefe5050ef91"
   url: https://www.doit.nm.gov/about/doit-act-policies-and-rules
   format: html
   citation: DoIT ACT, Policies & Rules
@@ -692,6 +695,7 @@ sources:
   watch_only: true
   why_relevant: 'The Department''s own index (36 rows on 2026-11-12): the DoIT Act link, twelve NMAC 1.12 rule files, three executive orders, the telecommunications standard, the PM Express guide, and the Architectural Configuration Regulations table (glossary, two guidelines and 14 standards and policies). A new or removed row shows here.'
 - id: nm-watch-doit-resource-library
+  sha256: "acc6885ecfd8cc2bf1c78a03c72ebd6c40e9155abc7de480632cb30a86aa9ec8"
   url: https://www.doit.nm.gov/resources
   format: html
   citation: DoIT Resource Library
@@ -706,6 +710,7 @@ sources:
   watch_only: true
   why_relevant: 'The Resource Library (44 rows on 2026-11-12): the Generative AI policy and quick guide, the Data Policy, the eDiscovery policy, the 23 NIST 800-53 moderate policy templates, and customer forms. A new policy row shows here.'
 - id: nm-watch-doit-rulemaking
+  sha256: "4d3a1a243491ffaac363d29da66de5e2dccfaed41a444301febfaa77d71fcf6c"
   url: https://www.doit.nm.gov/rulemaking
   format: html
   citation: DoIT Rulemaking
@@ -719,6 +724,7 @@ sources:
   watch_only: true
   why_relevant: 'DoIT''s rulemaking page. On 2026-11-04 it published the notice of final adoption of the repeal and replacement of 1.12.5 and 1.12.9 NMAC, effective 2026-12-08 on publication in the New Mexico Register: the day it takes effect, the two rule documents here are due to be replaced from the State Records Center and Archives'' text.'
 - id: nm-watch-doit-cybersecurity
+  sha256: "4792c5fbd1de22944be94b500568abc985224a186e594056256895c2a7238c12"
   url: https://www.doit.nm.gov/programs/cybersecurity
   format: html
   citation: DoIT Cybersecurity Program
@@ -732,6 +738,7 @@ sources:
   watch_only: true
   why_relevant: 'The Office of Cybersecurity''s page with its Key Documents table: the Approved Cybersecurity Plan, the 2025 state plan update memo and CISO Order No. 2025-01. A new CISO order or policy shows here.'
 - id: nm-watch-governor-executive-orders
+  sha256: "8335c49360336692b75564438684f572eab30f2906112ed2cbd6e41b8be75d69"
   url: https://www.governor.state.nm.us/about-the-governor/executive-orders/
   format: html
   citation: Governor's Executive Orders
@@ -744,6 +751,7 @@ sources:
   watch_only: true
   why_relevant: The Governor's current executive order list (2026 and 2025 years, 'Amending And Rescinding Executive Orders' section, link to the archive). Orders on state IT, cybersecurity, data or AI show here.
 - id: nm-watch-governor-executive-orders-archive
+  sha256: "8335c49360336692b75564438684f572eab30f2906112ed2cbd6e41b8be75d69"
   url: https://www.governor.state.nm.us/about-the-governor/executive-orders/executive-orders-archive/
   format: html
   citation: Governor's Executive Order Archive
