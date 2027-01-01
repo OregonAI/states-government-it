@@ -782,7 +782,7 @@ sources:
   found_via: the OCIO standards index https://ocio.iowa.gov/standards ('Enterprise IT Standards', table section 'Project Governance', row 'Project Management Standard', its 'Standard PDF Version' link /media/1055/download?inline). The index's 'Policy PDF' column is empty for every row, and its note says a policy link in that column would supersede the standard.
   why_relevant: Project management requirements for IT projects of participating agencies.
 - id: ia-eo-reynolds-18
-  sha256: ''
+  sha256: "ec6fffb9b4279f6c51d16dcc5de449eb7355b4f585d0e2c8688812e260206aaf"
   url: https://www.legis.iowa.gov/docs/publications/EO/1602511.pdf
   format: pdf
   citation: Iowa Executive Order 18 (Governor Reynolds, February 10, 2026)
@@ -801,7 +801,7 @@ sources:
   found_via: the Legislature's executive order list https://www.legis.iowa.gov/publications/otherResources/executiveOrders (all governors, 247 rows read in full, 'Further Disposition' column empty for this order)
   why_relevant: 'Directs state agencies to strengthen protections and reduce vulnerabilities against threats by the Chinese government: an annual state risk assessment and a vulnerability study by Homeland Security and Emergency Management (cybersecurity among them), and an inventory of critical procurements by the departments of Administrative Services and Management, including information technology. The PDF is a scan whose pages are rotated; content read as discovery only.'
 - id: ia-eo-branstad-87
-  sha256: ''
+  sha256: "2baf89303113917ed1ac876cc72b2900a37abaa41250af3b1b3407fdc0cd68d7"
   url: https://www.legis.iowa.gov/docs/publications/EO/966073.pdf
   format: pdf
   citation: Iowa Executive Order 87 (Governor Branstad, December 21, 2015)
@@ -819,7 +819,7 @@ sources:
   found_via: the Legislature's executive order list https://www.legis.iowa.gov/publications/otherResources/executiveOrders (all governors, 247 rows read in full, 'Further Disposition' column empty for this order)
   why_relevant: 'Declares cybersecurity a top priority and directs the Office of the Chief Information Officer to draft the State of Iowa Cybersecurity Strategy (due July 1, 2016) with data breach reporting and notification requirements, and Homeland Security to update the emergency response plan. It has no expiry date and the list records no further disposition, but its deliverable was due in 2016: OWNER DECISION whether it is in force in substance.'
 - id: ia-eo-branstad-73
-  sha256: ''
+  sha256: "b01094eb139c5c1e1b250e529511ddac6d3173ad27ccdb7ff20eabd66d493964"
   url: https://www.legis.iowa.gov/docs/publications/EO/966059.pdf
   format: pdf
   citation: Iowa Executive Order 73 (Governor Branstad, May 3, 2011)
@@ -837,7 +837,7 @@ sources:
   found_via: the Legislature's executive order list https://www.legis.iowa.gov/publications/otherResources/executiveOrders (all governors, 247 rows read in full, 'Further Disposition' column empty for this order)
   why_relevant: Creates the Website Standardization Committee to promote accessibility improvements on state websites. The list records no further disposition. OWNER DECISION whether a 2011 committee order is in force in substance.
 - id: ia-eo-culver-26
-  sha256: ''
+  sha256: "857f1356b554285feaf785d1772240102e1791bfa8759c24ab63d1e5924e50af"
   url: https://www.legis.iowa.gov/docs/publications/EO/966100.pdf
   format: pdf
   citation: Iowa Executive Order 26 (Governor Culver, October 14, 2010)
@@ -855,7 +855,7 @@ sources:
   found_via: the Legislature's executive order list https://www.legis.iowa.gov/publications/otherResources/executiveOrders (all governors, 247 rows read in full, 'Further Disposition' column empty for this order)
   why_relevant: 'Outlines the authority of the Chief Information Officer and directs the CIO to oversee the Department of Administrative Services'' IT consolidation. The list records no further disposition, but the Code has since moved the CIO''s authority (2013 Acts, ch 129, then 2024 Acts, ch 1185): OWNER DECISION whether it is in force in substance.'
 - id: ia-eo-branstad-61
-  sha256: ''
+  sha256: "a3b69153e829ca5e5682b4faf3a51fe8990405ef0d61adf1483ea139fb8b2179"
   url: https://www.legis.iowa.gov/docs/publications/EO/966047.pdf
   format: pdf
   citation: Iowa Executive Order 61 (Governor Branstad, July 15, 1997)
@@ -872,7 +872,7 @@ sources:
   found_via: the Legislature's executive order list https://www.legis.iowa.gov/publications/otherResources/executiveOrders (all governors, 247 rows read in full, 'Further Disposition' column empty for this order)
   why_relevant: 'Vests the authority to coordinate IT and provide enterprise-wide IT services to executive branch agencies in the Information Technology Services director. The list records no further disposition; the office it names no longer exists under that name: OWNER DECISION.'
 - id: ia-eo-branstad-66
-  sha256: ''
+  sha256: "aa99f0a204f2ba34461314f948e81977831ae00e4fd5d9f4e31c5e79cb9c2242"
   url: https://www.legis.iowa.gov/docs/publications/EO/966052.pdf
   format: pdf
   citation: Iowa Executive Order 66 (Governor Branstad, May 21, 1998)
@@ -905,7 +905,7 @@ sources:
   watch_only: true
   why_relevant: 'The statewide IT standards library: 8 table sections, 29 PDF links read on 2026-11-11 (27 seeded, 2 left out). A row added or removed, or a policy link added to the ''Policy PDF'' column (which would supersede its standard), raises a review report.'
 - id: ia-watch-dom-policy-portal
-  sha256: ''
+  sha256: "09adc222b2565d18278842d641682e728aff61e351ab160b3f9832ac65d1c56f"
   url: https://policies.iowa.gov/search/?agency=1
   format: html
   citation: 'Policy portal: State of Iowa scope'
@@ -921,7 +921,7 @@ sources:
   watch_only: true
   why_relevant: 'The policy portal''s list for the ''State of Iowa'' scope: 4 policies found on 2026-11-11, all the Department of Management''s. A policy added by the department, or by another agency (the portal''s agency menu lists 18 agencies, all but the department empty), raises a review report.'
 - id: ia-watch-eo-list
-  sha256: ''
+  sha256: "20c5b00fc9c7ec7dd7473d42d012578eadacac79f70b8c42053d1877aa83f0a1"
   url: https://www.legis.iowa.gov/publications/otherResources/executiveOrders
   format: html
   citation: 'Legislature: executive orders list'
@@ -937,7 +937,7 @@ sources:
   watch_only: true
   why_relevant: The Legislative Services Agency's list of every governor's executive orders with description, bulletin page and further disposition. A new order on state IT, cybersecurity, data or AI, or a rescission of a seeded order, appears here.
 - id: ia-watch-iac-129
-  sha256: ''
+  sha256: "10a4cfeb16cf8acbd5aae15fd352c4ecaa49cae348bb2caa6572d993b197e1bc"
   url: https://www.legis.iowa.gov/docs/iac/agency/129.pdf
   format: pdf
   citation: 'IAC: Office of the Chief Information Officer [129]'
@@ -952,7 +952,7 @@ sources:
   watch_only: true
   why_relevant: 'The whole agency''s rules: chapters 8 and 10 (seeded), 20 to 22 (broadband, left out) and the rescinded chapters 1 to 7. A new or rescinded chapter appears here.'
 - id: ia-watch-code-ch8
-  sha256: ''
+  sha256: "f5594661f32257d70d56947b9961c2ee94931bab389e26f1b0550d42c2343a20"
   url: https://www.legis.iowa.gov/law/iowaCode/sections?codeChapter=8&year=2026
   format: html
   citation: Iowa Code ch. 8 section index
@@ -967,7 +967,7 @@ sources:
   watch_only: true
   why_relevant: The section index of chapter 8 (Department of Management, Budget and Financial Control Act), whose subchapter XI (8.76 to 8.93) holds the state's information technology law. A section added to or removed from subchapter XI appears here. The url names the 2026 edition.
 - id: ia-watch-code-ch8b
-  sha256: ''
+  sha256: "8c8ebc3a21bdd03603f2f28f63ef0f93a59e1a3bb4541b557aecb37e157f7650"
   url: https://www.legis.iowa.gov/docs/code/8B.pdf
   format: pdf
   citation: Iowa Code ch. 8B

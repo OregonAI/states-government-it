@@ -298,7 +298,7 @@ sources:
   why_relevant: "V.1.0 (01.04.2018) guidelines from the Office of Technology and Information Services on handling information security and privacy data, aligned with the Information Security Program Master Policy (now the Statewide Information Security Program Policy). 21 pages. Listed by the Governance and Resources page under Guidance and Guidelines (Information Privacy). The URL is the file name the page links, with its tilde and an encoded dollar sign."
 
 - id: "sc-admin-scdis-200"
-  sha256: ""
+  sha256: "28bdffd2cdf2b1aa6af75662ff05915f296f8d1a440c36478bdf292ef38abf3b"
   url: "https://www.admin.sc.gov/sites/admin/files/Documents/PMOOTIS/SCDIS-200_v2.0_Final.xlsx"
   format: "xlsx"
   citation: "SCDIS-200 (V2.0)"
@@ -313,7 +313,7 @@ sources:
   why_relevant: "The security standards the Statewide Information Security Program Policy requires of agencies, which agencies must align their own policies to. The Governance and Resources page lists it under Standards, as an Excel workbook."
 
 - id: "sc-watch-governance-resources"
-  sha256: ""
+  sha256: "941384104f1bffeb5e6b5cda6cd5da0f69ea9c82a7f8540d3fb4c6ca3d5b3cd9"
   url: "https://www.admin.sc.gov/services/technology-services/governance-resources"
   format: "html"
   citation: "SC Admin page: Governance and Resources"
@@ -327,7 +327,7 @@ sources:
   why_relevant: "The statewide IT policy and standards library: Governance, Strategies, Policies, Procedures, Standards, Guidance and Guidelines and Other Resources. A document added, replaced or removed raises a review-the-seed-list report."
 
 - id: "sc-watch-executive-orders"
-  sha256: ""
+  sha256: "15637d6eadfdb7268a83ed8693b9d7e269822d0c0e7f1f390f6271212ab334d4"
   url: "https://governor.sc.gov/executive-branch/executive-orders"
   format: "html"
   citation: "Governor's page: Executive Orders"
@@ -341,7 +341,7 @@ sources:
   why_relevant: "The Governor's list of executive orders (Governor McMaster's, from 2017-04 to the latest), one page with an Official and a Text Alternative PDF for most rows. A new order raises a review-the-seed-list report."
 
 - id: "sc-watch-ai-center-of-excellence"
-  sha256: ""
+  sha256: "bb07bb4516d131bfa8aaa0ebe738a0111853af6917d9addfa45678f1c6288743"
   url: "https://www.admin.sc.gov/services/technology-services/ai-center-excellence"
   format: "html"
   citation: "SC Admin page: AI Center of Excellence"

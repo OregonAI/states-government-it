@@ -1,6 +1,6 @@
 # STATUS — State Government IT Governance
 
-Generated 2026-12-23. Non-authoritative; see DISCLAIMER.md.
+Generated 2027-01-01. Non-authoritative; see DISCLAIMER.md.
 
 ## Documents by type
 

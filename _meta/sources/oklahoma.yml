@@ -111,6 +111,7 @@ sources:
   why_relevant: 'The Information Technology Consolidation and Coordination Act: CIO written approval of state agency IT purchases and leases (35.4), assessment of integral IT assets and positions (35.5), required shared services (35.6, with the Criminal Justice Information Systems Center for Excellence 35.6.1 and the Land Mobile Radio cooperative 35.6.2), exemptions (35.7), employing IT personnel (35.7a) and security standards (35.8). OMES cites it as the second place the CIO''s duties are set out, and its AI standard rests on it. Section 35.9 (quarterly progress reports) is not in this document: the PDF prints only the version that takes effect on January 1, 2027 (see left_out).'
   currency_note: 'Narrowed from the seeded range 35.1 to 35.9. Section 35.9 (quarterly progress reports) is excluded because the Legislature''s PDF prints it only as amended by Laws 2026, c. 445, § 142 (SB 1877), eff. Jan. 1, 2027, which is not the text in force on 2026-11-12. Currency, checked 2026-11-12 from the Legislature''s own bytes fetched that day: its statutes index (https://www.oklegislature.gov/osStatuesTitle.html) says ''The Oklahoma Constitution and Oklahoma Statutes were last updated on November 12th, 2026'', and the Title 62 PDF was created 2026-11-10 (Last-Modified Wed, 11 Nov 2026 04:58:13 GMT; 820 pages) and prints the 2026 session''s amendments (Laws 2026). The ingester refuses a slice that prints an amendment note with an effective date later than the day it runs, so no section here is a version that has not yet taken effect. OSCN, the other official copy, answered the Fetcher''s requests with a Turnstile challenge (HTTP 201, ''OSCN Turnstile'') and was not used.'
 - id: ok-62-os-36
+  sha256: "1c4e4197fda46062838339fb02ab3ae0446946d9d468a04664fee5122107b795"
   url: https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os62.pdf
   format: pdf
   citation: 62 O.S. 36
@@ -174,6 +175,7 @@ sources:
   why_relevant: Requires every state agency, board, commission or other unit of state government that owns or licenses computerized personal information to disclose a breach of the security of the system to the Oklahoma residents affected, and to notify the owner when it only maintains the data.
   currency_note: 'Currency, checked 2026-11-12 from the Legislature''s own bytes fetched that day: its statutes index (https://www.oklegislature.gov/osStatuesTitle.html) says ''The Oklahoma Constitution and Oklahoma Statutes were last updated on November 12th, 2026'', and the Title 74 PDF was created 2026-11-11 (Last-Modified Wed, 11 Nov 2026 09:49:20 GMT; 1,453 pages) and prints the 2026 session''s amendments (Laws 2026). The ingester refuses a slice that prints an amendment note with an effective date later than the day it runs, so no section here is a version that has not yet taken effect. OSCN, the other official copy, answered the Fetcher''s requests with a Turnstile challenge (HTTP 201, ''OSCN Turnstile'') and was not used.'
 - id: ok-oac-260-115
+  sha256: "514abd1992c4433a7443600d1a4a16cd14bbaa30afbb00f4f1302c3b84e97b47"
   url: https://oklahoma.gov/content/dam/ok/en/omes/documents/Title260Chapter115.pdf
   format: pdf
   citation: OAC 260:115
@@ -218,6 +220,7 @@ sources:
   found_via: https://oklahoma.gov/omes/services/information-services/is/cybercommand/newsroom/2022/governor-stitt-bans-tiktok-from-state-devices.html (link 'Read the full text of the governor's executive order'); the Governor's March 2023 continuance of 19 orders lists 2022-33
   why_relevant: Orders that no executive branch employee or agency download or use the TikTok application or visit its website on government networks or government-issued devices, and that TikTok be blacklisted from State networks and State-managed devices; framed in its first recital as maintaining the cybersecurity of Oklahoma State government.
 - id: ok-eo-2023-24
+  sha256: "2b88269d5ef6fd34167bc760e2285841dafa5402c09cadf415f9770bb77e67e9"
   url: https://www.sos.ok.gov/documents/executive/2084.pdf
   format: pdf
   citation: Executive Order 2023-24
@@ -1297,6 +1300,7 @@ sources:
   found_via: https://oklahoma.gov/omes/divisions/information-services/about-information-services/policy-and-standards.html (Standards tab, group Security)
   why_relevant: 'A CIO standard in the ''Security'' group of the OMES statewide IT policy and standards library, binding on state agencies under the Information Technology Consolidation and Coordination Act. Its Purpose or Introduction, as printed: This document defines the types of user accounts managed by OMES IS.'
 - id: ok-std-intelligent-transportation-system-standard-confidential
+  sha256: "e1ebcbfb7201bc4d276b427d1c328cdcda1af9b684cb2b959e7b30a2764ee1a2"
   url: https://oklahoma.gov/content/dam/ok/en/omes/documents/intelligent-transportation-syst-confidential-UA.pdf
   format: pdf
   citation: OMES Intelligent Transportation System Standard - CONFIDENTIAL
@@ -1455,6 +1459,7 @@ sources:
   found_via: https://oklahoma.gov/omes/divisions/information-services/about-information-services/policy-and-standards.html (Standards tab, group Network and Servers)
   why_relevant: 'A CIO standard in the ''Network and Servers'' group of the OMES statewide IT policy and standards library, binding on state agencies under the Information Technology Consolidation and Coordination Act. Its Purpose or Introduction, as printed: This document establishes the OMES Linux server distribution standard.'
 - id: ok-std-lottery-technology-standard-confidential
+  sha256: "c7c15ff48e6ad57068004a44566976ef8092002cf4a07019548cf5bdd657b325"
   url: https://oklahoma.gov/content/dam/ok/en/omes/documents/lottery-technology-confidential-UA.pdf
   format: pdf
   citation: OMES Lottery Technology Standard - CONFIDENTIAL
@@ -1667,6 +1672,7 @@ sources:
   found_via: https://oklahoma.gov/omes/divisions/information-services/about-information-services/policy-and-standards.html (Standards tab, group Security)
   why_relevant: 'A CIO standard in the ''Security'' group of the OMES statewide IT policy and standards library, binding on state agencies under the Information Technology Consolidation and Coordination Act. Its Purpose or Introduction, as printed: This document establishes minimum standards for physical security and building life safety systems.'
 - id: ok-std-physical-security-systems-technical-specifications-confidential
+  sha256: "43b1bff6838cbf8f4cc155ee1587f802b56d34f6cbad307a4fa6faf8ca64cbdd"
   url: https://oklahoma.gov/content/dam/ok/en/omes/documents/physical-security-systems-tech-confidential-UA.pdf
   format: pdf
   citation: OMES Physical Security Systems Technical Specifications - CONFIDENTIAL
@@ -2298,6 +2304,7 @@ sources:
   found_via: https://oklahoma.gov/omes/divisions/information-services/about-information-services/policy-and-standards.html (Standards tab, group Workplace Services)
   why_relevant: 'A CIO standard in the ''Workplace Services'' group of the OMES statewide IT policy and standards library, binding on state agencies under the Information Technology Consolidation and Coordination Act. Its Purpose or Introduction, as printed: OMES has an established list of standard hardware configurations to promote the standardization of equipment, improve the security of the state’s computing environment and realize economies-of-scale cost savings in the procurement and maintenance of computing equipment.'
 - id: ok-watch-ai-policy
+  sha256: "8041e600e314a718244cf1a80e688ec3db94248c97fa5d7ce5ad837b0b764b03"
   url: https://oklahoma.gov/ai/policy.html
   format: html
   citation: 'State of Oklahoma: AI policy page'
@@ -2311,6 +2318,7 @@ sources:
   watch_only: true
   why_relevant: 'The state''s AI policy page: links the Use of AI in Oklahoma State Government Standard and states its governance, training and incident reporting duties.'
 - id: ok-watch-it-procurement
+  sha256: "28e15395eaaaab05049938294bbc9071cd5eeb59de56c61cbfa38bd38a687bb9"
   url: https://oklahoma.gov/omes/divisions/information-services/about-information-services/it-procurement.html
   format: html
   citation: 'OMES Information Services: IT Procurement'
@@ -2324,6 +2332,7 @@ sources:
   watch_only: true
   why_relevant: States the CIO's approval authority over IT acquisitions and links the delegation memorandum (seeded), the IT procurement statutes and the security certification form.
 - id: ok-watch-it-procurement-statutes
+  sha256: "6793f3ebd1d7db532f050b84b0153d628b3e412d4db5010e80b65bdfd6402820"
   url: https://oklahoma.gov/omes/services/purchasing/reference-guide/it-procurement-related-statutes.html
   format: html
   citation: 'OMES Purchasing: IT Procurement-Related Statutes in Title 62'
@@ -2337,6 +2346,7 @@ sources:
   watch_only: true
   why_relevant: OMES's own list of the Title 62 sections it treats as IT procurement statutes (34.11.1 to 34.31.2 and 35.4).
 - id: ok-watch-it-statutory-reporting
+  sha256: "910c29fc6def6f90eec72bd826030622f8f0954f17850b81d607c504ab210a3f"
   url: https://oklahoma.gov/omes/divisions/information-services/about-information-services/it-statutory-and-regulatory-reporting.html
   format: html
   citation: 'OMES Information Services: IT Statutory and Regulatory Reporting'
@@ -2350,6 +2360,7 @@ sources:
   watch_only: true
   why_relevant: Links the CIO's reporting requirements memorandum (seeded) and the report forms (left out).
 - id: ok-watch-laws-and-rules
+  sha256: "cf510300081e57b919f8f162d77f6eec32a59ba15e5c20f4fcc6129dffe409d8"
   url: https://oklahoma.gov/omes/about-omes/laws-and-rules.html
   format: html
   citation: 'OMES: Laws & Rules (statutes and administrative rules)'
@@ -2363,6 +2374,7 @@ sources:
   watch_only: true
   why_relevant: OMES's list of its governing statutes and its five Title 260 rule chapters, linking the rule PDFs. Watched for new or withdrawn rule chapters.
 - id: ok-watch-permitted-technology
+  sha256: "6606267de82cc80ad3415bb919ce6300401085fd1c9f953f5cb804a0b3887398"
   url: https://oklahoma.gov/omes/divisions/information-services/cyber-command/cybersecurity-measures/permitted-technology.html
   format: html
   citation: 'OMES Cyber Command: Permitted Technology'
@@ -2376,6 +2388,7 @@ sources:
   watch_only: true
   why_relevant: The live table of technologies permitted on state systems, the list the Permitted Technology Standard works from.
 - id: ok-watch-policy-and-standards
+  sha256: "84b8669492e9a2ce7c3fac92cfcedb8b9a1143477337bd7711deb56ac80bcc64"
   url: https://oklahoma.gov/omes/divisions/information-services/about-information-services/policy-and-standards.html
   format: html
   citation: 'OMES Information Services: Policy & Standards (library index)'
@@ -2389,6 +2402,7 @@ sources:
   watch_only: true
   why_relevant: 'The index of the statewide IT policy and standards library: nine groups of CIO standards, the policies, the statutory duties, and the quarterly unification reports. Watched so the drift run reports additions and removals.'
 - id: ok-watch-prohibited-technology
+  sha256: "c48f176d99fd75d61ef200ec5841a4fb0cf4910964431d6420aeb4ccfe8e17f9"
   url: https://oklahoma.gov/omes/divisions/information-services/cyber-command/cybersecurity-measures/prohibited-technology.html
   format: html
   citation: 'OMES Cyber Command: Prohibited Technology'
@@ -2403,6 +2417,7 @@ sources:
   watch_only: true
   why_relevant: The live table of technologies prohibited on state systems (DeepSeek, added 03/03/2025, and others), the list the Prohibited Technology Standard works from.
 - id: ok-watch-statutes-titles
+  sha256: "5d21e3de40455a7e34bd1818ff45d3597d32640d018504d15803123a126e45f1"
   url: https://www.oklegislature.gov/osStatuesTitle.html
   format: html
   citation: 'Oklahoma Legislature: Oklahoma Statutes by title'

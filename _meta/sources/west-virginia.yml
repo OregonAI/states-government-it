@@ -1087,6 +1087,7 @@ sources:
   identity_text: routine maintenance of its computing assets
   why_relevant: The Office of Technology's patch management procedure for Windows-based systems (security patches, software updates, drivers). The index marks it 'Under Review'; it is still the published procedure, so it is held. The title block (number, title, dates) is in the document's page header, which the Word reader does not read, so identity is checked by a phrase the body prints.
 - id: wv-wvot-po1033
+  sha256: "6d7fbef4ae7ad8460b1cff76433d6643711eb99666d679b48e565e72d28559b1"
   url: https://drive.google.com/uc?export=download&id=1DX8Ix5XazRKL7PsRGlQ8KDLC4yF-wbdB
   format: pdf
   citation: WVOT-PO1033
@@ -1105,6 +1106,7 @@ sources:
   listed_as: WVOT-PO1033 - Acceptable Use of Google Drive Policy - 12/20/2023 - Under Review
   why_relevant: Acceptable use of Google Drive on state accounts (the title on the index; the text is not available). Index marks it 'Under Review'.
 - id: wv-wvot-po2003
+  sha256: "ad67bfb6401c936e4053bde09f4cebce43102a5c5c88247f400083fbc81f067d"
   url: https://drive.google.com/uc?export=download&id=1Z3kcCCy44WknF98YfalG59vUvRbk2AOd
   format: pdf
   citation: WVOT-PO2003
@@ -1123,6 +1125,7 @@ sources:
   listed_as: WVOT-PO2003 - Cybersecurity Risk Assessment Policy - 05/28/2026
   why_relevant: The Cybersecurity Risk Assessment Policy listed on the index (the text is not available).
 - id: wv-wvot-po2004
+  sha256: "b20ec5ccdd1c91246336dadf8887b56950f7f465d78eb4a1d3e36312be57e3e5"
   url: https://drive.google.com/uc?export=download&id=1IXRmfezN30TAO51XCQoaKKPimVAbgsYQ
   format: pdf
   citation: WVOT-PO2004
@@ -1140,6 +1143,7 @@ sources:
   listed_as: WVOT-PO2004 - Audit Logging Policy - 07/06/2026
   why_relevant: The Audit Logging Policy listed on the index (the text is not available).
 - id: wv-wvot-po-computrace
+  sha256: "2602a45db2e4061518ee045cee4ce7808cd2f34294d37474fc906865026d1801"
   url: https://drive.google.com/uc?export=download&id=1Iu1q8Plk-R87ahaVwWW5jKCMIjZRW0fh
   format: pdf
   citation: WVOT-PO? (number not printed on the index)
@@ -1157,6 +1161,7 @@ sources:
   listed_as: WVOT-PO? - Computrace
   why_relevant: A policy the index lists as 'WVOT-PO? - Computrace' with no number or date (the text is not available).
 - id: wv-wvot-pr1002
+  sha256: "dc9f5e8a569e001b07de04060a825a7edafa291b6e96835124dcc2f8f8856b30"
   url: https://drive.google.com/uc?export=download&id=1q5Vk4FtdkIQVZZj0hFpX7Z9Bki90RfAV
   format: pdf
   citation: WVOT-PR1002
@@ -1175,6 +1180,7 @@ sources:
   listed_as: WVOT-PR1002 - Protecting Sensitive Information
   why_relevant: The procedure listed under Procedures as 'Protecting Sensitive Information' (the text is not available).
 - id: wv-wvot-pr1027
+  sha256: "39ce33b7217f77d0d5e4c4c414139b6181b071062708eba59e605690aa51ca39"
   url: https://drive.google.com/uc?export=download&id=1IISvdyKTI0SSD74mPuUtrZSNyrXccl4E
   format: pdf
   citation: WVOT-PR1027
@@ -1227,6 +1233,7 @@ sources:
   listed_as: WVOT-PR1023 - Media Sanitization
   why_relevant: The Media Sanitization procedure listed under Procedures (the text is not available). Rule 163CSR1 covers sanitization of IT equipment.
 - id: wv-wvot-pr1009-2012
+  sha256: "a10aef9057d4e8eef1e4365132213174915d723be12b510a84e15e5086984574"
   url: https://drive.google.com/uc?export=download&id=1uwqBSo4gmkaYTXVQliMME5RoiDd_AEGS
   format: pdf
   citation: WVOT-PR1009 (2012 Vulnerability Scanning)
@@ -1472,6 +1479,7 @@ sources:
   identity_text: 'Procedure No: WVEB-P106.1'
   why_relevant: 'The procedure for removing personally identifiable information from printed documents before they are shared with a third party, including in response to information requests.'
 - id: wv-watch-wvot-policies
+  sha256: "408402cddef295a0d6dc4a83374fb50c57cd9cd2a5a461e2e539550fa27b8a2e"
   url: https://technology.wv.gov/policy-governance/ot-policies
   format: html
   citation: WVOT Policies & Standards
@@ -1484,6 +1492,7 @@ sources:
   watch_only: true
   why_relevant: 'The statewide policy library: Policies, Plans, Procedures, Forms and Miscellaneous Other Publications, each row a Google Drive file with number, title and date. States the policies are issued by the CIO under W. Va. Code 5A-6 and Executive Orders 6-06 and 3-17. A new, removed or re-dated row shows here.'
 - id: wv-watch-wvot-ai
+  sha256: "0da4a0b6e4bc30d47cd11253e7d65f4296bd4bd5b7699307b67e82c55b54e32d"
   url: https://technology.wv.gov/policy-governance/artificial-intelligence
   format: html
   citation: WVOT Artificial Intelligence
@@ -1496,6 +1505,7 @@ sources:
   watch_only: true
   why_relevant: 'The Office''s AI page: the AI Task Force''s agendas and minutes, links to WVOT-PO1034 and WVOT-PO1035, and its lists of approved and prohibited AI software. A change to those lists shows here.'
 - id: wv-watch-wvot-pmo
+  sha256: "74f951d86ff5871fefa7252d41497b978ee5e5edc0aa558c6deb8513c9b9a2a8"
   url: https://technology.wv.gov/policy-governance/project-management
   format: html
   citation: WVOT Project Management
@@ -1508,6 +1518,7 @@ sources:
   watch_only: true
   why_relevant: 'The Project Management Office page: the oversight criteria ($250,000, sensitive data, technical complexity) and the CIO authorization step. Its working documents are on a sign-in extranet.'
 - id: wv-watch-wvot-cio-review
+  sha256: "f9e2db95adb5fb79783330d3307e6990b36d42fdc191314afcff052e39112b71"
   url: https://technology.wv.gov/technology-services_1/cio-review-services
   format: html
   citation: WVOT CIO Review Services
@@ -1521,6 +1532,7 @@ sources:
   watch_only: true
   why_relevant: 'The CIO Review Services page: the CIO review policy (CIO-19-001), the privacy impact assessment form and the cloud SaaS addendum, with the statutory sections cited.'
 - id: wv-watch-wvot-cyber-security
+  sha256: "255595d36a14044473d76358b01b32ca8b58a9ebda3e3c28628afd38d08ff403"
   url: https://technology.wv.gov/technology-services_1/cyber-security
   format: html
   citation: WVOT Cyber Security
@@ -1533,6 +1545,7 @@ sources:
   watch_only: true
   why_relevant: 'The Cybersecurity Office''s page: its services, links to the audit and risk assessment pages, the risk assessment guide and awareness material.'
 - id: wv-watch-code-5a-6
+  sha256: "d2b3d765c95eb80988e9b589a9ea2fe9c9449edd06dfde8e47436e45963ffa38"
   url: https://code.wvlegislature.gov/5A-6/
   format: html
   citation: W. Va. Code ch. 5A, art. 6
@@ -1546,6 +1559,7 @@ sources:
   watch_only: true
   why_relevant: The article's contents page, listing every section with its title. A section added or retitled shows here; a section that is repealed prints its notice in the section's own text, not here.
 - id: wv-watch-code-5a-6b
+  sha256: "955460023132a4ab448be28cdcf34aaf3bbccb778028d58d6ad171aa95ab719d"
   url: https://code.wvlegislature.gov/5A-6B/
   format: html
   citation: W. Va. Code ch. 5A, art. 6B
@@ -1558,6 +1572,7 @@ sources:
   watch_only: true
   why_relevant: The article's contents page, listing every section with its title. A section added or retitled shows here; a section that is repealed prints its notice in the section's own text, not here.
 - id: wv-watch-code-5a-6c
+  sha256: "fb327df79903c271979005ace737633d7c0fcd5e456ba6e15421b0fa877dc4f6"
   url: https://code.wvlegislature.gov/5A-6C/
   format: html
   citation: W. Va. Code ch. 5A, art. 6C
@@ -1570,6 +1585,7 @@ sources:
   watch_only: true
   why_relevant: The article's contents page, listing every section with its title. A section added or retitled shows here; a section that is repealed prints its notice in the section's own text, not here.
 - id: wv-watch-csr-office-of-technology
+  sha256: "12d5adc248140601c645dd5de344aa2b048ef5f1f143dfda85e06753bc649130"
   url: https://apps.sos.wv.gov/adlaw/csr/rule.aspx?agency=Office%20of%20Technology
   format: html
   citation: 'Code of State Rules: Office of Technology (Title 163)'
@@ -1582,6 +1598,7 @@ sources:
   watch_only: true
   why_relevant: 'The Secretary of State''s list of every Office of Technology rule with its type, status and effective date (on 2026-11-12: 163-01, 163-02, 163-03, 163-04, 163-05 Active; amended 163-02 and 163-03 In Progress).'
 - id: wv-watch-governor-executive-orders
+  sha256: "d6c8bcc7ca8b102bcc5bb76cc1910dd5e1ba18fa0ea9935efd3600b3df30c176"
   url: https://governor.wv.gov/executive-orders
   format: html
   citation: Governor's executive orders
@@ -1594,6 +1611,7 @@ sources:
   watch_only: true
   why_relevant: The Governor's list of executive orders (ten on 2026-11-12, Executive Orders 1-25 to 10-25 of January 2025, none on state IT, cybersecurity, data or AI). A new order shows here.
 - id: wv-watch-brim-privacy-policies
+  sha256: "a492339f869b2e2be2ad057a7b067c7c8d907439f0793906d3e2a8fbc0cd7d5c"
   url: https://brim.wv.gov/privacy/privacy-policies
   format: html
   citation: BRIM Privacy Policies

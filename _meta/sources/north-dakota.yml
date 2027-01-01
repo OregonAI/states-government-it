@@ -173,7 +173,7 @@ sources:
   why_relevant: NDIT's guidelines for team members who travel abroad with a state-owned device or a personal device with access to state data (the PDF prints Created 07/05/2022, Revised and Reviewed 08/18/2025). A guideline; seeded because the IT Guidelines page lists it, with the owner decision noted on the AI Guideline.
 
 - id: nd-eo-2026-06
-  sha256: ''
+  sha256: "fe3691420eeff903109a7a79a69cd4df0ce8c8f75fc0f1aaf60787ce35ec700f"
   url: https://www.governor.nd.gov/sites/default/files/documents/Executive%20Order%202026-06%20rescinding%20TikTok%20ban.pdf
   format: pdf
   citation: Executive Order 2026-06
@@ -190,7 +190,7 @@ sources:
   stub_reason: "The PDF is two page images (pdfimages: 1275 x 1650, 150 ppi) carrying a hidden OCR text layer that is garbled (pdftotext reads 'EXECUTTVE ORDER 2026-06', 'Eost Boulevord', 'lnformation', '2O22'), so the layer cannot be mirrored as the text. The shared two-engine OCR procedure refused it on 2026-11-12: ocrmypdf exit 6, PriorOcrFoundError 'page already has text! - aborting', because the file already has a text layer and the shared reader does not pass --force-ocr or --redo-ocr. Tesseract run by hand on the page image read the heading and the body correctly, so the order becomes a document when src/ingest_ocr.py can OCR a PDF that has a bad text layer (SHARED CHANGE NEEDED, not made here) or the Governor publishes a clean copy. Source: the file the Executive Orders page links."
 
 - id: nd-watch-it-policies
-  sha256: ''
+  sha256: "1a4e73ed5d35d89249bf0b4f63aae6fd83353ccf526b9a21c60da1c2711fcc7c"
   url: https://www.ndit.nd.gov/about-us/it-governance/it-policies
   format: html
   citation: 'NDIT page: IT Policies'
@@ -205,7 +205,7 @@ sources:
   watch_only: true
 
 - id: nd-watch-it-guidelines
-  sha256: ''
+  sha256: "3e69f203d1c27c22a7f8b152a1c64fc3ad28316e37ba597837791ba861491bd8"
   url: https://www.ndit.nd.gov/about-us/it-governance/it-guidelines
   format: html
   citation: 'NDIT page: IT Guidelines'
@@ -220,7 +220,7 @@ sources:
   watch_only: true
 
 - id: nd-watch-it-standards
-  sha256: ''
+  sha256: "61c8c677286c573a790f1714f22765f903bd9ba64f156a76c683635ed488869e"
   url: https://www.ndit.nd.gov/about-us/it-governance/it-standards
   format: html
   citation: 'NDIT page: IT Standards'
@@ -235,7 +235,7 @@ sources:
   watch_only: true
 
 - id: nd-watch-it-governance
-  sha256: ''
+  sha256: "461ad1e279f8f8e5e86de8d2d42895dd407815d771b3c4cf93c176e55e8501fb"
   url: https://www.ndit.nd.gov/about-us/it-governance
   format: html
   citation: 'NDIT page: IT Governance'
@@ -265,7 +265,7 @@ sources:
   watch_only: true
 
 - id: nd-watch-executive-orders
-  sha256: ''
+  sha256: "8aa0dfc884dea31ded36488a31f294f2b15688e521653e29ea9f84dc7be15f2a"
   url: https://www.governor.nd.gov/executive-orders
   format: html
   citation: 'Governor page: Executive Orders'
@@ -280,7 +280,7 @@ sources:
   watch_only: true
 
 - id: nd-watch-executive-order-archive
-  sha256: ''
+  sha256: "a4f3349ac063c92ceefd81cbc578d47bb85476367ad6b818893d151c7fc6890e"
   url: https://www.governor.nd.gov/executive-orders/executive-order-archive
   format: html
   citation: 'Governor page: Executive Order Archive'

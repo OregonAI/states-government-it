@@ -205,7 +205,7 @@ sources:
     watch_only: true
     why_relevant: "The Governor's site list of administrative orders of every Governor, newest first (eight pages, 361 orders in the bytes read on 2026-11-11; this is page 1). Alaska's Governors direct state agencies by administrative order; the monthly drift run reports a new order."
   - id: "ak-watch-oit-about"
-    sha256: ""
+    sha256: "9e4673efb0b83511241418232931d1319a6f7bcf4ada391910e0cf8f48f072d0"
     url: "https://oit.alaska.gov/about-us/"
     format: "html"
     citation: "OIT About Us"
@@ -218,7 +218,7 @@ sources:
     watch_only: true
     why_relevant: "The Office of Information Technology's public page that links its establishing order, its strategic plan and its Policy & Planning pages (Security Policies, State Legal Framework), so a change to the public policy links shows in the drift run."
   - id: "ak-watch-oit-site-map"
-    sha256: ""
+    sha256: "1b133fece0ef803e61c34efc1a47e2f1f68d95ac512e1e608575a9fb58be5a74"
     url: "https://oit.alaska.gov/settings/site-map"
     format: "html"
     citation: "OIT site map"
@@ -231,7 +231,7 @@ sources:
     watch_only: true
     why_relevant: "The site map of the Office of Information Technology's public site (home, employee dashboard, news and service announcements, about, contact): a new public page, such as a policy page, appears here."
   - id: "ak-watch-bill-sb38"
-    sha256: ""
+    sha256: "9066bf86d953b1d100ae6824813388bbcfa46a06c995f464581e42d50969cbad"
     url: "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%2038"
     format: "html"
     citation: "SB 38 (34th Legislature)"
@@ -244,7 +244,7 @@ sources:
     watch_only: true
     why_relevant: "The Legislature's status page for SB 38, 'An Act establishing the office of information technology; relating to information technology projects undertaken by state agencies', which would put the office and the CIO in statute. Current status on 2026-11-11: (S) STA then FIN, status date 01/22/2025 (not enacted). The drift run reports its enactment."
   - id: "ak-watch-bill-sb2"
-    sha256: ""
+    sha256: "2b2c1fb7b79d4cbe1a4a64a10d96185bc7e425ab97d7ccf0ef7703d4072c586d"
     url: "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%202"
     format: "html"
     citation: "SB 2 (34th Legislature)"

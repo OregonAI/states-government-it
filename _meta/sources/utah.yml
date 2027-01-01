@@ -77,6 +77,7 @@ sources:
     recheck: monthly
     why_relevant: "Governor's order of 6 October 2026 on state government use of AI: Pro-Human AI principles that agencies must apply, the Department of Government Operations' lead on AI-driven process improvement and technical safeguards against cyberattack and unauthorized AI agents, the State-Endorsed Digital Identity framework, agency duties (AI literacy training, transparency about AI use in processes that affect the public), and DTS duties (training strategy, uniform AI implementation standards). Effective until modified, amended, rescinded or superseded."
   - id: ut-eo-2022-06
+    sha256: "e1d71bda230bb3633d6acb34b7f4d045996538e09a8eedda47440432a179a396"
     url: https://rules.utah.gov/wp-content/uploads/Utah-Executive-Order-No.-2022-06.pdf
     format: pdf
     citation: "Executive Order 2022-06"
@@ -225,6 +226,7 @@ sources:
 
   # ---- Administrative rules of the Division of Technology Services (R895): numbers and titles from fetched bytes, text unreadable (stubs)
   - id: ut-rule-r895-7
+    sha256: "d53efe8715403afbb2c20f2bf4a9cefafba1fdb92aeb1e63131918aabcf06f69"
     url: https://adminrules.utah.gov/Code#R895-7
     format: html
     citation: "Utah Administrative Code R895-7"
@@ -239,6 +241,7 @@ sources:
     stub: true
     stub_reason: "The Office of Administrative Rules' Utah Administrative Code page (https://rules.utah.gov/publications/utah-adm-code/) redirects the Fetcher to the eRules application at https://adminrules.utah.gov/ (HTTP 200, 158,351 bytes): a JavaScript application shell with no rule text; its /Code page is the same shell, and the two rule-page paths tried (/public/rule...) answered HTTP 404. The url is the application's /Code page, whose shell is the same; the #fragment only keeps each seed url unique and is not a rule address. The Office documents no bulk file or API for the code's text (it offers monthly ZIP archives of only the rules changed that month, and annual Index of Changes spreadsheets). The number and title are copied from fetched bytes (cited by DTS Policies 1000-0003 and 5000-0002); the rule's text and current status could not be read."
   - id: ut-rule-r895-3
+    sha256: "d53efe8715403afbb2c20f2bf4a9cefafba1fdb92aeb1e63131918aabcf06f69"
     url: https://adminrules.utah.gov/Code#R895-3
     format: html
     citation: "Utah Administrative Code R895-3"
@@ -253,6 +256,7 @@ sources:
     stub: true
     stub_reason: "The Office of Administrative Rules' Utah Administrative Code page (https://rules.utah.gov/publications/utah-adm-code/) redirects the Fetcher to the eRules application at https://adminrules.utah.gov/ (HTTP 200, 158,351 bytes): a JavaScript application shell with no rule text; its /Code page is the same shell, and the two rule-page paths tried (/public/rule...) answered HTTP 404. The url is the application's /Code page, whose shell is the same; the #fragment only keeps each seed url unique and is not a rule address. The Office documents no bulk file or API for the code's text (it offers monthly ZIP archives of only the rules changed that month, and annual Index of Changes spreadsheets). The number and title are copied from fetched bytes (from the Index of Changes spreadsheets read (rules effective in 2025 and 2026)); the rule's text and current status could not be read."
   - id: ut-rule-r895-4
+    sha256: "d53efe8715403afbb2c20f2bf4a9cefafba1fdb92aeb1e63131918aabcf06f69"
     url: https://adminrules.utah.gov/Code#R895-4
     format: html
     citation: "Utah Administrative Code R895-4"
@@ -267,6 +271,7 @@ sources:
     stub: true
     stub_reason: "The Office of Administrative Rules' Utah Administrative Code page (https://rules.utah.gov/publications/utah-adm-code/) redirects the Fetcher to the eRules application at https://adminrules.utah.gov/ (HTTP 200, 158,351 bytes): a JavaScript application shell with no rule text; its /Code page is the same shell, and the two rule-page paths tried (/public/rule...) answered HTTP 404. The url is the application's /Code page, whose shell is the same; the #fragment only keeps each seed url unique and is not a rule address. The Office documents no bulk file or API for the code's text (it offers monthly ZIP archives of only the rules changed that month, and annual Index of Changes spreadsheets). The number and title are copied from fetched bytes (from the Index of Changes spreadsheets read (rules effective in 2025 and 2026)); the rule's text and current status could not be read."
   - id: ut-rule-r895-5
+    sha256: "d53efe8715403afbb2c20f2bf4a9cefafba1fdb92aeb1e63131918aabcf06f69"
     url: https://adminrules.utah.gov/Code#R895-5
     format: html
     citation: "Utah Administrative Code R895-5"
@@ -281,6 +286,7 @@ sources:
     stub: true
     stub_reason: "The Office of Administrative Rules' Utah Administrative Code page (https://rules.utah.gov/publications/utah-adm-code/) redirects the Fetcher to the eRules application at https://adminrules.utah.gov/ (HTTP 200, 158,351 bytes): a JavaScript application shell with no rule text; its /Code page is the same shell, and the two rule-page paths tried (/public/rule...) answered HTTP 404. The url is the application's /Code page, whose shell is the same; the #fragment only keeps each seed url unique and is not a rule address. The Office documents no bulk file or API for the code's text (it offers monthly ZIP archives of only the rules changed that month, and annual Index of Changes spreadsheets). The number and title are copied from fetched bytes (from the Index of Changes spreadsheets read (rules effective in 2025 and 2026)); the rule's text and current status could not be read."
   - id: ut-rule-r895-8
+    sha256: "d53efe8715403afbb2c20f2bf4a9cefafba1fdb92aeb1e63131918aabcf06f69"
     url: https://adminrules.utah.gov/Code#R895-8
     format: html
     citation: "Utah Administrative Code R895-8"
@@ -295,6 +301,7 @@ sources:
     stub: true
     stub_reason: "The Office of Administrative Rules' Utah Administrative Code page (https://rules.utah.gov/publications/utah-adm-code/) redirects the Fetcher to the eRules application at https://adminrules.utah.gov/ (HTTP 200, 158,351 bytes): a JavaScript application shell with no rule text; its /Code page is the same shell, and the two rule-page paths tried (/public/rule...) answered HTTP 404. The url is the application's /Code page, whose shell is the same; the #fragment only keeps each seed url unique and is not a rule address. The Office documents no bulk file or API for the code's text (it offers monthly ZIP archives of only the rules changed that month, and annual Index of Changes spreadsheets). The number and title are copied from fetched bytes (from the Index of Changes spreadsheets read (rules effective in 2025 and 2026)); the rule's text and current status could not be read."
   - id: ut-rule-r895-14
+    sha256: "d53efe8715403afbb2c20f2bf4a9cefafba1fdb92aeb1e63131918aabcf06f69"
     url: https://adminrules.utah.gov/Code#R895-14
     format: html
     citation: "Utah Administrative Code R895-14"
@@ -311,6 +318,7 @@ sources:
 
   # ---- Index pages to watch (additions, removals and re-links go through seed-list review)
   - id: ut-watch-governor-executive-orders
+    sha256: "14eb9de0b563ab63bf0503d8d843f8de4849495313c6ccb0a166873b347b0aae"
     url: https://governor.utah.gov/executive-orders/
     format: html
     citation: "Governor's executive orders list (governor.utah.gov)"
@@ -323,6 +331,7 @@ sources:
     watch_only: true
     why_relevant: "The Governor's list of executive orders, 2026 back to 2021, with links to the PDFs. A new order on state IT, data or AI shows here."
   - id: ut-watch-rules-executive-documents
+    sha256: "7d8cf5167af1745da1f3f817a1b302ea954fe58311ead475dc82a5ba7e71afb4"
     url: https://rules.utah.gov/publications/executive-documents/
     format: html
     citation: "Executive Documents (Office of Administrative Rules)"
@@ -335,6 +344,7 @@ sources:
     watch_only: true
     why_relevant: "The second official list of the Governor's executive orders, proclamations and declarations (as published in the Utah State Bulletin), with the Leavitt, Walker, Huntsman and Herbert pages linked."
   - id: ut-watch-dts-vendor-policies-folder
+    sha256: "3885233d96089722332e23db8b6f11157c7dad0823bdcd68c282e5b7bc3164a1"
     url: https://drive.google.com/drive/folders/1nCVh71HGjaQG22FpJ3j_P6lOZmulL643?usp=sharing
     format: html
     citation: "DTS Policies for Vendors on Ts&Cs (Google Drive folder)"
@@ -347,6 +357,7 @@ sources:
     watch_only: true
     why_relevant: "The Division's public policy set: ten items on 2026-11-12 (seven live shortcuts, three whose original item is deleted). Linked from https://dts.utah.gov/get-help/. Google serves the page with a per-request nonce, so the drift run may report it changed every time; the entries above are the record."
   - id: ut-watch-rules-index-of-changes
+    sha256: "c5d8719ca056fe4ca42543ebad2afc7aa7d0236c16a6102b4e8d6121bd8fd9c9"
     url: https://rules.utah.gov/publications/index-of-changes/
     format: html
     citation: "Index of Changes (Office of Administrative Rules)"

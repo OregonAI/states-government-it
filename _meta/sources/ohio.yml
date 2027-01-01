@@ -585,6 +585,7 @@ sources:
   why_relevant: 'State of Ohio IT Standard ITS-SEC-02, effective April 29, 2025 (printed on its cover), approved by the State CIO: the minimum information security requirements for all agencies, with NIST SP 800-53 (Revision 4) as the controls framework, and the enterprise controls agencies must implement with DAS OIT.'
   recheck: monthly
 - id: oh-its-sec-03
+  sha256: "7111ce7a2b5a5f87cc83e0903224e1ab680fe928e98015111b06c2023d9773fe"
   url: https://ohid.ohio.gov/wps/myportal/gov/myohio/my-resources/oisp/oisp-services/information-security-privacy-standards/its-sec-03-vulnerability-management
   format: html
   citation: ITS-SEC-03
@@ -600,6 +601,7 @@ sources:
   stub: true
   stub_reason: 'Sign-in only, measured 2026-11-12. The linked address on ohid.ohio.gov answered the Fetcher with HTTP 200 and a 15,770-byte page titled ''ODX Login ...'' (an IBM Security Access Manager sign-in form: ''Username:'', ''Password:''), the same bytes for ITS-SEC-03, -04 and -06. The das.ohio.gov address built from the same pattern as the published standards (/technology-and-strategy/policies/its-sec-03-vulnerability-management) answered 200 with the portal''s ''No content found'' page. No public copy was found on a state host.'
 - id: oh-its-sec-04
+  sha256: "7111ce7a2b5a5f87cc83e0903224e1ab680fe928e98015111b06c2023d9773fe"
   url: https://ohid.ohio.gov/wps/myportal/gov/myohio/my-resources/oisp/oisp-services/information-security-privacy-standards/its-sec-04-data-classification
   format: html
   citation: ITS-SEC-04
@@ -616,6 +618,7 @@ sources:
   stub: true
   stub_reason: 'Sign-in only, measured 2026-11-12. The linked address on ohid.ohio.gov answered the Fetcher with HTTP 200 and a 15,770-byte page titled ''ODX Login ...'' (an IBM Security Access Manager sign-in form: ''Username:'', ''Password:''), the same bytes for ITS-SEC-03, -04 and -06. The das.ohio.gov address built from the same pattern as the published standards (/technology-and-strategy/policies/its-sec-04-data-classification) answered 200 with the portal''s ''No content found'' page. No public copy was found on a state host.'
 - id: oh-its-sec-06
+  sha256: "7111ce7a2b5a5f87cc83e0903224e1ab680fe928e98015111b06c2023d9773fe"
   url: https://ohid.ohio.gov/wps/myportal/gov/myohio/my-resources/oisp/oisp-services/information-security-privacy-standards/its-sec-06-information-security-and-privacy-incident-response
   format: html
   citation: ITS-SEC-06
@@ -694,6 +697,7 @@ sources:
   identity_text: Council Charter
   found_via: the 'Additional Downloads' of https://das.ohio.gov/technology-and-strategy/policies/it-17, which links https://das.ohio.gov/static/technology-strategy/policy/AI Council Charter.pdf; that address (fetched 2026-11-12, 88,134 bytes) is the same file as the dam.assets.ohio.gov address seeded here
 - id: oh-watch-oac-123-3
+  sha256: "8a125540e67773e4a55c6584eb921fcae6537c35d2e112e3c57ca6fe3f50bb0f"
   url: https://codes.ohio.gov/ohio-administrative-code/123:3
   format: html
   citation: OAC title 123:3
@@ -706,6 +710,7 @@ sources:
   why_relevant: 'The Administrative Code''s page for the Office of Information Technology''s title (2 chapters on 2026-11-12: 123:3-1 and 123:3-2). A new chapter raises a review-the-seed-list report.'
   recheck: monthly
 - id: oh-watch-orc-ch125
+  sha256: "b73c41fec8ebdab1947e01fe8c61f2f4d100d73c79097ca31569299fe5a5b02d"
   url: https://codes.ohio.gov/ohio-revised-code/chapter-125
   format: html
   citation: R.C. ch. 125
@@ -719,6 +724,7 @@ sources:
   why_relevant: The chapter that holds R.C. 125.18 (the Office of Information Technology) and 125.183, 125.32 and 125.70 (seeded). A new or renamed section raises a review report. The chapter is mostly procurement and other office services, so it changes often for reasons outside this corpus.
   recheck: monthly
 - id: oh-watch-orc-ch126
+  sha256: "7028cf2beea4afb7ff47c3196841f979d8473b83974a10eacf345709571b08ca"
   url: https://codes.ohio.gov/ohio-revised-code/chapter-126
   format: html
   citation: R.C. ch. 126
@@ -732,6 +738,7 @@ sources:
   why_relevant: The chapter that holds R.C. 126.41 and 126.506 (seeded). A new IT-related section raises a review report.
   recheck: monthly
 - id: oh-watch-das-policies
+  sha256: "accee5026df597ee391a10b301163beb8c5373d072a8ab34991d65ea7d689b8c"
   url: https://das.ohio.gov/technology-and-strategy/policies
   format: html
   citation: DAS Policy Finder
@@ -744,6 +751,7 @@ sources:
   why_relevant: The Department of Administrative Services' statewide policy page (title 'Policy Finder'), the library's index. Its list of policies is drawn by script (the rows are not in the page bytes), so it could not be read row by row; the policies were found from links on the policy pages themselves (see found_via of each). A change to this page raises a review-the-seed-list report; because the page carries portal session and cache tokens it can differ between fetches for reasons outside the list.
   recheck: monthly
 - id: oh-watch-governor-eos
+  sha256: "7e2d2742d11b7ae6f864b975ccf8baaa325656b7c6077f2ce951794cb660f127"
   url: https://governor.ohio.gov/media/executive-orders
   format: html
   citation: Governor executive orders

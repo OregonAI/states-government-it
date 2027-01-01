@@ -696,7 +696,7 @@ sources:
     why_relevant: "The State's information security manual, adopted by Information Security Policy 18-02-NJOIT: the controlling set of security policies, standards and controls for the Executive Branch. The library lists it as 'Statewide Information Security Manual', published 02/06/2024, last reviewed 04/26/26."
 
   - id: "nj-njoit-11-01-p1"
-    sha256: ""
+    sha256: "152cd72b0427811c9f5a95252c3b765054776829f618ec0deff5e9f2acc7a774"
     url: "https://www.nj.gov/it/whatwedo/policylibrary/#11-01-P1-NJOIT"
     format: "html"
     citation: "NJOIT Technology Circular 11-01-P1-NJOIT"
@@ -712,7 +712,7 @@ sources:
     why_relevant: "The procedure for remote access to the Garden State Network that Remote Access Standard 11-01-S1-NJOIT accompanies. The library lists it as '179-01-P1-NJOIT - Remote Access Procedure', published 07/20/2011, last reviewed 03-19-2025."
 
   - id: "nj-treasury-circular-15-05"
-    sha256: ""
+    sha256: "e10c7d865e1bb59be83b4960f888536b25c19a9085ad61db3d2d83b7d36ee85a"
     url: "https://www.nj.gov/infobank/circular/cir1505.pdf"
     format: "pdf"
     citation: "State Circular 15-05-OMB/OIT (Joint Circular)"
@@ -728,7 +728,7 @@ sources:
     why_relevant: "Joint circular of the Office of Management and Budget and the Office of Information Technology on State telephone billing. Listed on the Treasury's circular letters page."
 
   - id: "nj-treasury-circular-15-04"
-    sha256: ""
+    sha256: "31849d603480f4f66aabb91d22d6d67bb5afeb540290fddd851866120ab1cece"
     url: "https://www.nj.gov/infobank/circular/cir1504.pdf"
     format: "pdf"
     citation: "State Circular 15-04-OMB/OIT (Joint Circular)"
@@ -760,7 +760,7 @@ sources:
     why_relevant: "Joint circular of the Division of Property Management and Construction and the Office of Information Technology on minimum communications wiring in State space. Listed on the Treasury's circular letters page."
 
   - id: "nj-treasury-circular-14-12"
-    sha256: ""
+    sha256: "c5bfc48578291958bd7fb6f6fd65d98594af59d32d5267e1a95fb3fbff56dc8b"
     url: "https://www.nj.gov/infobank/circular/cir1412.pdf"
     format: "pdf"
     citation: "State Circular 14-12-DORES/OIT (Joint Circular)"
@@ -776,7 +776,7 @@ sources:
     why_relevant: "Joint circular of the Division of Revenue and Enterprise Services and the Office of Information Technology on retention and disposition of State e-mail. Listed on the Treasury's circular letters page."
 
   - id: "nj-treasury-circular-13-18"
-    sha256: ""
+    sha256: "9dfed471b2cf70356196689ec5f3922043d511a247164242b50baca27eaf9951"
     url: "https://www.nj.gov/infobank/circular/cir1318.pdf"
     format: "pdf"
     citation: "State Circular 13-18-DPP"
@@ -792,7 +792,7 @@ sources:
     why_relevant: "Circular of the Division of Purchase and Property (the number's DPP) on the disposition of excess and surplus computer equipment, by its title the circular that carries out N.J.S.A. 52:27B-67.2 (seeded), which has the storage devices of surplus State computers destroyed. Included by subject, as the four joint circular scans are, not by who signed it. Listed on the Treasury's circular letters page."
 
   - id: "nj-watch-njoit-policy-library"
-    sha256: ""
+    sha256: "152cd72b0427811c9f5a95252c3b765054776829f618ec0deff5e9f2acc7a774"
     url: "https://www.nj.gov/it/whatwedo/policylibrary/"
     format: "html"
     citation: "NJOIT Policy Library"
@@ -806,7 +806,7 @@ sources:
     why_relevant: "The statewide index of NJOIT's policies, procedures, standards, circulars and forms, in sections (Contracts / Business, Enterprise Architecture, Governance, Information Security, Privacy, Technology Circulars, Telecommunications, Web); the watch reports rows added or removed."
 
   - id: "nj-watch-njoit-enterprise-governance"
-    sha256: ""
+    sha256: "45b0604d0947492e3009a38f1b8da405ff4ad073f8d0476df3508968f8e605a6"
     url: "https://www.nj.gov/it/whatwedo/governance/"
     format: "html"
     citation: "NJOIT Enterprise Governance"
@@ -820,7 +820,7 @@ sources:
     why_relevant: "The second NJOIT listing of circulars and standards: Joint Circular 25-OIT-001 and enterprise standards 16-03-S1 to S4, four of which the policy library does not list."
 
   - id: "nj-watch-njoit-sar"
-    sha256: ""
+    sha256: "2415b0b27c13f2b8bc5da11a6a64b5022937b1213720168da994660dddb9b173"
     url: "https://www.nj.gov/it/whatwedo/sar/"
     format: "html"
     citation: "NJOIT System Architecture Review"
@@ -834,7 +834,7 @@ sources:
     why_relevant: "The page that lists the SAR policy (16-05-NJOIT) and procedure (16-05-P1-NJOIT) with the review's templates and process steps."
 
   - id: "nj-watch-governor-executive-orders"
-    sha256: ""
+    sha256: "70bf61a72972f12299c910bd62b3ce211b502f0189d32918b6560f571c993374"
     url: "https://www.nj.gov/infobank/eo/index.html"
     format: "html"
     citation: "Governor's executive orders"
@@ -848,7 +848,7 @@ sources:
     why_relevant: "The index of executive orders by governor; the current governor's list is /infobank/eo/057sherrill/approved/eo_archive.shtml and the previous governor's /infobank/eo/056murphy/approved/eo_archive.shtml. The watch reports a new governor or archive link."
 
   - id: "nj-watch-treasury-circulars"
-    sha256: ""
+    sha256: "c08bfd7a054c5b50a85f13cbeb3582c6f64f53b3384b25c602f928a9c3d28fb1"
     url: "https://www.nj.gov/infobank/circular/"
     format: "html"
     citation: "State circular letters"
@@ -862,7 +862,7 @@ sources:
     why_relevant: "The Treasury's list of circular letters, which carries the joint circulars issued with the Office of Information Technology."
 
   - id: "nj-watch-oit-chapter-17-24-rule-actions"
-    sha256: ""
+    sha256: "ea27175d8c2b6d87c8a004e2d95312e4cb0fe6ec18cc432f182a9f4c51a72ed7"
     url: "https://nj.gov/treasury/rulesamend.shtml"
     format: "html"
     citation: "Treasury proposed rules and amendments"

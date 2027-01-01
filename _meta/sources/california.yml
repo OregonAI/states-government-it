@@ -410,6 +410,7 @@ sources:
     stub_reason: "form or template, kept a stub under the interim practice until the owner decides whether forms enter the corpus (docs/spec.md, Open); the Word file, read 2026-11-11 with the Word reader, is the Project Cost Delegation Accreditation Template: blank profile, contact and portfolio tables whose cells are empty or hold only a '$' for the entity to fill in"
     why_relevant: 'SIMM 15B, Project Cost Delegation Accreditation Template: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-15c
+    sha256: "2eee0011bad6d2c61f7ab7a11b55de98f09a21d51c26186054e11c8d86ec9d8d"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-15C-Project-Cost-Delegation-Historical-Projects-Worksheet.xlsx
     format: xlsx
     citation: SIMM 15C
@@ -423,6 +424,7 @@ sources:
     stub_reason: spreadsheet
     why_relevant: 'SIMM 15C, Project Cost Delegation Historical Projects Worksheet: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-15d
+    sha256: "aa81b97cdf7adc28903846dfd37156aa17bf1208e67948775138d6fdc49bffe9"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-15D-Project-Cost-Delegation-Executive-Transmittal.pdf
     format: pdf
     citation: SIMM 15D
@@ -436,6 +438,7 @@ sources:
     stub_reason: 'form or template: a fill-in document, not an instrument''s text'
     why_relevant: 'SIMM 15D, Project Cost Delegation Executive Transmittal: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-17
+    sha256: "ea546df9c1395e36241c37255dd9fa3549098af286b3918e3c3583257dcf0c7f"
     url: https://www.cdt.ca.gov/policy/simm/simm-17/
     format: html
     citation: SIMM 17
@@ -461,6 +464,7 @@ sources:
     recheck: monthly
     why_relevant: 'SIMM 18, IT Exemptions: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-18a
+    sha256: "3634d49c27a1bee8f30091a6d27c83788b093a9487bc5c11066659d64e86b570"
     url: https://www.cdt.ca.gov/wp-content/uploads/2017/02/SIMM_18B_IT_Contract_Exemption_Request_03072011.xls
     format: xlsx
     citation: SIMM 18A
@@ -500,6 +504,7 @@ sources:
     identity_text: Stage 1 Business Analysis Preparation Instructions
     why_relevant: 'SIMM 19A.1, Preparation Instructions for Stage 1: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19a-2
+    sha256: "2c50d0aeeed0bad5fd80513860de1642fd642acbc9f8d82b6753ba74d5a098ab"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19A.2-Stage-1-Project-Reportability-Assessment-Template.docx
     format: docx
     citation: SIMM 19A.2
@@ -513,6 +518,7 @@ sources:
     stub_reason: "form or template, kept a stub under the interim practice until the owner decides whether forms enter the corpus (docs/spec.md, Open); the Word file, read 2026-11-11 with the Word reader, is the Stage 1 Project Reportability Assessment form: numbered General Information fields answered through 2 'Choose an item' drop-downs and 8 'Click or tap here to enter text' fields"
     why_relevant: 'SIMM 19A.2, Stage 1 Project Reportability Assessment Template: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19a-3
+    sha256: "d95f809f4ce95a2e548485e4da688080c6155b6995b2978abd238e9f1760da43"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19A.3-Stage-1-Business-Analysis.docx
     format: docx
     citation: SIMM 19A.3
@@ -526,6 +532,7 @@ sources:
     stub_reason: "form or template, kept a stub under the interim practice until the owner decides whether forms enter the corpus (docs/spec.md, Open); the Word file, read 2026-11-11 with the Word reader, is the Stage 1 Business Analysis form: numbered fields answered through 11 'Choose an item' drop-downs and 56 'Click or tap here to enter text' fields"
     why_relevant: 'SIMM 19A.3, Stage 1 Business Analysis: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19a-5
+    sha256: "2c8f6626db82190b18b8c0dc2ab63187d28c0b9f0a9597d3568114f580c6ee49"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19A.5-Portfolio-Report-PDL.xlsx
     format: xlsx
     citation: SIMM 19A.5
@@ -552,6 +559,7 @@ sources:
     identity_text: Stage 2 Alternatives Analysis Version 3.0.3 Preparation Instructions
     why_relevant: 'SIMM 19B.1, Preparation Instructions for Stage 2: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19b-2
+    sha256: "9e28f8d282aba48e4ab63abd3f50463b2e82c65f45393a974dd76767bd84d5a5"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19B.2-Stage-2-Alternatives-Analysis-Template.docx
     format: docx
     citation: SIMM 19B.2
@@ -565,6 +573,7 @@ sources:
     stub_reason: "form or template, kept a stub under the interim practice until the owner decides whether forms enter the corpus (docs/spec.md, Open); the Word file, read 2026-11-11 with the Word reader, is the Stage 2 Alternatives Analysis form: fields answered through 46 'Choose an item' drop-downs and 115 'Click or tap here to enter text' fields"
     why_relevant: 'SIMM 19B.2, Stage 2 Alternatives Analysis Template: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19b-3
+    sha256: "b3bca540251991f59abc0ae26c49ef50e80880e966a2a543a28fad1390d9c7f5"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19B.3-Stage-2-Midlevel-Solution-Requirements-Template.xlsm
     format: xlsx
     citation: SIMM 19B.3
@@ -591,6 +600,7 @@ sources:
     identity_text: STP PAL Procurement Assessment Version 3.0.1 Preparation Instructions
     why_relevant: 'SIMM 19B.4, Procurement Assessment Form Instructions: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19b-5
+    sha256: "0c0b47de3135bd4ccc7bb166317e478a6b348f982d7f9f350341497cb8f59b98"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19B.5-STP-Procurement-Assessment-Form.docx
     format: docx
     citation: SIMM 19B.5
@@ -617,6 +627,7 @@ sources:
     identity_text: Stage 3 Solution Analysis Version 3.0.1 Preparation Instructions
     why_relevant: 'SIMM 19C.1, Preparation Instructions for Stage 3: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19c-2
+    sha256: "073ced7a340a513bc344e30e747e8848813e34ba401b8f08b26f25c42316700f"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19C.2-Stage-3-Solution-Analysis-Template.docx
     format: docx
     citation: SIMM 19C.2
@@ -630,6 +641,7 @@ sources:
     stub_reason: "form or template, kept a stub under the interim practice until the owner decides whether forms enter the corpus (docs/spec.md, Open); the Word file, read 2026-11-11 with the Word reader, is the Stage 3 Solution Analysis form: fields answered through 20 'Choose an item' drop-downs and 34 'Click or tap here to enter text' fields"
     why_relevant: 'SIMM 19C.2, Stage 3 Solution Analysis Template: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19c-3
+    sha256: "b7fccbc3e518fa77a4a973a41c8d6c967642c2df75364b8d6d42ad22df408892"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19C.3-Stage-3-Solution-Requirements-Template.xlsm
     format: xlsx
     citation: SIMM 19C.3
@@ -656,6 +668,7 @@ sources:
     identity_text: Stage 4 Project Readiness and Approval Version 3.0.3 Preparation Instructions
     why_relevant: 'SIMM 19D.1, Preparation Instructions for Stage 4: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19d-2
+    sha256: "610a85001b0c5200c9311cf3b0bcdcac5ec4130b5fe2fe5e2cbc4426673e1429"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19D.2-Stage-4-Project-Readiness-and-Approval-Template.docx
     format: docx
     citation: SIMM 19D.2
@@ -682,6 +695,7 @@ sources:
     identity_text: Project Delegation Request Preparation Instructions
     why_relevant: 'SIMM 19E.1, Preparation Instructions: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19e-2
+    sha256: "20a3fd26572cc2342a7b2b7c210d11888d9b6b0f4bb5aa90353bc63090d01fd7"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19E.2-Project-Delegation-Request-Form-ADA-Compliant.docx
     format: docx
     citation: SIMM 19E.2
@@ -708,6 +722,7 @@ sources:
     identity_text: Financial Analysis Worksheets Preparation Instructions
     why_relevant: 'SIMM 19F.1, Preparation Instructions: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19f-2
+    sha256: "816242bca5464ff94dd20844c4b5d368223e6a4f84fe623bcb4c4d572782de2e"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19F.2-Financial-Analysis-Worksheets-Template.xlsx
     format: xlsx
     citation: SIMM 19F.2
@@ -721,6 +736,7 @@ sources:
     stub_reason: spreadsheet
     why_relevant: 'SIMM 19F.2, Financial Analysis Worksheets Template: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19g-1
+    sha256: "b0b9e43068587a1dad27cb95cb5d603fa2b328257d53168a2ac43c4ed22b0965"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19G.1-Project-Approval-Exectuive-Transmittal-Template-PAL.pdf
     format: pdf
     citation: SIMM 19G.1
@@ -734,6 +750,7 @@ sources:
     stub_reason: 'form or template: a fill-in document, not an instrument''s text'
     why_relevant: 'SIMM 19G.1, Project Approval Executive Transmittal Template: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19h-framework
+    sha256: "b94193809cc7186fbf0ba886da56afc917859e6f829bfd69cd883a7db8268d1d"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19H-PDL-High-Level-Flow.pdf
     format: pdf
     citation: SIMM 19H
@@ -747,6 +764,7 @@ sources:
     stub_reason: 'the PDF is a one-page process diagram (pdftotext extracts 4 words). Read by OCR on 2026-11-11 it yields only box labels (Submit, IT Project Journey, Executive Transmittal, ...) with no sentences or reading order, which is not the text of an instrument; it stays a stub rather than a document of fragments'
     why_relevant: 'SIMM 19H, Project Delivery Lifecycle (PDL) Framework: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19h-transmittal
+    sha256: "b9f3b0b187c76fb58dd8962b32efb2d7cafdc165dc6fafa47418b8461c253a6d"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19H-Project-Delivery-Lifecycle-Executive-Transmittal.pdf
     format: pdf
     citation: SIMM 19H Transmittal
@@ -760,6 +778,7 @@ sources:
     stub_reason: 'form or template: a fill-in document, not an instrument''s text'
     why_relevant: 'SIMM 19H Transmittal, Project Delivery Lifecycle Executive Transmittal: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-19h-workbook
+    sha256: "484b5ad6bd214467a46a6e6ca9c1b82b124f4e6c8b9fdf1e0fbccdfe883ae2f0"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-19H-Project-delivery-lifecycle-workbook.xlsx
     format: xlsx
     citation: SIMM 19H Workbook
@@ -786,6 +805,7 @@ sources:
     identity_text: COTS/SaaS Acquisition Information Form Preparation Instructions
     why_relevant: 'SIMM 22A, COTS/SaaS Acquisition Information Preparation Instructions: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-22b
+    sha256: "1948be7fc863e87b1d5c672a7fc74234e40ac7dc9dd7058fe6cd3905b0baba10"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-22B-COTS-SaaS-Acquisition-Information-Form.pdf
     format: pdf
     citation: SIMM 22B
@@ -812,6 +832,7 @@ sources:
     identity_text: IT Accessibility Resource Guide
     why_relevant: 'SIMM 25A, Information Technology Accessibility Resource Guide: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-25b
+    sha256: "7756f5d08060510ecde6608ca48b8c17c2663e03b77aefae9f8859ea2984bd00"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-25B-Web-Accessibility-Certificate.pdf
     format: pdf
     citation: SIMM 25B
@@ -838,6 +859,7 @@ sources:
     identity_text: Special Project Report Preparation Instructions
     why_relevant: 'SIMM 30, SPR Instructions: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-30a
+    sha256: "cdb573a07a5b91ae96b3c056a2a8ba3bd9b0f93060ae1b43155ebd56a34bdeba"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-30A-Special-Project-Report-Transmittal-Template.pdf
     format: pdf
     citation: SIMM 30A
@@ -851,6 +873,7 @@ sources:
     stub_reason: 'form or template: a fill-in document, not an instrument''s text'
     why_relevant: 'SIMM 30A, SPR Executive Approval Transmittal: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-30b
+    sha256: "eb4fc295ddcfa8e0f34ef4dcaa2ad341b5467167b8f79c4be952bc0f92be6b90"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-30B-Project-Summary-Package.docx
     format: docx
     citation: SIMM 30B
@@ -877,6 +900,7 @@ sources:
     identity_text: Special Project Report Economic Analysis Workbook Package Instructions
     why_relevant: 'SIMM 30C, SPR Economic Analysis Workbook (EAW) Package Instructions: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-30c-eaw
+    sha256: "42ecb23db42ef07365c98c57e6a645b9188f002680137c42e90f43d8b33213f6"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-30C-EAW-Worksheets.xlsx
     format: xlsx
     citation: SIMM 30C EAW Worksheets
@@ -890,6 +914,7 @@ sources:
     stub_reason: spreadsheet
     why_relevant: 'SIMM 30C EAW Worksheets, EAW Worksheets: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-30c-eaw-extended
+    sha256: "43bf4bace8185799704b65b2480eaea49cda8582e30528d611ba5eb259c84968"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-30C-Extended-EAW-Worksheets.xlsx
     format: xlsx
     citation: SIMM 30C EAW Worksheets Extended
@@ -903,6 +928,7 @@ sources:
     stub_reason: spreadsheet
     why_relevant: 'SIMM 30C EAW Worksheets Extended, EAW Worksheets – Extended: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-30c-sample
+    sha256: "816cc83145db0b303f9f9a56a0c895c86e0dab93210c21e8784bfd1c20c1f93a"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-30C-Sample.xlsx
     format: xlsx
     citation: SIMM 30C Sample Worksheets
@@ -916,6 +942,7 @@ sources:
     stub_reason: spreadsheet
     why_relevant: 'SIMM 30C Sample Worksheets, Sample Worksheets: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-30c-sample-extended
+    sha256: "9229d7aa68d168e56fd1fc4cadbd8a98c6307c9d057b06be46ccdb24d4e735a5"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-30C-Extended-Sample.xlsx
     format: xlsx
     citation: SIMM 30C Sample Worksheets Extended
@@ -966,6 +993,7 @@ sources:
     identity_text: Information Technology Project Oversight Framework
     why_relevant: 'SIMM 45, IT Project Oversight Framework: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-45a
+    sha256: "4271cdbc67e090eadbeb7fe462ccf84edd49c1a2a574e015fee6ca991cf06968"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-45A-Independent-Verification-Validation-Statement-of-Work-Template.docx
     format: docx
     citation: SIMM 45A
@@ -979,6 +1007,7 @@ sources:
     stub_reason: "form or template, kept a stub under the interim practice until the owner decides whether forms enter the corpus (docs/spec.md, Open); the Word file, read 2026-11-11 with the Word reader, is a model Independent Verification and Validation Statement of Work (14,797 words, 166 lines with shall or must) that a state entity adapts into its own procurement, with blank exhibits (Work Authorization Form, Personnel Change Order Request Form, Deliverable Acceptance Document, Cost Worksheet). It is the closest case to the model Generative AI Contract Clauses that DES publishes and this corpus ingests (wa-des-genai-contract-clauses): both are model contract text, so where the line between a model instrument and a template falls is the owner's to draw (noted in docs/spec.md, Open)"
     why_relevant: 'SIMM 45A, Independent Verification & Validation (IV&V) Statement of Work (SOW) Template: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-45c
+    sha256: "c84784e3c38c49c16d420affa45761fb395e417306db60c92e3ade2a731b7bd9"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-45-Appendix-C-Complexity-Assessment.xlsx
     format: xlsx
     citation: SIMM 45 Appendix C
@@ -992,6 +1021,7 @@ sources:
     stub_reason: spreadsheet
     why_relevant: 'SIMM 45 Appendix C, Complexity Assessment: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-45e
+    sha256: "6e5c2c81bde8b1bbf31a037df715af09a15d23c008ecf68ed312b0aaa88ddcfb"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-45-Appendix-E-Project-Status-Reports-Template.docx
     format: docx
     citation: SIMM 45 Appendix E
@@ -1018,6 +1048,7 @@ sources:
     identity_text: Project Status Reports – Preparation Instructions
     why_relevant: 'SIMM 45 Appendix F, Project Status Reports Preparation Instructions: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-45g
+    sha256: "986da3413be5a0fa9dfb2f6d1f923220445419417d1860fd2edddff68fce7f80"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-45-Appendix-G-Independent-Project-Oversight-Report-Template.docx
     format: docx
     citation: SIMM 45 Appendix G
@@ -1031,6 +1062,7 @@ sources:
     stub_reason: "form or template, kept a stub under the interim practice until the owner decides whether forms enter the corpus (docs/spec.md, Open); the Word file, read 2026-11-11 with the Word reader, is a template of [Project Name], [Project Number], [Department Name] style placeholders (20 bracketed placeholders) and 19 'Choose an item' fields"
     why_relevant: 'SIMM 45 Appendix G, Independent Project Oversight Report Template: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-45h
+    sha256: "bc30c9b163f454723b1c1482becfc1d25ab0a70e27eac7693e735dd16559737b"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-45-Appendix-H-Project-Delivery-Lifecyle-Project-Status-Report.docx
     format: docx
     citation: SIMM 45 Appendix H
@@ -1044,6 +1076,7 @@ sources:
     stub_reason: "form or template, kept a stub under the interim practice until the owner decides whether forms enter the corpus (docs/spec.md, Open); the Word file, read 2026-11-11 with the Word reader, is the Project Status Report (PSR) form: a blank Key Information table, Yes/No answer cells, 6 check-box items and a 'Click here to enter text.' field"
     why_relevant: 'SIMM 45 Appendix H, Project Delivery Lifecycle Project Status Report: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-50-template
+    sha256: "e061e197d3f88def2a39251c39be108035c0171fb328b3b51543263f9d0ed02c"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-50-PIER-Template.docx
     format: docx
     citation: SIMM 50
@@ -1057,6 +1090,7 @@ sources:
     stub_reason: "form or template, kept a stub under the interim practice until the owner decides whether forms enter the corpus (docs/spec.md, Open); the Word file, read 2026-11-11 with the Word reader, is the Post Implementation and Evaluation Report (PIER) template: 172 'Click or tap here to enter text' fields, 11 bracketed placeholders and 4 check-box items"
     why_relevant: 'SIMM 50, Post Implementation Evaluation Report Template: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-50-worksheets
+    sha256: "5fc7809d318e214cd2cefb75f04714eddc3ec11fb4b3909bdf4d27c7c14bea6e"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-50-PIER-Cost-Worksheets.xlsx
     format: xlsx
     citation: SIMM 50 Cost Worksheets
@@ -1082,6 +1116,7 @@ sources:
     recheck: monthly
     why_relevant: 'SIMM 55A, IT Cost Report Instructions: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-55b
+    sha256: "2846cc0f0f4a6a521e94341627aeaa54a3b1e4f0eee39ec10839f4bfea9ddad4"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-55B-IT-Cost-Report-Template.xlsx
     format: xlsx
     citation: SIMM 55B
@@ -1095,6 +1130,7 @@ sources:
     stub_reason: spreadsheet
     why_relevant: 'SIMM 55B, IT Cost Report Template: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-55c
+    sha256: "d2739109f6f566ed251b8400b2ebb1e4ccad7d477429ece1e5446d7a20547297"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-55C-IT-Cost-Report-Transmittal.pdf
     format: pdf
     citation: SIMM 55C
@@ -1134,6 +1170,7 @@ sources:
     identity_text: ST-CEAF Glossary
     why_relevant: 'SIMM 58C, Enterprise Architecture Glossary: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-60a
+    sha256: "59826aec2af54c0ad06c4e6a2fc23493318c134bf0fd074c4582a9c407844dd0"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-60A-AIMS-Transmittal.pdf
     format: pdf
     citation: SIMM 60A
@@ -1147,6 +1184,7 @@ sources:
     stub_reason: 'form or template: a fill-in document, not an instrument''s text'
     why_relevant: 'SIMM 60A, Transmittal Letter: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-60b
+    sha256: "0b956e9d34332bf8807845aee400306c10b72cf1f0f2e5d7d8bb8474fe360ffe"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-60B-AIMS-Certification.pdf
     format: pdf
     citation: SIMM 60B
@@ -1185,6 +1223,7 @@ sources:
     recheck: monthly
     why_relevant: 'SIMM 71A, Certification of Compliance with IT Policies Preparation Instructions: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-71b
+    sha256: "9b225981038f43f2e24592f7a64427d32dc5c9b0f9192e416689fcab9016398a"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-71B-GenAI-Certification-of-Compliance-with-IT-Policies-Template.pdf
     format: pdf
     citation: SIMM 71B
@@ -1198,6 +1237,7 @@ sources:
     stub_reason: 'form or template: a fill-in document, not an instrument''s text'
     why_relevant: 'SIMM 71B, Certification of Compliance with IT Policies Template: an item of the SIMM''s policies, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-80
+    sha256: "52156a1b433f197c9a37549bf34fa83073169cf80be734b4ec3f780e1b7ed125"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-80-SMP-Statement-of-Compliance.pdf
     format: pdf
     citation: SIMM 80
@@ -1223,6 +1263,7 @@ sources:
     recheck: monthly
     why_relevant: 'SIMM 5300-B, Foundational Framework: an item of the Office of Information Security''s information security series (SIMM 5300), the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-5300-b-workbook
+    sha256: "d8d5bcc541c552485197d460df8f6d0d00d47aac05836821b410c4e3431f00d6"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-5300-B-Foundational-Framework.xlsm
     format: xlsx
     citation: SIMM 5300-B Workbook
@@ -1236,6 +1277,7 @@ sources:
     stub_reason: "macro-enabled spreadsheet (.xlsm; the corpus format list has no xlsm, so format says xlsx, the nearest, and the file is not an xlsx the toolkit can read)"
     why_relevant: 'SIMM 5300-B Workbook, Foundational Framework: an item of the Office of Information Security''s information security series (SIMM 5300), the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-5300-c
+    sha256: "9b43e34909fa6e3b2cf1571d18813f7965bd85d5633c7f56ce223540da21febb"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-5300-C-CACybersecurity-Maturity-Metrics.xlsx
     format: xlsx
     citation: SIMM 5300-C
@@ -1274,6 +1316,7 @@ sources:
     identity_text: 'SIMM 5305-B: Risk Register'
     why_relevant: 'SIMM 5305-B, Risk Register and Plan of Action and Milestones Instructions: an item of the Office of Information Security''s information security series (SIMM 5300), the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-5305-c-worksheet
+    sha256: "9b7dde2cf3f8d3408cb98c6a460253458fd232913e11945bb3499c4b8fbcc899"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-5305-C-Risk-Register-and-Plan-of-Action-and-Milestones-POAM-Worksheet.xlsx
     format: xlsx
     citation: SIMM 5305-C
@@ -1287,6 +1330,7 @@ sources:
     stub_reason: spreadsheet
     why_relevant: 'SIMM 5305-C, Risk Register and Plan of Action and Milestones Worksheet: an item of the Office of Information Security''s information security series (SIMM 5300), the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-5305-c-certification
+    sha256: "90aa56bc154d64aa72b0445f683232be2ba28853358ee505555e45d4adbcdad3"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-5305-C-Risk-Register-and-Plan-of-Action-and-Milestones-POAM-Certification.pdf
     format: pdf
     citation: SIMM 5305-C Certification
@@ -1411,6 +1455,7 @@ sources:
     recheck: monthly
     why_relevant: 'SIMM 5325-A, Technology Recovery Plan Instructions: an item of the Office of Information Security''s information security series (SIMM 5300), the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-5325-b
+    sha256: "804d1646a52957ddf26bd461fb7e6c39509a9d83f72cf230640ec2f1be21fe2c"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-5325-B-Technology-Recovery-Plan-Certification.pdf
     format: pdf
     citation: SIMM 5325-B
@@ -1424,6 +1469,7 @@ sources:
     stub_reason: 'form or template: a fill-in document, not an instrument''s text'
     why_relevant: 'SIMM 5325-B, Technology Recovery Program Certification: an item of the Office of Information Security''s information security series (SIMM 5300), the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-5330-a
+    sha256: "ecaad93fc39b143ada5e171391443a08d459bfcc777be9c7f4f79e24f94dc7ff"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-5330-A-Designation-Letter.pdf
     format: pdf
     citation: SIMM 5330-A
@@ -1437,6 +1483,7 @@ sources:
     stub_reason: 'form or template: a fill-in document, not an instrument''s text (the letter a state entity completes; its instructions are SIMM 5330-D)'
     why_relevant: 'SIMM 5330-A, Designation Letter: an item of the Office of Information Security''s information security series (SIMM 5300), the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-5330-b
+    sha256: "9ad4f7fb28078a30ed69fb8524d5448cc15f67ac98e5a0903979049d6df366a6"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-5330-B-Information-Security-and-Privacy-Program-Compliance-Certification.pdf
     format: pdf
     citation: SIMM 5330-B
@@ -1474,6 +1521,7 @@ sources:
     recheck: monthly
     why_relevant: 'SIMM 5330-D, Designation Letter Instructions: an item of the Office of Information Security''s information security series (SIMM 5300), the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-5330-f
+    sha256: "3cf1955c1373fcc1cee6d8b5fd7db057a21f854d1af1b024f6c3fe50c3494942"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-5330-F-Information-Security-and-Privacy-Program-Compliance-Certification-for-Independents-and-Constitutionals.pdf
     format: pdf
     citation: SIMM 5330-F
@@ -1524,6 +1572,7 @@ sources:
     identity_text: Continuous Security Monitoring and Event Management Standard
     why_relevant: 'SIMM 5335-B, Continuous Monitoring and Event Management Standard: an item of the Office of Information Security''s information security series (SIMM 5300), the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-5335-c
+    sha256: "e86f38c4f14e400de668f7d1cb2df5dad21bd66e548f254725fac8ebbad5e0b7"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-5335-C-MITRE-ATTCK-Framework.xlsx
     format: xlsx
     citation: SIMM 5335-C
@@ -1585,6 +1634,7 @@ sources:
     recheck: monthly
     why_relevant: 'SIMM 5350-A, Zero Trust Architecture Standard: an item of the Office of Information Security''s information security series (SIMM 5300), the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-5350-b
+    sha256: "cd98fe2bdffe98f1ae0b0f365760278f7c0b7ff31e6fa067c881ffdb0c2623c0"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-5350-B-Zero-Trust-Architecture-Roadmap.xlsx
     format: xlsx
     citation: SIMM 5350-B
@@ -1634,6 +1684,7 @@ sources:
     recheck: monthly
     why_relevant: 'SIMM 5360-A, Telework and Remote Access Security Standard: an item of the Office of Information Security''s information security series (SIMM 5300), the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-5360-b
+    sha256: "54a49cdb4fa4a9ab0cadabbc2a63b9e19407bf82dc03b2502b8e0b3c53bf9dae"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-5360-B-Remote-Access-Agreement.pdf
     format: pdf
     citation: SIMM 5360-B
@@ -1744,6 +1795,7 @@ sources:
     recheck: monthly
     why_relevant: 'SIMM 150, Generative Artificial Intelligence Risk Assessment for General Office Productivity: an item of the SIMM''s guidelines, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-158
+    sha256: "ad010dfed48893a169870102d2d7b2c1e25f86a305618b52cee7e2ad452171b9"
     url: https://www.cdt.ca.gov/services/ea-home/
     format: html
     citation: SIMM 158
@@ -1781,6 +1833,7 @@ sources:
     recheck: monthly
     why_relevant: 'SIMM 170A, General Requirements Guidelines: an item of the SIMM''s guidelines, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-170a-exhibit-a
+    sha256: "6fb05c78de32b6d1f61876ef97bc36ccc2b8d6453aded2bb6e3d8e21ec18661f"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-170A-Exhibit-A-Strong-Requirement-Samples.pdf
     format: pdf
     citation: SIMM 170A Exhibit A
@@ -1806,6 +1859,7 @@ sources:
     recheck: monthly
     why_relevant: 'SIMM 170B, Project Requirements Development Instructions: an item of the SIMM''s guidelines, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-170b-exhibit-b1
+    sha256: "43e31b2fbe412c1c2dd84916c78adacf6b472da9795196f16acfba2744bb6afc"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-170B-Exhibit-B1-Expanded-Requirements-Sample.pdf
     format: pdf
     citation: SIMM 170B Exhibit B1
@@ -1819,6 +1873,7 @@ sources:
     stub_reason: 'sample exhibit: example or template material, not the guideline''s text'
     why_relevant: 'SIMM 170B Exhibit B1, Expanded Requirements Sample: an item of the SIMM''s guidelines, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-170b-exhibit-b2
+    sha256: "f86c6040eecc272603ea48d2d406b308758ca9c7b3fecb3fe3a1a3ead77191bf"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-170B-Exhibit-B2-Expanded-Requirements-Sample.pdf
     format: pdf
     citation: SIMM 170B Exhibit B2
@@ -1832,6 +1887,7 @@ sources:
     stub_reason: 'sample exhibit: example or template material, not the guideline''s text'
     why_relevant: 'SIMM 170B Exhibit B2, Expanded Requirements Sample: an item of the SIMM''s guidelines, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-170b-exhibit-b3
+    sha256: "11f6438eed81cbf277233705e4553b2db6498590af7832847d09334505e68394"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-170B-Exhibit-B3-Expanded-Requirements-Sample.pdf
     format: pdf
     citation: SIMM 170B Exhibit B3
@@ -1845,6 +1901,7 @@ sources:
     stub_reason: 'sample exhibit: example or template material, not the guideline''s text'
     why_relevant: 'SIMM 170B Exhibit B3, Expanded Requirements Sample: an item of the SIMM''s guidelines, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-170b-exhibit-c
+    sha256: "7582fd53ab52110fdd41e72ca38ffd465c3ece3a9d099590ebae9a528b12069e"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-170B-Exhibit-C-Glossary-Sample.pdf
     format: pdf
     citation: SIMM 170B Exhibit C
@@ -1858,6 +1915,7 @@ sources:
     stub_reason: 'sample exhibit: example or template material, not the guideline''s text'
     why_relevant: 'SIMM 170B Exhibit C, Glossary Sample: an item of the SIMM''s guidelines, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-170b-exhibit-d
+    sha256: "ff87b0e0514c1102a6ae3d479b363649b2c8470f0d79289c2feb727228a4613f"
     url: https://www.cdt.ca.gov/wp-content/uploads/policy/simm/SIMM-170B-Exhibit-D-Requirements-Development-Workflow.pdf
     format: pdf
     citation: SIMM 170B Exhibit D
@@ -1883,6 +1941,7 @@ sources:
     recheck: monthly
     why_relevant: 'SIMM 180, Statement of Work (SOW) Guidelines: an item of the SIMM''s guidelines, the California Department of Technology''s library of statewide IT policies, standards, instructions, forms and templates.'
   - id: ca-simm-5300-a
+    sha256: "32cb990ff60366f7d203ba5651b3e3eac8e1cbdb3a2046bc01f82851af1fd88d"
     url: https://www.cdt.ca.gov/policy/simm/simm-5300/
     format: html
     citation: SIMM 5300-A
@@ -3025,6 +3084,7 @@ sources:
     ocr: true   # a scan with no text layer: read by the two-engine OCR procedure
     why_relevant: 'Executive Order N-04-19, ''Innovation Procurement Sprint'': an executive order of the Governor of California; the order''s own text is the PDF the Governor''s website publishes.'
   - id: ca-eo-s-03-10
+    sha256: "4cda48948ff0d619e95d0cfed4cf998f52ada5a100e069ef048adda0dd81c596"
     url: https://www.cdt.ca.gov/policy/executive-orders-related-to-it/#S-03-10
     format: html
     citation: Executive Order S-03-10
@@ -3038,6 +3098,7 @@ sources:
     stub_reason: 'no official text could be fetched: the url is the CDT list of executive orders related to IT (the #fragment only keeps this entry''s url unique; the page has no such anchor), which names the order (number, date 2/9/2010, title) and links no order; the State Library list of executive orders (https://www.library.ca.gov/government-publications/executive-orders/) answers HTTP 403 to the Fetcher with its curl transport, and the Governor''s current and archive sites do not hold the order. Whether the order is still in force is not known'
     why_relevant: 'Executive Order S-03-10 (2/9/2010 per the CDT list), ''Information Technology (IT) Expenditure Reporting and IT Officers'': an executive order of the Governor of California listed on the Department of Technology''s page of executive orders related to IT.'
   - id: ca-eo-s-16-04
+    sha256: "4cda48948ff0d619e95d0cfed4cf998f52ada5a100e069ef048adda0dd81c596"
     url: https://www.cdt.ca.gov/policy/executive-orders-related-to-it/#S-16-04
     format: html
     citation: Executive Order S-16-04
@@ -3051,6 +3112,7 @@ sources:
     stub_reason: 'no official text could be fetched: the url is the CDT list of executive orders related to IT (the #fragment only keeps this entry''s url unique; the page has no such anchor), which names the order (number, date 9/16/2004, title) and links no order; the State Library list of executive orders (https://www.library.ca.gov/government-publications/executive-orders/) answers HTTP 403 to the Fetcher with its curl transport, and the Governor''s current and archive sites do not hold the order. Whether the order is still in force is not known'
     why_relevant: 'Executive Order S-16-04 (9/16/2004 per the CDT list), ''Peer-to-Peer'': an executive order of the Governor of California listed on the Department of Technology''s page of executive orders related to IT.'
   - id: ca-eo-s-13-04
+    sha256: "4cda48948ff0d619e95d0cfed4cf998f52ada5a100e069ef048adda0dd81c596"
     url: https://www.cdt.ca.gov/policy/executive-orders-related-to-it/#S-13-04
     format: html
     citation: Executive Order S-13-04
@@ -3064,6 +3126,7 @@ sources:
     stub_reason: 'no official text could be fetched: the url is the CDT list of executive orders related to IT (the #fragment only keeps this entry''s url unique; the page has no such anchor), which names the order (number, date 8/24/2004, title) and links no order; the State Library list of executive orders (https://www.library.ca.gov/government-publications/executive-orders/) answers HTTP 403 to the Fetcher with its curl transport, and the Governor''s current and archive sites do not hold the order. Whether the order is still in force is not known'
     why_relevant: 'Executive Order S-13-04 (8/24/2004 per the CDT list), ''Data Center Consolidation and Information Technology Realignment'': an executive order of the Governor of California listed on the Department of Technology''s page of executive orders related to IT.'
   - id: ca-eo-d-59-02
+    sha256: "4cda48948ff0d619e95d0cfed4cf998f52ada5a100e069ef048adda0dd81c596"
     url: https://www.cdt.ca.gov/policy/executive-orders-related-to-it/#D-59-02
     format: html
     citation: Executive Order D-59-02
@@ -3077,6 +3140,7 @@ sources:
     stub_reason: 'no official text could be fetched: the url is the CDT list of executive orders related to IT (the #fragment only keeps this entry''s url unique; the page has no such anchor), which names the order (number, date 7/1/2002, title) and links no order; the State Library list of executive orders (https://www.library.ca.gov/government-publications/executive-orders/) answers HTTP 403 to the Fetcher with its curl transport, and the Governor''s current and archive sites do not hold the order. Whether the order is still in force is not known'
     why_relevant: 'Executive Order D-59-02 (7/1/2002 per the CDT list), ''Information Technology Oversight'': an executive order of the Governor of California listed on the Department of Technology''s page of executive orders related to IT.'
   - id: ca-eo-d-57-02
+    sha256: "4cda48948ff0d619e95d0cfed4cf998f52ada5a100e069ef048adda0dd81c596"
     url: https://www.cdt.ca.gov/policy/executive-orders-related-to-it/#D-57-02
     format: html
     citation: Executive Order D-57-02
@@ -3090,6 +3154,7 @@ sources:
     stub_reason: 'no official text could be fetched: the url is the CDT list of executive orders related to IT (the #fragment only keeps this entry''s url unique; the page has no such anchor), which names the order (number, date 5/31/2002, title) and links no order; the State Library list of executive orders (https://www.library.ca.gov/government-publications/executive-orders/) answers HTTP 403 to the Fetcher with its curl transport, and the Governor''s current and archive sites do not hold the order. Whether the order is still in force is not known'
     why_relevant: 'Executive Order D-57-02 (5/31/2002 per the CDT list), ''Information Technology Management Initiative'': an executive order of the Governor of California listed on the Department of Technology''s page of executive orders related to IT.'
   - id: ca-eo-d-17-00
+    sha256: "4cda48948ff0d619e95d0cfed4cf998f52ada5a100e069ef048adda0dd81c596"
     url: https://www.cdt.ca.gov/policy/executive-orders-related-to-it/#D-17-00
     format: html
     citation: Executive Order D-17-00
@@ -3103,6 +3168,7 @@ sources:
     stub_reason: 'no official text could be fetched: the url is the CDT list of executive orders related to IT (the #fragment only keeps this entry''s url unique; the page has no such anchor), which names the order (number, date 9/9/2000, title) and links no order; the State Library list of executive orders (https://www.library.ca.gov/government-publications/executive-orders/) answers HTTP 403 to the Fetcher with its curl transport, and the Governor''s current and archive sites do not hold the order. Whether the order is still in force is not known'
     why_relevant: 'Executive Order D-17-00 (9/9/2000 per the CDT list), ''e-Government'': an executive order of the Governor of California listed on the Department of Technology''s page of executive orders related to IT.'
   - id: ca-eo-d-10-99
+    sha256: "4cda48948ff0d619e95d0cfed4cf998f52ada5a100e069ef048adda0dd81c596"
     url: https://www.cdt.ca.gov/policy/executive-orders-related-to-it/#D-10-99
     format: html
     citation: Executive Order D-10-99
@@ -3121,6 +3187,7 @@ sources:
   # httpx client with a Cloudflare managed challenge (HTTP 403). The toolkit's drift detector has its own transport (not run for this change): expect an access failure on them
   # until it gains the same fallback.
   - id: ca-watch-sam-toc
+    sha256: "e108d7a93e18a8d2be0db39fef1d74d2ab4f36bb5232bfee8bfa7ba3945b5b80"
     url: https://www.dgs.ca.gov/Resources/SAM/TOC
     format: html
     citation: SAM table of contents
@@ -3132,6 +3199,7 @@ sources:
     watch_only: true
     why_relevant: Lists every SAM chapter. The IT chapters are 4800, 4900, 5000, 5100, 5200, 5300 and 5900; a new or renamed chapter here means the seed list needs review.
   - id: ca-watch-cdt-simm
+    sha256: "d267ba95c91b58de58757734daab4f01671a7c014026764d0913870d0ec00a75"
     url: https://www.cdt.ca.gov/policy/simm/
     format: html
     citation: SIMM index
@@ -3143,6 +3211,7 @@ sources:
     watch_only: true
     why_relevant: 'The SIMM index (29 items on 2026-11-11: 19 policies and 10 guidelines). Additions and removals here are new or withdrawn SIMM items.'
   - id: ca-watch-cdt-technology-letters
+    sha256: "e299e28c1887deaebaef805d371c18fd05e4a50ef8094e7cd709b49e6f89c8da"
     url: https://www.cdt.ca.gov/policy/technology-letters/
     format: html
     citation: Technology Letters index
@@ -3154,6 +3223,7 @@ sources:
     watch_only: true
     why_relevant: The Technology Letters index (84 entries, TL 11-01 to 26-02 on 2026-11-11), each marked Active or Superseded, and the 'Information Technology Policy Letters' table on the same page (31 rows, ITPL 09-01 to 11-06 on 2026-11-11, each marked Active, Superseded or Rescinded).
   - id: ca-watch-cdt-announcements
+    sha256: "8574f11cf0b24953fd128095f0aee61577daae3d3668122c8d584bb2c2191e02"
     url: https://www.cdt.ca.gov/policy/announcements/
     format: html
     citation: Procedures/Standards Updates
@@ -3165,6 +3235,7 @@ sources:
     watch_only: true
     why_relevant: Announcements of SIMM and SAM changes (PS-029 to PS-033 appear in the CDT sitemap), the earliest sign of a changed or new policy.
   - id: ca-watch-cdt-key-policies
+    sha256: "92bd6eb84bce5d739e28acbb229561b866824c673a4da2c70b08036bb3c6a3ce"
     url: https://www.cdt.ca.gov/policy/key-policies/
     format: html
     citation: Key policies
@@ -3176,6 +3247,7 @@ sources:
     watch_only: true
     why_relevant: Lists the SAM IT chapters (4900, 5000, 5100, 5200, 5300, 5900 and the IT fiscal sections of 6000 and automated accounting systems of 7200) and the communities of practice.
   - id: ca-watch-cdt-policy-guidelines
+    sha256: "521e8c6a6c3b0b3a8e1d6916bea4f0f594e6dabb5ab07b4ed13eaea42fea747a"
     url: https://www.cdt.ca.gov/policy/policy-guidelines/
     format: html
     citation: Guidelines and standards
@@ -3187,6 +3259,7 @@ sources:
     watch_only: true
     why_relevant: 'The policy landing page: links to the SIMM, the Technology Letters, the procedures and standards updates, market research and the SOW guidelines.'
   - id: ca-watch-cdt-security-policy
+    sha256: "b36ea82c9c2061bdd426e6f68ab40689438e4e4123afa3cb41eb8b0f44a147d5"
     url: https://www.cdt.ca.gov/security/policy/
     format: html
     citation: Security policy
@@ -3198,6 +3271,7 @@ sources:
     watch_only: true
     why_relevant: 'The Office of Information Security''s policy page (fetched 2026-11-11): incident management policy, standards and guidelines (the SIMM 5340 series) and incident reporting.'
   - id: ca-watch-cdt-executive-orders
+    sha256: "4cda48948ff0d619e95d0cfed4cf998f52ada5a100e069ef048adda0dd81c596"
     url: https://www.cdt.ca.gov/policy/executive-orders-related-to-it/
     format: html
     citation: Executive Orders related to IT

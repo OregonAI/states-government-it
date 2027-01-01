@@ -986,7 +986,7 @@ sources:
   stub_reason: "The official PDF is a scan of the signed order that carries an embedded OCR layer. The shared OCR path (ocrmypdf) refuses a page that already has text ('PriorOcrFoundError: page already has text'), and the embedded layer is not a faithful copy: on page 3 it misreads words and citations ('lnfonnation' for 'Information', 'R.S. 29:724(0)(1)', 'R.S. 39: 1551', '_suspended', 'ofthe', 'ofUnderstanding', 'OFSTATE'), so taking it as the text would put errors in the mirror. Refused on 2026-11-12 as three North Carolina orders were. Becomes a document when the shared OCR path can re-read a page that has a text layer (a shared change; see the PR) or the Governor publishes a text copy."
 
 - id: la-lac-4-xv
-  sha256: ''
+  sha256: "165b912cb3b8b2804776f771c6457b444673f3d7a669959d0b5f22cf544c93ac"
   url: https://www.doa.la.gov/media/j1vpjkkd/04v01-09.docx
   format: docx
   citation: LAC 4:XV
@@ -1004,7 +1004,7 @@ sources:
   stub_reason: 'The only official source is one 11.7 MB Word file for the whole of Title 4, Administration (15,729 lines of plain text from ''pandoc -t plain'' with pandoc 3.11, in 13 parts numbered I to XXV: I, III, V, VII, IX, XIII, XV, XVII, XIX, XXI, XXIII, XXIV, XXV; in that conversion Part XV is lines 11,682-11,885 and begins at the heading ''Part XV Information Technology''). The shared Word reader takes the whole file and has no slice, so ingesting it would commit the whole of Title 4 as an IT rule, and a state module cannot add a slice because the Word path does not call a state hook. Needs a shared change: a `slice: {part: XV}` for Word files in src/states/__init__.py (or src/ingest_docx.py). Fetched through the Fetcher on 2026-11-12 and Part XV read in the converted text.'
 
 - id: la-watch-ots-policies-forms
-  sha256: ''
+  sha256: "f2d7e115ab1b5588fb81070089c1059ddb4997369e52a9a6be4ed2aba85c0d23"
   url: https://ots.la.gov/policies-forms
   format: html
   citation: 'OTS page: Policies and Forms'
@@ -1019,7 +1019,7 @@ sources:
   watch_only: true
 
 - id: la-watch-doa-ots-policies-forms
-  sha256: ''
+  sha256: "c18b23ec95c1f1e9bebda69002190bf9ba968a93df3ec726bb81047de2c5aeb8"
   url: https://doa.la.gov/doa/ots/policies-and-forms/
   format: html
   citation: 'DOA page: OTS Policies and Forms (legacy)'
@@ -1034,7 +1034,7 @@ sources:
   watch_only: true
 
 - id: la-watch-doa-hr-policies
-  sha256: ''
+  sha256: "6e9032c6bdc66bb8e7bcebe69c9006ad52e19823e923dbdb88e212a137cf5f16"
   url: https://doa.la.gov/doa/hr/policies/doa-policies/
   format: html
   citation: 'DOA page: DOA Policies'
@@ -1049,7 +1049,7 @@ sources:
   watch_only: true
 
 - id: la-watch-ots-enabling-legislation
-  sha256: ''
+  sha256: "dc7093ad282f816499f9a46a3c52a428a2aa3eba08121feda13be62498d37b93"
   url: https://ots.la.gov/about/enabling-legislation
   format: html
   citation: 'OTS page: Enabling Legislation'
@@ -1064,7 +1064,7 @@ sources:
   watch_only: true
 
 - id: la-watch-lac-index
-  sha256: ''
+  sha256: "fa12c8d90d05b495b9d9b69afd60fe50fbd81ed13afa6e646acedb6f9eaa9369"
   url: https://www.doa.la.gov/doa/osr/louisiana-administrative-code/
   format: html
   citation: 'DOA page: Louisiana Administrative Code'
@@ -1079,7 +1079,7 @@ sources:
   watch_only: true
 
 - id: la-watch-legis-title-39
-  sha256: ''
+  sha256: "35d7d4bcabb468f84a484bcf33e705f339526ecd173944b16b494c8c48baf0d3"
   url: https://www.legis.la.gov/legis/Laws_Toc.aspx?folder=113&title=39.
   format: html
   citation: 'Legislature page: Revised Statutes Title 39 table of contents'
@@ -1094,7 +1094,7 @@ sources:
   watch_only: true
 
 - id: la-watch-legis-title-42
-  sha256: ''
+  sha256: "9307ca4c6b32c93ec1636f0c9dd74a0f698b088750f6c1854c516e85d27e53bd"
   url: https://www.legis.la.gov/legis/Laws_Toc.aspx?folder=116&title=42.
   format: html
   citation: 'Legislature page: Revised Statutes Title 42 table of contents'
@@ -1109,7 +1109,7 @@ sources:
   watch_only: true
 
 - id: la-watch-legis-title-49
-  sha256: ''
+  sha256: "8b8a552a2048f68a92947871622297b0b4a8d2119695497146530f9dc695b012"
   url: https://www.legis.la.gov/legis/Laws_Toc.aspx?folder=123&title=49.
   format: html
   citation: 'Legislature page: Revised Statutes Title 49 table of contents'
@@ -1124,7 +1124,7 @@ sources:
   watch_only: true
 
 - id: la-watch-legis-title-51
-  sha256: ''
+  sha256: "829075dc0a7b0992d02137f02b1bd35e9d4c1c9fa5acad2a567a988855f4f75c"
   url: https://www.legis.la.gov/legis/Laws_Toc.aspx?folder=125&title=51.
   format: html
   citation: 'Legislature page: Revised Statutes Title 51 table of contents'

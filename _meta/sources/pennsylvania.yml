@@ -754,7 +754,7 @@ sources:
   found_via: Named in the Office of Administration's IT Policy Crosswalk and Manual 210.03 (Index of Issuances); those pages do not link the file. The address was built from the pa.gov file pattern for IT policy PDFs (not copied from a link) and confirmed by an HTTP 200 PDF whose title block names this instrument.
   why_relevant: 'Information Technology Policy of the Office of Administration for agencies under the Governor''s jurisdiction. Printed purpose: The purpose of this policy is to establish a comprehensive vulnerability management program for the Commonwealth of Pennsylvania.'
 - id: pa-watch-it-policies
-  sha256: ''
+  sha256: "8175e6390c93a11569773ef9ec62ad1c97c76232d031cc7a5397f758a4bd9ea5"
   url: https://www.pa.gov/agencies/oa/policies/it-policies
   format: html
   citation: Office of Administration, Information Technology Policies (ITP)
@@ -766,7 +766,7 @@ sources:
   watch_only: true
   why_relevant: The Office of Administration's public IT policy library page. Its list of policies is drawn by script after the page loads (the page served to the Fetcher holds the Sort & Filter shell and the note that the site 'contains all Commonwealth IT Policies available to the public', and no rows), so this watch sees the page's own text and its links (the IT Policy Crosswalk), not additions to the list; the list is watched through the crosswalk entry and the seeded policy files.
 - id: pa-watch-it-policy-crosswalk
-  sha256: ''
+  sha256: "aa9c434b31a2a614bf54cb0057f49fc274903c149c0bfcca38169b27f5579bb1"
   url: https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/programs/information-technology/documents/it-policy-crosswalk.pdf
   format: pdf
   citation: IT Policy Crosswalk
@@ -778,7 +778,7 @@ sources:
   watch_only: true
   why_relevant: The Office of Administration's crosswalk from the 93 old ITP numbers to the consolidated policies, standards, procedures and guidelines (policy consolidation effective January 6, 2025). The only static list of the policy names; a new or renamed policy shows here.
 - id: pa-watch-index-of-issuances
-  sha256: ''
+  sha256: "1eb5977d999eb80e5a2cc649fe699f1668e1c651f8b0cf324677753e47b00927"
   url: https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/policies/ml/m210_3.pdf
   format: pdf
   citation: Manual 210.03 Amended, Index of Issuances
@@ -790,7 +790,7 @@ sources:
   watch_only: true
   why_relevant: The Governor's Office index of every executive order, management directive and manual, amended each fiscal year; it marks rescissions. The static counterpart of the script-drawn executive order and management directive lists.
 - id: pa-watch-policies-library
-  sha256: ''
+  sha256: "2a726adc4c0af35163ba814ca9da063e069e8ecb9288b4154e1372e78fb06134"
   url: https://www.pa.gov/agencies/oa/policies
   format: html
   citation: Office of Administration, Policies Library
@@ -802,7 +802,7 @@ sources:
   watch_only: true
   why_relevant: 'The landing page of the Office of Administration''s policies library: filter links for executive orders, management directives and administrative circulars (those lists are drawn by script) and the IT policies link.'
 - id: pa-watch-generative-ai
-  sha256: ''
+  sha256: "6e80ba38c70e7feef5ce22a09276f2d8a27e7b6b866b3acd2ce8d79990680ae2"
   url: https://www.pa.gov/agencies/oa/programs/information-technology2/gen-ai
   format: html
   citation: Office of Administration, Generative Artificial Intelligence
@@ -814,7 +814,7 @@ sources:
   watch_only: true
   why_relevant: 'The Office for Information Technology''s AI page: links Executive Order 2023-19 and the Artificial Intelligence Policy, and the AI guidance on a pagov.sharepoint.com site (Commonwealth Artificial Intelligence Resource Center).'
 - id: pa-watch-4pacode-chapter-7
-  sha256: ''
+  sha256: "53ad89badbca5e815383b6f90b42d12c038f2fc434f00c9765dbeab7e95e3772"
   url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/004/chapter7/chap7toc.html
   format: html
   citation: 4 Pa. Code chapter 7
@@ -826,7 +826,7 @@ sources:
   watch_only: true
   why_relevant: Title 4 codifies executive orders by subchapter; Chapter 7 holds Subchapter KKK, Use of Generative Artificial Intelligence Technologies (section 7.991). Watched for new IT subchapters; the codified copies are not seeded (see left_out).
 - id: pa-watch-4pacode-chapter-7a
-  sha256: ''
+  sha256: "f3e22cc8f0b065b27767baa49b02688db9eee2969cf51f24d62a3855e07adaf9"
   url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/004/chapter7a/chap7atoc.html
   format: html
   citation: 4 Pa. Code chapter 7a
@@ -838,7 +838,7 @@ sources:
   watch_only: true
   why_relevant: Chapter 7a holds Subchapter N, Open Data, Data Management and Data Governance (section 7a.151) and Subchapter R, Enterprise Information Technology Governance (section 7a.191). Watched for new IT subchapters; the codified copies are not seeded (see left_out).
 - id: pa-watch-4pacode-chapter-5
-  sha256: ''
+  sha256: "c9a62b69b4831e482048981f95ebea5feefeaf7a75f44a9886a284ee422c9a5f"
   url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/004/chapter5/chap5toc.html
   format: html
   citation: 4 Pa. Code chapter 5

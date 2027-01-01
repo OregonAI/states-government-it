@@ -1,4 +1,923 @@
 {
   "schema_version": 1,
-  "sources": []
+  "sources": [
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "alaska",
+      "id": "ak-stub-oit-isp-library"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "alaska",
+      "id": "ak-stub-oit-legal-framework"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "alaska",
+      "id": "ak-watch-admin-orders"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "arizona",
+      "id": "az-aset-policy-library"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "arizona",
+      "id": "az-dohs-security-psp-library"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "california",
+      "id": "ca-simm-150"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "california",
+      "id": "ca-simm-15b"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "delaware",
+      "id": "de-es-guide"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "delaware",
+      "id": "de-ot-ai-001"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "delaware",
+      "id": "de-se-architecture-standard"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "idaho",
+      "id": "id-ita-g530"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "idaho",
+      "id": "id-ita-g550"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "idaho",
+      "id": "id-ita-p3010"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "idaho",
+      "id": "id-ita-p4150"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "idaho",
+      "id": "id-ita-p4530"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "idaho",
+      "id": "id-ita-p4540"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "idaho",
+      "id": "id-ita-s2140"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "idaho",
+      "id": "id-ita-s3530"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1027"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1028"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1029"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1030"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1032"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1033"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1034"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1036"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1037"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1038"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1039"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1041"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1042"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1043"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1044"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1045"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1046"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1047"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1048"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1049"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1050"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1051"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1052"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1053"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1054"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1055"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-ocio-1056"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "iowa",
+      "id": "ia-watch-ocio-standards"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "kansas",
+      "id": "ks-itec-1210"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "kansas",
+      "id": "ks-itec-policies-library"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "louisiana",
+      "id": "la-eo-jml-25-109"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "louisiana",
+      "id": "la-eo-jml-26-107"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "louisiana",
+      "id": "la-watch-gov-home-orders"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "michigan",
+      "id": "mi-stub-dtmb-policy-library"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "michigan",
+      "id": "mi-stub-governor-orders-page"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "montana",
+      "id": "mt-arm-2-12"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-gto-data-classification"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-gto-duplicate-spend"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-gto-large-it-projects"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-gto-tie-policy"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-gto-website-domain-standard"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-100"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-2-03-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-2-05-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-3-02-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-3-02-02"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-3-03-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-3-04-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-3-04-03"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-3-07-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-3-09-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-4-01-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-4-02-02"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-4-02-03"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-4-03-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-4-07-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-4-08-02"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-5-01-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-5-02-02"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-5-04-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-5-04-02"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-5-04-03"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-5-04-04"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-5-06-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-5-06-02"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-5-08-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-6-02-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-6-02-07"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-6-02-07-a"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-6-03-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-6-03-02"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-6-05-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-6-08-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-6-10-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-6-13-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-6-15-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-6-16-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "nevada",
+      "id": "nv-sec-s-6-17-01"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-hampshire",
+      "id": "nh-eo-governor-executive-orders"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-jersey",
+      "id": "nj-njoit-sism"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-jersey",
+      "id": "nj-treasury-circular-14-15"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-mexico",
+      "id": "nm-nmac-1-12-2"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-mexico",
+      "id": "nm-nmac-1-12-7"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-mexico",
+      "id": "nm-nmsa-14-15"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-mexico",
+      "id": "nm-nmsa-14-16-17"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-mexico",
+      "id": "nm-nmsa-14-3-15-2"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-mexico",
+      "id": "nm-nmsa-9-27"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-mexico",
+      "id": "nm-nmsa-9-27a"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-york",
+      "id": "ny-exc-170-f"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-york",
+      "id": "ny-nys-g04-001"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-york",
+      "id": "ny-stt-art-1"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-york",
+      "id": "ny-stt-art-2"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-york",
+      "id": "ny-stt-art-3"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "new-york",
+      "id": "ny-stt-art-4"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-architecture-review"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-assessment-type"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-benefits-estimation"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-change-request"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-charter"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-contract-award-recommendation"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-cost-estimation"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-customer-feedback"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-financial-assessment"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-go-live-readiness-assessment"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-implementation"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-lessons-learned"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-manager-assessment"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-peer-review"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-program-project-review"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-qa"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-qc"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-rfp-review"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-security-review"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-carolina",
+      "id": "nc-epmo-weekly-status-report"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-dakota",
+      "id": "nd-it-standards-wiki"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-dakota",
+      "id": "nd-ndit-data-classification-policy"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "north-dakota",
+      "id": "nd-watch-it-governance-changes"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "oklahoma",
+      "id": "ok-std-account-management"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "pennsylvania",
+      "id": "pa-itp-centralized-email-policy"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "pennsylvania",
+      "id": "pa-itp-commonwealth-application-certification-and-accreditation-policy"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "pennsylvania",
+      "id": "pa-md-210-11"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "pennsylvania",
+      "id": "pa-md-210-12"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "pennsylvania",
+      "id": "pa-md-245-13"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "rhode-island",
+      "id": "ri-stub-governor-executive-orders"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "texas",
+      "id": "tx-watch-dir-library-guidelines"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "texas",
+      "id": "tx-watch-dir-library-policy"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "texas",
+      "id": "tx-watch-dir-library-security"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "texas",
+      "id": "tx-watch-dir-tac-202"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "utah",
+      "id": "ut-dts-4000-0002"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "utah",
+      "id": "ut-dts-4000-0003"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "utah",
+      "id": "ut-dts-4000-0004"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "utah",
+      "id": "ut-eo-2001-12-11-cio-security"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "washington",
+      "id": "wa-watech-genai-interim-guidelines"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "west-virginia",
+      "id": "wv-wvot-pr1017"
+    },
+    {
+      "consecutive_failures": 1,
+      "first_failed_at": "2027-01-01",
+      "group": "west-virginia",
+      "id": "wv-wvot-pr1023"
+    }
+  ]
 }

@@ -130,7 +130,7 @@ sources:
   recheck: monthly
   why_relevant: 'Section slice of the Uniform Electronic Transactions Act, seeded under the owner decision of 2026-11-13 because the section itself governs state IT: ''The department of information technology, in cooperation with the secretary of state and the department of administrative services, after adopting standards pursuant to RSA 294-E:18, may encourage and promote consistency and interoperability with similar requirements adopted by other governmental agencies of this and other states and the federal government''. One page per section; read 2026-11-12, no repeal or expiry marker, last amended eff. June 25, 2013 (its Source line).'
 - id: nh-watch-rsa-title-i
-  sha256: ""
+  sha256: "18986e3ccd08e7936dfe0e003a20c446ee92b0ca783e219d2f4968524ffaca17"
   url: https://gc.nh.gov/rsa/html/NHTOC/NHTOC-I.htm
   format: html
   citation: RSA Title I table of contents
@@ -143,7 +143,7 @@ sources:
   watch_only: true
   why_relevant: 'The chapter list of Title I (chapters 1 to 21-V), home of chapters 5-D, 4-F and 21-R and of the repealed IT chapters 4-D and 8-C: the watch sees a new or repealed chapter.'
 - id: nh-watch-rsa-title-xxxi
-  sha256: ""
+  sha256: "6bd305d9ccafb413730a259d4e45caeacf5a4148dd2c39081e5dde745a2e2fd1"
   url: https://gc.nh.gov/rsa/html/NHTOC/NHTOC-XXXI.htm
   format: html
   citation: RSA Title XXXI table of contents
@@ -156,7 +156,7 @@ sources:
   watch_only: true
   why_relevant: 'The chapter list of Title XXXI, home of chapters 359-C and 359-N: the watch sees a new or repealed chapter.'
 - id: nh-watch-rsa-21-r-toc
-  sha256: ""
+  sha256: "4a965eadaa25c6919aa909fcb19acec268ab9029712b76ef9c70a804dbb5bb3f"
   url: https://gc.nh.gov/rsa/html/NHTOC/NHTOC-I-21-R.htm
   format: html
   citation: RSA 21-R table of contents
@@ -169,7 +169,7 @@ sources:
   watch_only: true
   why_relevant: 'The section list of the Department of Information Technology chapter: the watch sees a new or repealed section.'
 - id: nh-watch-rules-agencies
-  sha256: ""
+  sha256: "d242dffb09653556230285d4bb05fdd9034584b6e0688764fd1545510dc2786f"
   url: https://gc.nh.gov/rules/about_rules/listagencies.aspx
   format: html
   citation: NH administrative rules, agency list

@@ -119,6 +119,7 @@ sources:
   slice: {section_start: '515', section_end_before: '516'}
   currency_note: 'Checked 2026-11-13 from the Division of Research''s page (fetched through the toolkit Fetcher that day): the heading of section 515 carries no repeal or effective-date mark (section 523 on the same page is marked ''[Repealed]'', so the page shows one when there is one); the last act printed is 72 Del. Laws, c. 382, § 2. The page prints no currency date of its own.'
 - id: de-eo-markell-20
+  sha256: "9f2258cf7a21ac644b8b1f5b3c12558bbf99d2afff5ee2adee8b319e712b61f8"
   url: https://archivesfiles.delaware.gov/Executive-Orders/Markell/Markell_EO20.pdf
   format: pdf
   citation: Del. Governor Markell, Exec. Order No. 20
@@ -137,6 +138,7 @@ sources:
   stub: true
   stub_reason: "Markell_EO20.pdf (3 pages) is a scan: each page is one 200 dpi image under a text layer that Adobe Paper Capture made (pdfimages and pdfinfo, 2026-11-11). The shared OCR procedure (src/ingest_ocr.py) runs ocrmypdf without --force-ocr or --skip-text and stops on such a page with 'PriorOcrFoundError: page already has text!' (ingest run 2026-11-11, ocrmypdf exit 6). The embedded layer was not used: it carries recognition errors (for example \"State' s General Fund\" with a space inside the possessive) and is not a human-verified reading. Needs a shared change (see the PR body: an `ocr_force` seed key or --skip-text)."
 - id: de-eo-carney-18
+  sha256: "9b54d6f564c2fc232520a1b25bd181dbc8c8e5e51cc78175e1155c79c8d991c3"
   url: https://archivesfiles.delaware.gov/Executive-Orders/Carney/Carney_EO18.pdf
   format: pdf
   citation: Del. Governor Carney, Exec. Order No. 18
@@ -153,6 +155,7 @@ sources:
   stub: true
   stub_reason: "Carney_EO18.pdf (3 pages) is a scan: each page is one 200 dpi image under a text layer that Adobe Paper Capture made (pdfimages and pdfinfo, 2026-11-11). The shared OCR procedure (src/ingest_ocr.py) runs ocrmypdf without --force-ocr or --skip-text and stops on such a page with 'PriorOcrFoundError: page already has text!' (ingest run 2026-11-11, ocrmypdf exit 6). The embedded layer was not used: it carries recognition errors ('Counci l', '20 18') and is not a human-verified reading. Needs a shared change (see the PR body: an `ocr_force` seed key or --skip-text)."
 - id: de-eo-hall-long-3
+  sha256: "7befee11c339d7cb8e4a35cc03cf7f0b2ab5d6be50814185640e533201a9e087"
   url: https://archivesfiles.delaware.gov/Executive-Orders/Hall-Long/Hall-Long-EO003.pdf
   format: pdf
   citation: Del. Governor Hall-Long, Exec. Order No. 3
@@ -658,6 +661,7 @@ sources:
   jurisdiction: delaware
   recheck: monthly
 - id: de-cloud-services-agreement
+  sha256: "bf9d30ba96748e1fb4436a0529ba78742c1c6be60da2aa33d511a5942d08c454"
   url: https://webfiles.dti.delaware.gov/pdfs/pp/Terms%20and%20Conditions%20Governing%20Cloud%20Services%20and%20Data%20Usage%20Agreement.pdf
   format: pdf
   citation: DTI Terms and Conditions Governing Cloud Services and Data Usage Agreement (Form Revision Date 8/21/23)
@@ -709,6 +713,7 @@ sources:
   jurisdiction: delaware
   recheck: monthly
 - id: de-watch-dti-standards-policies
+  sha256: "b69ce1a2fc6dff52aeb97807803681be48b43b31aa03ab8273313e9462066e58"
   url: https://dti.delaware.gov/technology-services/standards-and-policies
   format: html
   citation: DTI Standards and Policies library (index page)
@@ -723,6 +728,7 @@ sources:
   jurisdiction: delaware
   recheck: monthly
 - id: de-watch-governor-executive-orders
+  sha256: "5d3d3694706fc20631995b8f4f01cf9cbdf392fd8c147ff08449682aea940d91"
   url: https://governor.delaware.gov/executive-orders/
   format: html
   citation: Governor Meyer executive orders (index page)
@@ -737,6 +743,7 @@ sources:
   jurisdiction: delaware
   recheck: monthly
 - id: de-watch-code-29-ch-90c
+  sha256: "3b9a91a00960eaf22fb75fe250992f6860d822d60357e3e2c57ea667e62e95e5"
   url: https://delcode.delaware.gov/title29/c090c/index.html
   format: html
   citation: 29 Del. C. ch. 90C (chapter index page)

@@ -443,7 +443,7 @@ sources:
 
   # ---- Index pages, watched
   - id: az-watch-ars-title-18
-    sha256: ""
+    sha256: "adaa167ce38e5fcc5b40387d660dff7efe1a3d364d9a27578d905f74e6cf84ab"
     url: "https://www.azleg.gov/arsDetail?title=18"
     format: html
     citation: "Arizona Legislature page: A.R.S. Title 18, Information Technology"
@@ -456,7 +456,7 @@ sources:
     watch_only: true
     why_relevant: "The Legislature's list of every section of Title 18 (chapters 1 to 7). Where a new section in the government information technology chapters would appear."
   - id: az-watch-governor-eo-list
-    sha256: ""
+    sha256: "503f78205a9b16d5a048dfedf9319634df3d258b784efdeeb0fa50e529284fb2"
     url: "https://azgovernor.gov/executive-orders"
     format: html
     citation: "Governor's page: Executive Orders"
@@ -501,7 +501,7 @@ sources:
     found_via: "web search (discovery only; page unreadable through the Fetcher)"
     why_relevant: "The state's information security policies, standards and procedures: the security half of the statewide IT policy domain, a second official listing beside the Department of Administration's library."
   - id: az-aac-code-toc
-    sha256: ""
+    sha256: "6c2c968609230a704b6907d145bed46750f339978ebec15f0d8e1daefafa1911"
     url: "https://apps.azsos.gov/public_services/CodeTOC.htm"
     format: html
     citation: "Arizona Administrative Code: table of contents"

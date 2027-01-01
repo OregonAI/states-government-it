@@ -243,7 +243,7 @@ sources:
 
   # ---- Index pages, watched
   - id: "vt-watch-ads-policies"
-    sha256: ""
+    sha256: "cd45eba18e01bf611d4195bd5bb163ca61f5a64ab9ed2c1cf3c15c2a53653a98"
     url: "https://digitalservices.vermont.gov/working-us/policies"
     format: "html"
     citation: "ADS Policies page"
@@ -256,7 +256,7 @@ sources:
     watch_only: true
     why_relevant: "ADS's policy index: security policies (the cybersecurity page), the procurement pointer to Bulletin 3.5, the records management policy, and the website policies (Web Design System, Universal Digital Accessibility, Web Accessibility Policy, Plain Language Guide and Policy)."
   - id: "vt-watch-ads-cybersecurity-standards"
-    sha256: ""
+    sha256: "96a341013543756a2b191b79d63fc4b67ecadb675bf716192342679e26dd80bf"
     url: "https://digitalservices.vermont.gov/cybersecurity/cybersecurity-standards-and-directives"
     format: "html"
     citation: "ADS Cybersecurity Standards and Directives page"
@@ -269,7 +269,7 @@ sources:
     watch_only: true
     why_relevant: "The index of ADS cybersecurity policies and standards: two items on 2026-11-12 (the Information Security Foundations Policy and the State of Vermont Cybersecurity Standard)."
   - id: "vt-watch-ads-ai"
-    sha256: ""
+    sha256: "14d98f5a7186a73e8353320419bb1bf73d07246c67e6841f4bb8a763b5d36edf"
     url: "https://digitalservices.vermont.gov/ai"
     format: "html"
     citation: "ADS Artificial Intelligence page"
@@ -282,7 +282,7 @@ sources:
     watch_only: true
     why_relevant: "ADS's AI page: the Key documents list (inventory reports, Code of Ethics, council reports, generative AI guidelines, task force report, vendor disclosure). It also prints the monthly council meeting agenda and member list, so the monthly drift run will report changes that are not new instruments."
   - id: "vt-watch-ads-governing-statutes"
-    sha256: ""
+    sha256: "0104eca168b1e5394a3ae56fbf41fe1ce46c2f5029d2aad4d77cadad415f3fab"
     url: "https://digitalservices.vermont.gov/accountability/governing-statutes"
     format: "html"
     citation: "ADS Governing Statutes page"
@@ -295,7 +295,7 @@ sources:
     watch_only: true
     why_relevant: "ADS's list of its governing statutes and the executive order that created it; reports additions of statutes ADS cites."
   - id: "vt-watch-governor-executive-orders"
-    sha256: ""
+    sha256: "6ecd846cccf05ff69aa4767fa4cab6b1fa75a87632b8ddaceef42ab42f10239a"
     url: "https://governor.vermont.gov/document-types/executive-orders"
     format: "html"
     citation: "Governor's executive orders list (first page of 14)"
@@ -308,7 +308,7 @@ sources:
     watch_only: true
     why_relevant: "The Governor's list of executive orders, newest first, 10 a page (?page=0 to 13 had items on 2026-11-12; later pages are empty). Only the first page is watched: a new order appears there. It lists the current Governor's orders from 2017; earlier Governors' orders are in the Vermont Statutes Online Title 3 Appendix."
   - id: "vt-watch-vermont-gov-policies"
-    sha256: ""
+    sha256: "deb6371a86e084293dfca4802b1f944ecfdf15efdd4b397aa61442e5ab8aaceb"
     url: "https://www.vermont.gov/policies"
     format: "html"
     citation: "vermont.gov web policies page"
@@ -321,7 +321,7 @@ sources:
     watch_only: true
     why_relevant: "The portal's web policies page: accessibility policy, disclaimer and privacy policy."
   - id: "vt-watch-universal-digital-accessibility"
-    sha256: ""
+    sha256: "9542208d9a5185ace0c85f9c40ee65d1d96773105bd7c8cb9e19a9bf7ef3c26f"
     url: "https://cmo.vermont.gov/accessibility/sov-universal-digital-accessibility"
     format: "html"
     citation: "SOV Universal Digital Accessibility hub"

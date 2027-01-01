@@ -168,6 +168,7 @@ sources:
     why_relevant: 'Owner decision 2026-11-13 (a provision of non-IT law whose own focus is the governance of state IT). Not itself a cited candidate: the cited chapter 94 provision is HRS 94-1.1 (definitions, declined: see left_out), and this section was found by reading the chapter; it is seeded under the owner''s widened wording ("I approve the other adjacent subjects as long as its focus is regarding the governance of IT") as the section of the chapter that does govern IT, and the owner may remove it. Its focus is mixed: paragraphs (3) and (5) are IT governance, paragraphs (2) and (4) are general records management. Within chapter 94 (public archives) the section names the authority for the State''s electronic records. The state archivist administers "the state archives, records management, and digital archives programs", and shall "Issue guidelines and standards, including those applicable to computer hardware and software, for the preservation of government records maintained by state recordkeeping systems, including digital imaging processes for scanning of records and technology for creating and storing electronic records", adopt rules for the acquisition, maintenance, access and preservation of government records, and "Request and obtain an electronic copy of any government record of enduring value currently in digital format for the digital archives". The records-retention schedules of the Chief Data Officer''s CDO-005 guideline sit under this chapter.'
 
   - id: hi-st-103d-1006
+    sha256: "09c9ed0cdf59cc3858c41dbc575d049d814e3ce407024859f2c2a1f00f6754d1"
     stub: true
     stub_reason: 'Held back by a shared test, not by the source. The section file (https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-1006.htm) was fetched through the toolkit Fetcher on 2026-11-12, read, and is in force as the Legislature prints it (no repeal or not-yet-effective marker; the compilation is dated January 2026); the Hawaii module ingests it and the committed gate-run test fixture is its real bytes. Holding it as a document makes src/authority_refs.py resolve the two whole-chapter citations of "HRS 103D" as held (it treats any held section as the chapter held section by section) and moves hawaii rolled_up_chapter_citations from 2 to 5, which tests/test_authority_refs_review.py::test_the_report_says_how_many_chapter_citations_were_rolled_up pins at 2. That test and the tool are shared files a state branch may not edit, so the section is a stub until the pin or the roll-up rule is changed: then delete stub and stub_reason and run python -m src.ingest --state hawaii.'
     url: https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-1006.htm
@@ -185,6 +186,7 @@ sources:
 
 
   - id: hi-st-103d-215
+    sha256: "dff17d419b9645f2eba5df4bb18881f68a99ee20dbd35e0466005be52edc76b4"
     stub: true
     stub_reason: 'Held back by a shared test, not by the source. The section file (https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0215.htm) was fetched through the toolkit Fetcher on 2026-11-12, read, and is in force as the Legislature prints it (L 2025, c 206, section 2; no repeal or not-yet-effective marker); the Hawaii module ingests it and the committed gate-run test fixture is its real bytes. Holding it as a document would, like 103D-1006, make src/authority_refs.py resolve the whole-chapter citations of "HRS 103D" as held and move hawaii rolled_up_chapter_citations, which tests/test_authority_refs_review.py::test_the_report_says_how_many_chapter_citations_were_rolled_up pins at 2. That test and the tool are shared files a state branch may not edit, so the section is a stub until the pin or the roll-up rule is changed: then delete stub and stub_reason and run python -m src.ingest --state hawaii.'
     url: https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0103D/HRS_0103D-0215.htm
@@ -816,7 +818,7 @@ sources:
     why_relevant: "The charter of the information technology steering committee that section 27-43(c) establishes to assist the CIO in developing statewide IT standards and policies. Four pages; the first two are a cover and a page printed 'THIS PAGE INTENTIONALLY LEFT BLANK'. Borderline as an instrument (a committee charter): OWNER DECISION."
 
   - id: hi-watch-ets-policies
-    sha256: ''
+    sha256: "55fb5543ad4eea9df0d7a41bdf024b287c349444a4d91705bddaf52b558aba79"
     url: https://ets.hawaii.gov/policies/
     format: html
     citation: ETS Policies, Standards and Guidelines page
@@ -830,7 +832,7 @@ sources:
     why_relevant: 'The statewide IT policy library: one table (Document No., Title, Effective Date, Revision) of eight rows on 2026-11-11; the watch sees a new, revised or removed row.'
 
   - id: hi-watch-ets-it-governance
-    sha256: ''
+    sha256: "1e365f93df4c69868661fe4a4fc423c43a8062dc0fb88fb3574baa3a6fdbb2c0"
     url: https://ets.hawaii.gov/it-governance/
     format: html
     citation: ETS IT Governance page
@@ -844,7 +846,7 @@ sources:
     why_relevant: The page that lists the Governor's Administrative Directive 18-03, the State Procurement Office circular on GSA Schedule 70 and the ETS guidelines (10 items on 2026-11-11).
 
   - id: hi-watch-data-policies
-    sha256: ''
+    sha256: "e3fd9a0b6d180c6b190818fa743b1eac0d738cf9a887994aab1b3b748f0d395b"
     url: https://data.hawaii.gov/policies-and-documents/
     format: html
     citation: State Data Office Policies and Documents page
@@ -859,7 +861,7 @@ sources:
     why_relevant: The State Data Office's list of the seven CDO guidelines (data quality, privacy, catalog, classification, retention, open data, GenAI assistant usage); the watch sees a new or replaced guideline, including the AI one.
 
   - id: hi-watch-governor-eos
-    sha256: ''
+    sha256: "870065c9698605c7e8e8a832e729b1ae71797e59635762040e5d1a971ea3498a"
     url: https://governor.hawaii.gov/category/newsroom/executive-orders/
     format: html
     citation: Governor executive orders list
@@ -873,7 +875,7 @@ sources:
     why_relevant: 'The Governor''s executive order list (page 1 of 3 on 2026-11-11; none of the orders listed concerns IT, cybersecurity, data or AI): the watch sees a new order.'
 
   - id: hi-watch-hrs-27
-    sha256: ''
+    sha256: "872755c2e499cca85345a200b00bfbb9b56a3f768fe9cf87dcb32b44f0c18856"
     url: https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0027/
     format: html
     citation: HRS chapter 27 directory
@@ -887,7 +889,7 @@ sources:
     why_relevant: 'The Legislature''s directory of the section files of chapter 27: sections 27-43 to 27-46 are the IT governance and data provisions: the watch sees a section added or removed (a section''s own text is watched through its entry).'
 
   - id: hi-watch-hrs-27g
-    sha256: ''
+    sha256: "9c5e04dffc520e23eeee9a7e5396f2d9f4309cb2c2c06e4c6e95cb7a7d587f77"
     url: https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0027G/
     format: html
     citation: HRS chapter 27G directory
@@ -902,7 +904,7 @@ sources:
 
 
   - id: hi-watch-hrs-128b
-    sha256: ''
+    sha256: "acebf848bbe066babff2a247a24439d172cc598128f3b9131c05c0546b15f29b"
     url: https://data.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/HRS0128B/
     format: html
     citation: HRS chapter 128B directory
@@ -916,7 +918,7 @@ sources:
     why_relevant: 'The Legislature''s directory of the section files of chapter 128B, cybersecurity (one section on 2026-11-11): the watch sees a section added or removed (a section''s own text is watched through its entry).'
 
   - id: hi-watch-hrs-487n
-    sha256: ''
+    sha256: "fb6c6cdf5d0207593f6f647b41e8c4107b3fca66874334b0690e751af3864cc4"
     url: https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487N/
     format: html
     citation: HRS chapter 487N directory
@@ -930,7 +932,7 @@ sources:
     why_relevant: 'The Legislature''s directory of the section files of chapter 487N, security breach of personal information: the watch sees a section added or removed (a section''s own text is watched through its entry).'
 
   - id: hi-watch-hrs-487j
-    sha256: ''
+    sha256: "33f238facfce93528bc09225b4a7c7e16328c87b83d8814fef412ac045054d66"
     url: https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487J/
     format: html
     citation: HRS chapter 487J directory
@@ -944,7 +946,7 @@ sources:
     why_relevant: 'The Legislature''s directory of the section files of chapter 487J, personal information protection: the watch sees a section added or removed (a section''s own text is watched through its entry).'
 
   - id: hi-watch-hrs-487r
-    sha256: ''
+    sha256: "eecb1d346885dc110389f75e521d85036ef219430a22ccc29d7f82fb95c99e8c"
     url: https://data.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487R/
     format: html
     citation: HRS chapter 487R directory
@@ -958,7 +960,7 @@ sources:
     why_relevant: 'The Legislature''s directory of the section files of chapter 487R, destruction of personal information records: the watch sees a section added or removed (a section''s own text is watched through its entry).'
 
   - id: hi-watch-ags-rules
-    sha256: ''
+    sha256: "14937c9a9f3f37d2666fdd53e4a71e35d85ab3cb12c0638ab55abae1a3e2f2a8"
     url: https://ags.hawaii.gov/administrative-rules/
     format: html
     citation: DAGS Administrative Rules page

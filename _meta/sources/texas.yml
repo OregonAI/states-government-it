@@ -258,7 +258,7 @@ sources:
 
   # ---- Administrative Code: stubs. The Secretary of State's rule portal serves a script shell (measured below).
   - id: tx-tac-1-477
-    sha256: ""
+    sha256: "cfe5dbc307affe823c4ae5b9f8dfc53c28f15eba875e63f8f89b3126dca2024a"
     url: "https://texas-sos.appianportalsgov.com/rules-and-meetings?chapter=477&interface=VIEW_TAC&part=19&title=1"
     format: html
     citation: "1 TAC chapter 477"
@@ -272,7 +272,7 @@ sources:
     stub_reason: "The only official source of the codified text is the Secretary of State's Texas Administrative Code portal. The Fetcher got HTTP 200 and 2,530 bytes from the portal page for Title 1, Part 19, Chapter 477: an empty script shell (<div id=\"content\"></div> and a script bundle), no rule text; the text exists only behind the portal's own JavaScript API, which is not a page a visitor's link points to and is not called. The old texreg.sos.state.tx.us viewer answers 'Site Has Moved'. This chapter is the former 1 TAC Part 10, Chapter 202 (DIR): the Texas Register's Transferred Rules page for June 26, 2026 (https://www.sos.state.tx.us/texreg/archive/June262026/Transferred%20Rules/Transferred%20Rules.html, HTTP 200, 2,601 bytes, read) says the Department of Information Resources' substantive rules in Title 1, Part 10, Chapter 202 (Information Security Standards) 'are transferred to Texas Cyber Command under Texas Administrative Code, Title 1, Part 19, Chapter 477 (Information Security Standards)' and that 'The rules will be transferred in the Texas Administrative Code effective August 1, 2026'; the notice's table (https://www.sos.state.tx.us/texreg/archive/June262026/Transferred%20Rules/202602468-1.pdf) renumbers sections 202.1 to 202.5, 202.20 to 202.27 and 202.70 to 202.77 as 477.1 to 477.77. DIR's own pages and the seeded DIR documents still cite Chapter 202 by its old number. Texas Register adoption notices carry only the sections adopted, not the codified chapter."
     why_relevant: "The information security standards for state agencies and institutions of higher education (the agency head, ISO and staff duties, security reporting, the agency information security program, the Security Control Standards Catalog, TX-RAMP), issued by DIR as 1 TAC chapter 202 until the transfer to the Texas Cyber Command as chapter 477 took effect August 1, 2026. The standards catalog seeded above is its required control set."
   - id: tx-tac-1-219
-    sha256: ""
+    sha256: "a2e013f7822d4e1605ee414415353156d17d18d54d2d6b28a6f486dbd0ca5211"
     url: "https://texas-sos.appianportalsgov.com/rules-and-meetings?chapter=219&interface=VIEW_TAC&part=10&title=1"
     format: html
     citation: "1 TAC chapter 219"
@@ -286,7 +286,7 @@ sources:
     stub_reason: "DIR's AI and Innovation page links this chapter as 'AI Code of Ethics' (and its AI templates page as 'TAC 219', the code of ethics and minimum standards under Government Code 2054.702 and 2054.703); DIR's AI Acceptable Use Policy cites 'Texas Administrative Code, Title 1, Chapter 219 (\"Artificial Intelligence\")'. The portal page is the same empty script shell as for chapter 202 (HTTP 200, 2,530 bytes, no rule text), and the text is reachable only through the portal's JavaScript API. The chapter's sections and adoption were not found in any static official page."
     why_relevant: "DIR's AI system code of ethics and minimum risk management and governance standards for heightened scrutiny AI systems, which Government Code 2054.702 and 2054.703 require state agencies to adopt."
   - id: tx-tac-1-201
-    sha256: ""
+    sha256: "bd11f3df43844202fef9aa2ae055929f7a287d341dd03b4551a7fa7d25cfebc0"
     url: "https://texas-sos.appianportalsgov.com/rules-and-meetings?chapter=201&interface=VIEW_TAC&part=10&title=1"
     format: html
     citation: "1 TAC chapter 201"
@@ -300,7 +300,7 @@ sources:
     stub_reason: "Approved owner seed (2026-11-13, seed whole). Seen in bytes fetched from DIR's own host: the IRM Continuing Education Guide (the seeded file) prints 'The DIR Executive Director has the authority to permit a waiver of the mandatory IRM requirements for an agency under 1 Texas Administrative Code Section 201.4'. Re-measured 2026-11-12 through the Fetcher: the Secretary of State's portal page for Title 1, Part 10, Chapter 201 is HTTP 200, 2,530 bytes, the same empty script shell as for chapters 477, 206, 213 and 219 (no rule text); the text is reachable only through the portal's JavaScript API, which is not a page a visitor's link points to and is not called. No static official page serves the chapter, and no official byte read this run names the chapter's title or confirms its current text, so it is not a document. The chapter heading is therefore not stated here."
     why_relevant: "A DIR rule chapter, cited by DIR's IRM Continuing Education Guide for the executive director's power to waive an agency's information resources manager requirements (section 201.4): the state IT authority's direction of agency IT management. Its text was not read."
   - id: tx-tac-1-203
-    sha256: ""
+    sha256: "ff4bf579021389591fe69d67a9b644f7afa0506729e4d67808cbac7ed8a98bf8"
     url: "https://texas-sos.appianportalsgov.com/rules-and-meetings?chapter=203&interface=VIEW_TAC&part=10&title=1"
     format: html
     citation: "1 TAC chapter 203"
@@ -314,7 +314,7 @@ sources:
     stub_reason: "Approved under the owner's 2026-11-13 decision on adjacent subjects (electronic transactions and signed records of state agencies are IT governance). Existence and title seen in bytes fetched through the Fetcher on 2026-11-12: the Texas Register's 2018 Annual Index of Rules (https://www.sos.state.tx.us/texreg/18ai/Rules.html, HTTP 200, 227,629 bytes) lists 'PART 10. DEPARTMENT OF INFORMATION RESOURCES, CHAPTER 203. MANAGEMENT OF ELECTRONIC TRANSACTIONS AND SIGNED RECORDS'; the August 21, 2026 Texas Register issue (https://www.sos.state.tx.us/texreg/pdf/backview/0821/0821is.pdf, HTTP 200) has the State Library and Archives Commission say that 'the Department of Information Resources has adopted guidelines for the management of electronic transactions and signed records in the Texas Administrative Code, Title 1, Part 10, Chapter 203', so the chapter is in force; DIR's Security Control Standards Catalog (the seeded file) cites '1 TAC Chapter 203'. The portal page for Title 1, Part 10, Chapter 203 is HTTP 200, 2,530 bytes, an empty script shell (measured 2026-11-12, as for chapters 201 and 206), with the text reachable only through the portal's JavaScript API, which is not called. No static official page serves the chapter."
     why_relevant: "DIR's rules on how state agencies manage electronic transactions and signed records, which is the electronic-signature and electronic-record governance of state agencies' information systems (chapter title and DIR as issuer as printed in the Texas Register's index)."
   - id: tx-tac-1-206
-    sha256: ""
+    sha256: "99a6ce79431863939591279b4c9bb6616e4d9455e9b996a0ce3270af75ebc967"
     url: "https://texas-sos.appianportalsgov.com/rules-and-meetings?chapter=206&interface=VIEW_TAC&part=10&title=1"
     format: html
     citation: "1 TAC chapter 206"
@@ -328,7 +328,7 @@ sources:
     stub_reason: "Seen in bytes fetched from DIR's own host: the Internet and Email Domain Name Management Policy prints 'Texas Administrative Code, Title 1, Chapter 206 (State Web Sites)' and 'Texas Administrative Code Section 206.3', and the State Website Linking and Privacy Policy prints '1 TAC Chapter 206'. The portal page for Title 1, Part 10, Chapter 206 is the same empty script shell as for chapter 477 (HTTP 200, 2,530 bytes, <div id=\"content\"></div> and a script bundle, no rule text), and the text is reachable only through the portal's JavaScript API, which is not called. No static official page serves the whole chapter. Re-measured 2026-11-12 for the owner's seed-whole approval (decision 2): the portal page is still HTTP 200, 2,530 bytes, an empty script shell, and the Texas Register's 2018 Annual Index of Rules (https://www.sos.state.tx.us/texreg/18ai/Rules.html, HTTP 200) lists 'CHAPTER 206. STATE WEBSITES' under Part 10, Department of Information Resources; the obstacle is not gone, so it stays a stub."
     why_relevant: "DIR's rules on state web sites, which the seeded Internet and Email Domain Name Management Policy and State Website Linking and Privacy Policy cite as applying to state agencies (the printed section 206.3 defines the state agencies covered)."
   - id: tx-tac-1-213
-    sha256: ""
+    sha256: "dc8b42ccd14afe3739fd43365e06c8d2da9805941aed9e2f85f935e1113b1d31"
     url: "https://texas-sos.appianportalsgov.com/rules-and-meetings?chapter=213&interface=VIEW_TAC&part=10&title=1"
     format: html
     citation: "1 TAC chapter 213"
@@ -343,7 +343,7 @@ sources:
     why_relevant: "DIR's rules on electronic and information resources (EIR) accessibility for state agencies and institutions of higher education, cited by the FY 26-27 Training Program Certification Standards as accessibility standards; the seeded Government Code chapter 2054 has a subchapter on access to electronic and information resources (M)."
 
   - id: tx-tac-13-6-subch-c
-    sha256: ""
+    sha256: "766d06c187c960cfffd7baeb1cd5100c42611b4c21b2958fa56ad19783bb883d"
     url: "https://texas-sos.appianportalsgov.com/rules-and-meetings?chapter=6&interface=VIEW_TAC&part=1&title=13"
     format: html
     citation: "13 TAC chapter 6, subchapter C"
@@ -359,7 +359,7 @@ sources:
 
   # ---- Index and program pages, watched
   - id: tx-watch-dir-resource-library
-    sha256: ""
+    sha256: "e47d5d70be21f98fc177b6447f437b34f21a538a1c88658296cf405315146be1"
     url: "https://dir.texas.gov/resource-library"
     format: html
     citation: "DIR Resource Library"
@@ -419,7 +419,7 @@ sources:
     watch_only: true
     why_relevant: "DIR's page on 1 TAC 202 and its resources (the Security Control Standards Catalog and the Control Crosswalk); where a move of the chapter to the Texas Cyber Command would show."
   - id: tx-watch-dir-prohibited-technologies
-    sha256: ""
+    sha256: "1704b5d7bd156dc24d48afb777e520ad14944891a4b27c6ec56b45eacfdea0aa"
     url: "https://dir.texas.gov/information-security/covered-applications-and-prohibited-technologies"
     format: html
     citation: "DIR page: Covered Applications and Prohibited Technologies"
@@ -431,7 +431,7 @@ sources:
     watch_only: true
     why_relevant: "Carries the prohibited software and hardware lists (last updated February 4, 2026), the Statewide Security Plan and the model covered-applications policy. The lists are page content with no document of their own."
   - id: tx-watch-dir-ai-templates
-    sha256: ""
+    sha256: "b24f28b2879a2d415b7a0dcffafa3c18631c49547c67e9cd58751bc8bb652129"
     url: "https://dir.texas.gov/ai-templates-and-resources"
     format: html
     citation: "DIR page: AI Templates and Resources"

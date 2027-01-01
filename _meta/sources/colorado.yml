@@ -102,6 +102,7 @@ sources:
 
   # ---- Colorado stub: a statute held out for an owner decision (the Washington equivalent, RCW 43.386, is stubbed the same way)
   - id: co-crs-24-18-pt3
+    sha256: "5679f4e4d99e376a783af2697f19afb11a07298fecb048dbbd60d92aa5f1fe7c"
     url: https://olls.info/crs/crs2026-title-24.htm
     format: html
     citation: "C.R.S. title 24, article 18, part 3"
@@ -189,6 +190,7 @@ sources:
     recheck: monthly
     why_relevant: "Rules under C.R.S. 24-37.5-106 (4) and 24-37.5-126 that establish the State's technology lifecycle plan: the inventory and categorization of state IT assets, the annual fiscal impact analysis and the annual technical debt estimate."
   - id: co-watch-ccr-oit-rules
+    sha256: "fadb095f578c97d6cb580f60e3b7942e6d6ffa4e329531e8853ff6e500cd1df6"
     url: https://www.sos.state.co.us/CCR/NumericalCCRDocList.do?deptID=6&agencyID=168
     format: html
     citation: "Code of Colorado Regulations: Governor's Office of Information Technology (8 CCR 1501)"
@@ -213,6 +215,7 @@ sources:
   # Each PDF opens with a header table (Document ID, Title, Issuing Authority, Version, Effective Date, Last Updated): the ingester
   # requires the Document ID to equal `document_id`, the Issuing Authority line to name OIT, and refuses a version marked (Draft).
   - id: co-watch-oit-standards-policies-guides
+    sha256: "306e4aa1d2399129c0e6d4f584563b5b6745c76f572ef6022bda76a5249eb24c"
     url: https://oit.colorado.gov/standards-policies-guides
     format: html
     citation: "OIT Standards, Policies & Guides"
@@ -224,6 +227,7 @@ sources:
     watch_only: true
     why_relevant: "The section's front page: its Rules & Rulemaking, Policies & Governance and Technical Standards pages, the Mandatory Procedures it lists as PDFs (Delegation of Authority Procedure and the two Real-time Billing Dispute procedure files), the OIT Guides, and the Drafts for Consultation. Read 2026-11-11 (HTTP 200 to the Fetcher). A new or removed procedure shows here."
   - id: co-watch-oit-technical-standards
+    sha256: "1ea7572a55f72787ef5e7f990dd83739f93b8c75a326a2db0334d6a4fec69a14"
     url: https://oit.colorado.gov/standards-policies-guides/technical-standards
     format: html
     citation: "OIT Technical Standards"
@@ -235,6 +239,7 @@ sources:
     watch_only: true
     why_relevant: "OIT's list of the technical standards the Office of Enterprise Architecture has issued (41 files on 2026-11-11, in five groups: Accessibility, Applications, Data and Databases, Information Security, Infrastructure), each a Google Drive PDF. The older address .../technical-standards-policies answers the same page. Additions, removals and re-links show here; the page says 'A Broader Review is Underway' and that the directory is expected to change."
   - id: co-watch-oit-policies-governance
+    sha256: "bb671c99503acbd450dae19f5566eec88dd0bf2ca7e29c55726e28ba21f025e8"
     url: https://oit.colorado.gov/policies-governance
     format: html
     citation: "OIT Policies & Governance"
@@ -246,6 +251,7 @@ sources:
     watch_only: true
     why_relevant: "OIT's list of Current Statewide Policies (Enterprise Governance, Generative AI, Information Security, Real-time Billing Disputes, OIT Internal Policies; 10 Google Drive PDFs on 2026-11-11) and of the governance frameworks open for comment. Additions, removals, and a draft's move to in-force show here."
   - id: co-watch-oit-rules-information
+    sha256: "337d8246e672af2a4804afc35b252133830793ca9a4c16971d23ee3a8d769dc1"
     url: https://oit.colorado.gov/standards-policies-guides/general-oit-rules-information
     format: html
     citation: "OIT General Rules Information"
@@ -307,6 +313,7 @@ sources:
     listed_as: "TS-APP-009: Continuous Integration Servers"
     why_relevant: "OIT technical standard TS-APP-009 (Applications): Continuous Integration Servers (Custom Applications). OIT's Technical Standards page lists it as issued by the Office of Enterprise Architecture and approved by the OIT Architecture Review Board; the file prints its own effective date, version and last-updated date."
   - id: co-oit-ts-app-010
+    sha256: "78387aff92ce95526aa0b1f953abefa5aa20df972b138ad7cce59d022c0c9b63"
     url: https://drive.google.com/uc?export=download&id=1u1a4QCheQmhru44LtlQdYajZdvBeHHut
     format: pdf
     citation: "TS-APP-010"
@@ -372,6 +379,7 @@ sources:
     listed_as: "TS-DAT-002: Secure File Transfer"
     why_relevant: "OIT technical standard TS-DAT-002 (Data and Databases): Secure File Transfer. OIT's Technical Standards page lists it as issued by the Office of Enterprise Architecture and approved by the OIT Architecture Review Board; the file prints its own effective date, version and last-updated date."
   - id: co-oit-ts-dbs-001
+    sha256: "90abc0bfc71a2bee98b59467fa63ca4f76f68d1cdfc7fdc417807289b3f9f36c"
     url: https://drive.google.com/uc?export=download&id=1X_deJtmgRMouYfiF-ICbn1nBvgh6DqOv
     format: pdf
     citation: "TS-DBS-001"
@@ -805,6 +813,7 @@ sources:
     listed_as: "TS-INF-009: Infrastructure as Code Standard"
     why_relevant: "OIT technical standard TS-INF-009 (Infrastructure): Infrastructure as Code Standard. OIT's Technical Standards page lists it as issued by the Office of Enterprise Architecture and approved by the OIT Architecture Review Board; the file prints its own effective date, version and last-updated date."
   - id: co-oit-ts-inf-010
+    sha256: "5f1502d0a8b871e75af5f8fe27a64324c23a48573df2ff8ebad8068b2f13378c"
     url: https://drive.google.com/uc?export=download&id=1O8qS19T-_EjvQi0DFTGn889JJZ-NI4JG
     format: pdf
     citation: "TS-INF-010"
@@ -1117,6 +1126,7 @@ sources:
   # were read for titles; the ones about state IT, cybersecurity, data or AI are the stub below and the records in the left-out
   # comment. governor.colorado.gov itself did not answer (ConnectTimeout, one request).
   - id: co-eo-b-2019-013
+    sha256: "9b33748634039c2b2c4e0b40838111069bc5a10483fd0838a14e159404536850"
     url: https://drive.google.com/uc?export=download&id=1Km0kUbib3FGiza6d8_C83KTFMC3fMn6W
     format: pdf
     citation: "B 2019 013"
@@ -1134,6 +1144,7 @@ sources:
 
   # ---- Colorado executive order index pages to watch
   - id: co-watch-co-governor-executive-orders
+    sha256: "e67ed64bb753b671678f01d37234375e5e039e452d7158e5856b0659de67118f"
     url: https://www.colorado.gov/governor/executive-orders
     format: html
     citation: "Colorado Governor's executive orders"
@@ -1145,6 +1156,7 @@ sources:
     watch_only: true
     why_relevant: "The Governor's list of executive orders by year (2019 to 2026 on 2026-11-11). A new year page or a changed link shows here. The current year's list is co-watch-co-governor-2026-orders."
   - id: co-watch-co-governor-2026-orders
+    sha256: "aae58b3db1e158f5513603bb92764c99997be614f2d07d7a45937bd5bb474cb0"
     url: https://www.colorado.gov/governor/2026-executive-orders
     format: html
     citation: "Colorado Governor's 2026 executive orders"
@@ -1158,6 +1170,7 @@ sources:
 
   # ---- Colorado index pages to watch (additions and removals go through seed-list review)
   - id: co-watch-crs-titles-download
+    sha256: "995bfbcf61a48de14b970864374e206088322947c31e4f9d78ac68926e9d7eb6"
     url: https://leg.colorado.gov/agencies/office-legislative-legal-services/2026-crs-titles-download
     format: html
     citation: "2026 CRS Titles for Download"

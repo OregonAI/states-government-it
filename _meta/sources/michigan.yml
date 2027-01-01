@@ -278,7 +278,7 @@ sources:
   found_via: Executive Order 2009-55 (mi-eo-2009-55) cites it ('Section 4 of the Records Reproduction Act, 1992 PA 116, MCL 24.404'); the act's own PDF, read 2026-11-13 through the Fetcher, and the section page https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-24-404
   why_relevant: 'The procedure for the technical standards on electronic records storage and reproduction: the board approves, disapproves or revises a proposed standard within 60 days, the department must first seek advice from the department of information technology and from county, municipal and information-technology-industry representatives (24.404(2)), and standards take effect only after publication in the Michigan register (24.404(3)). Owner scope decision 2026-11-13 (adjacent subject whose focus is governance of IT). Section 24.403 (a law that references the act incorporates the approved reproduction methods, for reproductions made by private persons) is not seeded: it does not govern state IT.'
 - id: mi-watch-leg-executive-orders
-  sha256: ''
+  sha256: "0b36cc7d6143a71a1b3e16ecdea9a919424e66a9387091ac8678fcbb60b0107e"
   url: https://www.legislature.mi.gov/Laws/ExecutiveOrders
   format: html
   citation: 'Legislature: Executive Orders list'
@@ -291,7 +291,7 @@ sources:
   watch_only: true
   why_relevant: The Legislature's list of executive orders. The page opened on the current year (2026) when fetched; the other 33 years (1993 to 2025) are the same page with ?year=YYYY and are not watched, so only a new 2026 order is reported. All 834 rows of 1993 to 2026 were read on 2026-11-12.
 - id: mi-watch-leg-executive-reorgs
-  sha256: ''
+  sha256: "99b8261961c3976cc4fe46e0e73a863eeb9ae5274b44a05653e7e867ec6a38c9"
   url: https://www.legislature.mi.gov/Laws/ExecutiveReorgs
   format: html
   citation: 'Legislature: Executive Reorganization Orders list'
@@ -304,7 +304,7 @@ sources:
   watch_only: true
   why_relevant: The Legislature's list of executive reorganization orders (the compiled form of the reorganization executive orders). The page opens on the current year (2026) and its table has no rows (the header row only) when fetched on 2026-11-12, and the other years are not watched, so it reports only an order filed in the current year that moves IT functions (a review-the-seed-list report).
 - id: mi-watch-ars-admin-code
-  sha256: ''
+  sha256: "7eae7aed5e1f01cb82ffa5d942200ea3d501b6d33f69d744cda7f5c47dd4fae7"
   url: https://ars.apps.lara.state.mi.us/AdminCode/DeptBureauAdminCode
   format: html
   citation: 'LARA ARS: Michigan Administrative Code, all departments'

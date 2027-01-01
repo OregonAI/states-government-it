@@ -54,6 +54,7 @@ sources:
   why_relevant: 'Governor Noem''s order barring state employees, agencies and state contractors from downloading or using any application or website owned or controlled by Tencent Holdings, including WeChat, on government devices or state-owned or state-leased equipment, and directing the Commissioner of the Bureau of Information and Telecommunications to designate other applications, websites and services detrimental to state security (consistent with Executive Order 2022-10) and to keep a public list of them. The Commissioner''s designations are the authority for later bans of other applications. In force: not among the orders rescinded by Executive Order 2025-08.'
 
 - id: sd-eo-2026-02
+  sha256: "a9c838850185efc8e4760e29c12ceb3e910679c47b09dff820e42af1878ab4a4"
   url: https://sdsos.gov/general-information/executive-actions/executive-orders/assets/2026%20Executive%20Orders/2026-02.pdf
   format: pdf
   citation: Executive Order 2026-02
@@ -69,6 +70,7 @@ sources:
   why_relevant: 'Governor Rhoden''s reorganization order, submitted to the Legislature on 13 January 2026 and effective ninety days after submission: transfers the functions and programs of the former Bureau of Information and Telecommunications and of its Commissioner to the Bureau of Information and Technology and the Commissioner of Information and Technology, and directs the Code Commission to make the name change in the listed sections of the Codified Laws (which is why the section pages of SDCL 1-33 cite SL 2026, ch 1 (Ex. Ord. 26-2)). The title is the Secretary of State list''s row title wrapped around the order''s own heading.'
 
 - id: sd-itsp-contractor-6-0
+  sha256: "602ad50590e6eee3d6bf0fa1fea237019e53b8574b9c8824d9768f50666e44c7"
   url: https://www.sd.gov/bit?id=kb_article_view&sysparm_article=KB0010792
   format: html
   citation: BIT Information Technology Security Policy (ITSP) - Contractor
@@ -84,6 +86,7 @@ sources:
   why_relevant: 'The Bureau''s statewide information technology security policy for contractors working on or with State IT resources: general policy, the Chief Information Security Officer, the Security Infrastructure and Security Operations Teams and the BIT Executive Working Group on Cyber Security, background checks, confidentiality, incident reporting and the platform security sections (per the contents of the bfm.sd.gov copy).'
 
 - id: sd-itsp-client-6-0
+  sha256: "5ca2b6918b0975d465f04300294fa89719057b8af135f8edebb78ae642702e6c"
   url: https://www.sd.gov/sys_attachment.do?sys_id=bf0ea0f39710c350b369b94de053af82
   format: pdf
   citation: BIT Information Technology Security Policy, Client Version 6.0 (March 2026)
@@ -99,6 +102,7 @@ sources:
   why_relevant: 'The Bureau''s statewide information technology security policy for State employees and agencies (the client version of the policy whose contractor version is the entry above): general policy, the CISO and security teams, electronic monitoring, remote access, confidentiality, security awareness, regulated data, incident reporting, social media, and mainframe, server, network and data-center security sections.'
 
 - id: sd-bit-ai-guidance
+  sha256: "ee139cc398053665f8b0436b4a69e430387964d79e9eb8087ed90a1b6c3aedf8"
   url: https://www.sd.gov/bit?id=bit_standards_ai_guidance
   format: html
   citation: BIT Standards AI Guidance
@@ -114,6 +118,7 @@ sources:
   why_relevant: The Bureau's guidance on artificial intelligence for state agencies, which a third-party index dates to 2024 and describes as guidelines for responsible use of AI-generated content (not confirmed in bytes).
 
 - id: sd-bhra-genai-acceptable-use
+  sha256: "9d1ae2ce8aa30842d7e2ef31f561277d9d433a11934ad88b7f10ca735c7b7b6d"
   url: https://www.sd.gov/bhra?id=cs_kb_article_view&sysparm_article=KB0044679&sys_kb_id=21e2888497f90350b369b94de053af30&spa=1
   format: html
   citation: State of South Dakota Generative Artificial Intelligence Acceptable Use Policy
@@ -129,6 +134,7 @@ sources:
   why_relevant: 'The executive branch''s generative-AI policy as the Legislative Research Council''s memorandum describes it: an employee may use generative AI tools for work only with the approval of agency leadership, must review the output, and must follow the agency''s rules for sensitive or confidential data. It is a Bureau of Human Resources and Administration policy that governs state employees'' use of AI.'
 
 - id: sd-accessibility-policy
+  sha256: "d0c5a04599e11b29212ca8cb28c93f355b9a73c0dbd1854dbc6ab1fd723adc75"
   url: https://www.sd.gov/cs?id=kb_article_view&sysparm_article=KB0010219
   format: html
   citation: South Dakota Online Accessibility Policy
@@ -144,6 +150,7 @@ sources:
   why_relevant: The accessibility policy for South Dakota State Government's online presence, a statewide digital-services policy binding state government web content (its text could not be read, so its terms are not described here).
 
 - id: sd-watch-sdcl-1-33
+  sha256: "3bfaa4fccf7fbee09c79773d07737374c6ff01e5d587b72d3e451cd6af54075b"
   url: https://sdlegislature.gov/api/Statutes/1-33.html
   format: html
   citation: 'SDCL chapter 1-33 section list'
@@ -157,6 +164,7 @@ sources:
   why_relevant: The chapter's list of sections and captions (65 numbers, repealed ones printed as such). A section added to the Bureau of Information and Technology's part of the chapter, or a repeal, raises a review-the-seed-list report.
 
 - id: sd-watch-executive-orders
+  sha256: "efe700e592e69001b7ab358e7bfcbc7e26b778ab717459b7f8571a69133c8103"
   url: https://sdsos.gov/general-information/executive-actions/executive-orders/search/
   format: html
   citation: 'Secretary of State page: Executive Orders'

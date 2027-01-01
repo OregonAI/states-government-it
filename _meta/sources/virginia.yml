@@ -207,6 +207,7 @@ sources:
   jurisdiction: virginia
   recheck: monthly
 - id: va-eo-46-2025
+  sha256: "089687860b62383da170cb6873d500779390dc9df146d75c632d7a33aac14058"
   url: https://rosetta.virginiamemory.com/delivery/DeliveryManagerServlet?dps_pid=IE4126361
   format: html
   citation: Executive Order 46 (2025)
@@ -1014,6 +1015,7 @@ sources:
   jurisdiction: virginia
   recheck: monthly
 - id: va-enterprise-data-standards
+  sha256: "39f77c65698e3b22f23a7e1868e6dabeb2bac47c3d1e3b5931a2843c0f85c4f2"
   url: https://www.vita.virginia.gov/media/vitavirginiagov/it-governance/psgs/pdf/COV_Adopted_Standards.xlsx
   format: xlsx
   citation: Enterprise Data Standards
@@ -1028,6 +1030,7 @@ sources:
   jurisdiction: virginia
   recheck: monthly
 - id: va-watch-vita-psg-library
+  sha256: "5f91f245c416827c4cda4551b1c0a560156926cab6ca048368b7c60726723a07"
   url: https://www.vita.virginia.gov/policy--governance/governance/policies-standards--guidelines/
   format: html
   citation: VITA Policies, Standards & Guidelines library
@@ -1040,6 +1043,7 @@ sources:
   jurisdiction: virginia
   recheck: monthly
 - id: va-watch-vita-governance
+  sha256: "1d8687d344f4bc8205f9a9a5b7345325235e2f3d2e29e5db0873b8841dd46d8d"
   url: https://www.vita.virginia.gov/policy--governance/governance/
   format: html
   citation: VITA Governance page
@@ -1052,6 +1056,7 @@ sources:
   jurisdiction: virginia
   recheck: monthly
 - id: va-watch-vita-ea
+  sha256: "2049b24ce50591c3d069f49dd06f5ae840baa5b74ebe328ae5dc6769b6db5672"
   url: https://www.vita.virginia.gov/policy--governance/enterprise-architecture/
   format: html
   citation: VITA Enterprise Architecture page
@@ -1065,6 +1070,7 @@ sources:
   jurisdiction: virginia
   recheck: monthly
 - id: va-watch-vita-itim
+  sha256: "c71e39754a53eb873303b4b7cfb336fbe5e6d8c064baa34c3e84e36eab8e8e4d"
   url: https://www.vita.virginia.gov/policy--governance/it-investment-management/
   format: html
   citation: VITA IT Investment Management page
@@ -1077,6 +1083,7 @@ sources:
   jurisdiction: virginia
   recheck: monthly
 - id: va-watch-vita-pm
+  sha256: "436043a209c4a7d6e8485df2bfe7e5740fa3247ef396b9995c22a830b1d77531"
   url: https://www.vita.virginia.gov/policy--governance/project-management/
   format: html
   citation: VITA Project Management page
@@ -1089,6 +1096,7 @@ sources:
   jurisdiction: virginia
   recheck: monthly
 - id: va-watch-vita-ai
+  sha256: "6b9dccec07bf198d99a5dfc1eba78936013c668e16e28c5180fdbab19b9066e0"
   url: https://www.vita.virginia.gov/policy--governance/governance/artificial-intelligence/
   format: html
   citation: VITA Artificial Intelligence page
@@ -1101,6 +1109,7 @@ sources:
   jurisdiction: virginia
   recheck: monthly
 - id: va-watch-odga-agency-resources
+  sha256: "e1fbdc056c2bd1dbae32d612d851abdad26f861b217bc2485727c2656f6c58b5"
   url: https://www.odga.virginia.gov/agency-resources/
   format: html
   citation: ODGA Agency Resources page
@@ -1114,6 +1123,7 @@ sources:
   jurisdiction: virginia
   recheck: monthly
 - id: va-watch-governor-executive-actions
+  sha256: "ee1014093467e39d19e95db027a3f4d60f834cc4f72f03381878343f03bcb21b"
   url: https://www.governor.virginia.gov/executive-actions/
   format: html
   citation: Governor's Executive Actions page
@@ -1127,6 +1137,7 @@ sources:
   recheck: monthly
 
 - id: va-watch-vita-procurement-policies
+  sha256: "cf6f222b88e1ab12641ed09c653f3c230ac012425959e0d9fe40006ada2af327"
   url: https://www.vita.virginia.gov/procurement/forms-policies/procurement-policies/
   format: html
   citation: 'VITA Procurement Policies page'
@@ -1139,6 +1150,7 @@ sources:
   jurisdiction: virginia
   recheck: monthly
 - id: va-watch-townhall-vita-guidance
+  sha256: "d56bb0f0dfefec8b3e8d884691a215fc40fb8f5ba7845b8beeac80f18903b6c4"
   url: https://townhall.virginia.gov/L/GDocs.cfm?agencynumber=136
   format: html
   citation: 'Virginia Regulatory Town Hall: VITA guidance documents in effect'
@@ -1152,6 +1164,7 @@ sources:
   jurisdiction: virginia
   recheck: monthly
 - id: va-watch-admincode-title1
+  sha256: "e206114ba437b3b56eeb56bbcba4d780959e63a3be7d52bb7ecc158726a4c1c3"
   url: https://law.lis.virginia.gov/admincode/title1/
   format: html
   citation: 'Virginia Administrative Code Title 1 contents'

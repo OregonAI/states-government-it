@@ -99,7 +99,7 @@ sources:
     why_relevant: "The Florida Digital Service's guide to calculating Net Present Value for state IT project analysis and comparing projects when only some can be funded, tied to the Schedule IV-B and the Legislative Budget Request instructions. The file prints its title as 'Using Net Present Value to Prioritize State Information Technology Projects'; the Project Oversight Resources page lists it as 'Net Present Value Guide for State Information Technology Projects'. Guidance: OWNER DECISION (see left_out)."
   # ---- Rules: Florida Administrative Code chapters, stubs (legacy .doc, no reader on this machine)
   - id: fl-fac-60gg-1
-    sha256: ""
+    sha256: "05b59de57864e1ad6176c779fa332da8a5ade6d45d0778fdf9f99be00a083ada"
     url: "https://www.flrules.org/gateway/readFile.asp?sid=0&tid=0&cno=60GG-1&caid=1724677&type=4&file=60GG-1.doc"
     format: doc
     citation: "Chapter 60GG-1, Florida Administrative Code"
@@ -114,7 +114,7 @@ sources:
     found_via: "https://www.flrules.org/gateway/ChapterHome.asp?Chapter=60GG-1"
     why_relevant: "Chapter 60GG-1 (rules 60GG-1.001 to 60GG-1.004 in force; 60GG-1.005 to 60GG-1.009 shown as Repealed; each shown effective 6/17/2026): purpose and applicability, project management standards, project oversight requirements, and the plan of action and milestones for Florida information technology projects. Issued by the Department of Management Services, Florida Digital Service, under s. 282.0051 (rulemaking authority listed on the chapter's rule pages)."
   - id: fl-fac-60gg-2
-    sha256: ""
+    sha256: "289f9357362c63a4be4c018fab31b28fe6d3b50c240c8c309fb8e0517ced0733"
     url: "https://www.flrules.org/gateway/readFile.asp?sid=0&tid=0&cno=60GG-2&caid=1576849&type=4&file=60GG-2.doc"
     format: doc
     citation: "Chapter 60GG-2, Florida Administrative Code"
@@ -129,7 +129,7 @@ sources:
     found_via: "https://www.flrules.org/gateway/ChapterHome.asp?Chapter=60GG-2"
     why_relevant: "Chapter 60GG-2, the state's cybersecurity standards for state agencies: 60GG-2.001 purpose, applicability, definitions and agency requirements (effective 9/18/2022; its history note cites rulemaking authority s. 282.318(11) and the NIST Framework for Improving Critical Infrastructure Cybersecurity), 60GG-2.002 Identify, .003 Protect, .004 Detect, .005 Respond, .006 Recover (all 9/18/2022), 60GG-2.0075 Unmanned Aerial Systems (UAS) Minimum Security Requirements (4/5/2023) and 60GG-2.008 Prohibited Applications (12/18/2023). The core of the state's cybersecurity rules."
   - id: fl-fac-60gg-3
-    sha256: ""
+    sha256: "0a633631100d9bca9eed033d7efe308d1245a513b50a95b37196fda1b69d2a1c"
     url: "https://www.flrules.org/gateway/readFile.asp?sid=0&tid=0&cno=60GG-3&caid=1728169&type=4&file=60GG-3.doc"
     format: doc
     citation: "Chapter 60GG-3, Florida Administrative Code"
@@ -144,7 +144,7 @@ sources:
     found_via: "https://www.flrules.org/gateway/ChapterHome.asp?Chapter=60GG-3"
     why_relevant: "Chapter 60GG-3 (60GG-3.001 Definitions and 60GG-3.002 Physical Access and Security, 6/30/2026; 60GG-3.004 shown Repealed; 60GG-3.007 Budgeting and Accounting, State Data Center Cost-Recovery Methodology, 7/13/2017): the state data center rules."
   - id: fl-fac-60gg-4
-    sha256: ""
+    sha256: "5b31724708ef91d7c727ddf9032c649ff792dddc56a0e561402f1a1e99503854"
     url: "https://www.flrules.org/gateway/readFile.asp?sid=0&tid=0&cno=60GG-4&caid=1324455&type=4&file=60GG-4.doc"
     format: doc
     citation: "Chapter 60GG-4, Florida Administrative Code"
@@ -159,7 +159,7 @@ sources:
     found_via: "https://www.flrules.org/gateway/ChapterHome.asp?Chapter=60GG-4"
     why_relevant: "Chapter 60GG-4 (60GG-4.001 to 60GG-4.005, all effective 1/9/2020): cloud purchase and contract elements, cloud financials, cloud security and risk mitigation strategy, and variance or waiver requests, for state agencies under the cloud-first policy of s. 282.206."
   - id: fl-fac-60gg-5
-    sha256: ""
+    sha256: "8a3d98365f4eb3185aeed99803c24b18cc4d69d469b65f44e5c174573edb0fc2"
     url: "https://www.flrules.org/gateway/readFile.asp?sid=0&tid=0&cno=60GG-5&caid=1531841&type=4&file=60GG-5.doc"
     format: doc
     citation: "Chapter 60GG-5, Florida Administrative Code"
@@ -174,7 +174,7 @@ sources:
     found_via: "https://www.flrules.org/gateway/ChapterHome.asp?Chapter=60GG-5"
     why_relevant: "Chapter 60GG-5 (60GG-5.002 Enterprise Architecture in force, effective 4/5/2023; 60GG-5.001 and 60GG-5.003 shown Repealed): the statewide enterprise architecture standards and deliverables enterprise agencies must follow."
   - id: fl-fac-60ff-3
-    sha256: ""
+    sha256: "f3b0c394257fe86a3c0681966ce82c8a331dbad39bebb42577b82a79c826a2e7"
     url: "https://www.flrules.org/gateway/readFile.asp?sid=0&tid=0&cno=60FF-3&caid=1477521&type=4&file=60FF-3.doc"
     format: doc
     citation: "Chapter 60FF-3, Florida Administrative Code"
@@ -190,7 +190,7 @@ sources:
     why_relevant: "Chapter 60FF-3 (60FF-3.004 Protection Standards for State Network, 60FF-3.005 Security Breach Protection Provisions Required for Department Approved Use of Third Party Network Equipment, Services and Software, and 60FF-3.006 Department Response to System Failures, Security Breaches and Security Exposures, all effective 5/19/2022; 60FF-3.001 shown Repealed): the Department of Management Services' security rules for the SUNCOM state network, which 60GG-2 cross-references. The chapter also holds SUNCOM service-change, cost-recovery, numbering and exemption rules (60FF-3.002, .003, .007 to .011), which ride along."
   # ---- Index pages as watch_only
   - id: fl-watch-flrules-60gg-1
-    sha256: ""
+    sha256: "e6663189b00b65b559bfd6661d459c6882175221bd29855186ed7c8991fe6816"
     url: "https://www.flrules.org/gateway/ChapterHome.asp?Chapter=60GG-1"
     format: html
     citation: "flrules.org chapter 60GG-1"
@@ -202,7 +202,7 @@ sources:
     watch_only: true
     why_relevant: "The Department of State's chapter page: the rule chapter list with each rule's effective date (nine rules listed on 2026-11-11, five shown Repealed): the watch sees an amendment or a new rule."
   - id: fl-watch-flrules-60gg-2
-    sha256: ""
+    sha256: "34b12b99c10e1d3c4e00edfc38a1d42700716ec9dcba504108841f44e011a1da"
     url: "https://www.flrules.org/gateway/ChapterHome.asp?Chapter=60GG-2"
     format: html
     citation: "flrules.org chapter 60GG-2"
@@ -214,7 +214,7 @@ sources:
     watch_only: true
     why_relevant: "The Department of State's chapter page: the list of eight rules and their effective dates (latest 12/18/2023 for 60GG-2.008)."
   - id: fl-watch-flrules-60gg-3
-    sha256: ""
+    sha256: "ff3a3c7be2c106857e8932ef268fdecf0a417edd449048d8549f63f8de159538"
     url: "https://www.flrules.org/gateway/ChapterHome.asp?Chapter=60GG-3"
     format: html
     citation: "flrules.org chapter 60GG-3"
@@ -226,7 +226,7 @@ sources:
     watch_only: true
     why_relevant: "The Department of State's chapter page: the list of four rules (two shown effective 6/30/2026, one Repealed)."
   - id: fl-watch-flrules-60gg-4
-    sha256: ""
+    sha256: "01565f1fd943134c4e93a6301e263e9580d9ec22b712a07b5e0421d2538da37d"
     url: "https://www.flrules.org/gateway/ChapterHome.asp?Chapter=60GG-4"
     format: html
     citation: "flrules.org chapter 60GG-4"
@@ -238,7 +238,7 @@ sources:
     watch_only: true
     why_relevant: "The Department of State's chapter page: the list of five rules, all effective 1/9/2020."
   - id: fl-watch-flrules-60gg-5
-    sha256: ""
+    sha256: "3ce9ed9d55aaf1f671edd8ade705c50cbe7e966778ba80224cbac5a4017a5a2d"
     url: "https://www.flrules.org/gateway/ChapterHome.asp?Chapter=60GG-5"
     format: html
     citation: "flrules.org chapter 60GG-5"
@@ -250,7 +250,7 @@ sources:
     watch_only: true
     why_relevant: "The Department of State's chapter page: the list of three rules (one in force, two shown Repealed)."
   - id: fl-watch-flrules-60ff-3
-    sha256: ""
+    sha256: "ed9807d33abedc067b0a39049ba02dfe31b7b7d6ef704a0cffb2d3ec0bb1105e"
     url: "https://www.flrules.org/gateway/ChapterHome.asp?Chapter=60FF-3"
     format: html
     citation: "flrules.org chapter 60FF-3"
@@ -262,7 +262,7 @@ sources:
     watch_only: true
     why_relevant: "The Department of State's chapter page: the list of eleven rules of the SUNCOM state network chapter."
   - id: fl-watch-flrules-div-60gg
-    sha256: ""
+    sha256: "392e3998c63d632a45a9b0a7d68ec72fd6fe9761b6b6b6545162d74c8cd8fe89"
     url: "https://flrules.org/gateway/Division.asp?DivID=1376"
     format: html
     citation: "flrules.org division 60GG"
@@ -274,7 +274,7 @@ sources:
     watch_only: true
     why_relevant: "The division page lists the Florida Digital Service's rule chapters (60GG-1 to 60GG-5 on 2026-11-11): the watch sees a new chapter."
   - id: fl-watch-flrules-div-60ff
-    sha256: ""
+    sha256: "8c2cd9d4915ecdcdf33aa28a849da2c701b0fcd2450b113a100a84c762e2fc38"
     url: "https://www.flrules.org/gateway/Division.asp?DivID=765"
     format: html
     citation: "flrules.org division 60FF"
@@ -286,7 +286,7 @@ sources:
     watch_only: true
     why_relevant: "The Department of Management Services' Technology Program division: chapters 60FF-1 to 60FF-6 on 2026-11-11 (only 60FF-3 is seeded)."
   - id: fl-watch-flgov-executive-orders
-    sha256: ""
+    sha256: "8729634f086863f6a6ab9038f6aef82973ea7525ff1969b1b6e1fdf6888c1717"
     url: "https://www.flgov.com/eog/news/executive-orders?field_eo_category_value=1&field_date_value=All&keys="
     format: html
     citation: "Governor's Executive Orders (all years)"
@@ -298,7 +298,7 @@ sources:
     watch_only: true
     why_relevant: "The Governor's list with the visitor filter form's year set to Any (the default view shows 2026 only, so the plain page hides every earlier order). 24 rows a page, newest first; the watch sees additions to the front. Titles are mostly 're:' lines, so an IT order is found by reading the order, not the title."
   - id: fl-watch-digital-sitemap
-    sha256: ""
+    sha256: "b2056b75eaa6cd0fb5e5535f0323031f24e34e5aa4d280e83a3dd525c84f85ad"
     url: "https://www.digital.fl.gov/sitemap.xml"
     format: xml
     citation: "digital.fl.gov sitemap"

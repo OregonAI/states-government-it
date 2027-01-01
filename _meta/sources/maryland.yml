@@ -1247,6 +1247,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-doit-policies
+  sha256: "ec8a8aa6bf9eea0e0923ace7fc8fd30a7f5b271df7d96c59333d38f78148ece1"
   url: https://doit.maryland.gov/policies/Pages/default.aspx
   format: html
   citation: DoIT Policies & Guidance (home of the statewide IT policy library)
@@ -1259,6 +1260,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-doit-policies-accessibility
+  sha256: "4a4aecdf94e33a9ecabab9450d87486ac4d19c2232852239fed1e505b517db5a"
   url: https://doit.maryland.gov/policies/Accessibility/Pages/default.aspx
   format: html
   citation: 'DoIT Policies: Accessibility'
@@ -1271,6 +1273,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-doit-policies-ai
+  sha256: "70c11a4ac6bdf67039e783280b0abf040ce2a62ef898a64807eb311573be2196"
   url: https://doit.maryland.gov/policies/ai/Pages/default.aspx
   format: html
   citation: 'DoIT Policies: AI'
@@ -1283,6 +1286,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-doit-policies-ci
+  sha256: "e576a5f68754ada6ffaa4f02517fb960661f68cd8b67d4d1ab4724d5fc8e0743"
   url: https://doit.maryland.gov/policies/ci/Pages/default.aspx
   format: html
   citation: 'DoIT Policies: Cybersecurity & Privacy Policy Suite'
@@ -1295,6 +1299,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-doit-policies-departmental
+  sha256: "04ac23198aedfe08288efeb88c3fe27c036287554ce6d6126e7b0bc21c127469"
   url: https://doit.maryland.gov/policies/Departmental/Pages/default.aspx
   format: html
   citation: 'DoIT Policies: Departmental'
@@ -1307,6 +1312,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-doit-policies-hardware
+  sha256: "6551d120c54f49779554bc0ce9d78301e53a0a0feacdaa02af0f526ce4972fb1"
   url: https://doit.maryland.gov/policies/hardware/Pages/default.aspx
   format: html
   citation: 'DoIT Policies: Hardware'
@@ -1319,6 +1325,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-doit-policies-mitdp
+  sha256: "371b8b8f4b1655b29f46b844f60c3b22481f388ac4485ef4f97146597613f0f1"
   url: https://doit.maryland.gov/policies/mitdp/Pages/default.aspx
   format: html
   citation: 'DoIT Policies: MITDP'
@@ -1331,6 +1338,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-doit-policies-telework
+  sha256: "b64804aec64291031cda11bc9a46e89c49d289960124e4c83e9d96eadc9e110b"
   url: https://doit.maryland.gov/policies/telework/Pages/default.aspx
   format: html
   citation: 'DoIT Policies: Telework'
@@ -1343,6 +1351,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-doit-policies-websites-and-data
+  sha256: "fb1daf671ceeab1c85c6e7c3f2b9b736e515f3853dbb9a07f334f35b4dff66ea"
   url: https://doit.maryland.gov/policies/Websites-and-Data/Pages/default.aspx
   format: html
   citation: 'DoIT Policies: Websites and Data'
@@ -1355,6 +1364,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-doit-directives
+  sha256: "12f169bca339539cc0565caaa0e08e4c9f107020c791835e167d655edd1e2f63"
   url: https://doit.maryland.gov/policies/ci/cpp/Pages/Cybersecurity-and-Privacy-Emergency-and-Binding-Operational-Directives.aspx
   format: html
   citation: DoIT Emergency and Binding Operational Directives
@@ -1367,6 +1377,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-doit-transitional-policies
+  sha256: "767e5fb80db946ede5c05be966518296ac613c699afad2eec5452553eb71882d"
   url: https://doit.maryland.gov/policies/ci/cpp/Pages/Cybersecurity-and-Privacy-Policy-Transitional-Governing-Policy-Documents.aspx
   format: html
   citation: DoIT Transitional Governing Policy Documents
@@ -1379,6 +1390,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-ai-maryland-policies
+  sha256: "6787ae5ae4344bec891d03d9ff764b8cf35d7bd669c9d5d2cd28030b9c086da4"
   url: https://ai.maryland.gov/state-employee-guidance/policies
   format: html
   citation: 'ai.maryland.gov: State Employee Guidance, Policies'
@@ -1391,6 +1403,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-ai-maryland-legislation
+  sha256: "c47697d5b06b090b70f5a36a2d5a4ae2ac4280abea865f33433eb0dccfc06644"
   url: https://ai.maryland.gov/ai-maryland/legislation
   format: html
   citation: 'ai.maryland.gov: AI legislation passed by Maryland'
@@ -1403,6 +1416,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-governor-executive-orders
+  sha256: "c635cab65e1dfacbf5fdfd3b3b290d5c13148802adbcba34d0788f983b57aa3f"
   url: https://governor.maryland.gov/official-actions/executive-orders
   format: html
   citation: Governor's Executive Orders list
@@ -1416,6 +1430,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-comar-14-33
+  sha256: "179de1f32d1a10168a22459271710b432e9057379938db052683a3de8997f9c3"
   url: https://regs.maryland.gov/us/md/exec/comar/14.33
   format: html
   citation: 'COMAR Title 14, Subtitle 33 (DoIT): contents page'
@@ -1428,6 +1443,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-watch-mitdp-sdlc
+  sha256: "c244f654657a9e5daf872c9fc5b68c2c915b7f9909c5512055b893969ea178bc"
   url: https://maryland-gov.github.io/mitdp/sdlc/
   format: html
   citation: Maryland System Development Life Cycle (SDLC), MITDP Oversight
@@ -1440,6 +1456,7 @@ sources:
   recheck: monthly
   jurisdiction: maryland
 - id: md-doit-open-data-portal-policy-and-standards
+  sha256: "f9942a6c71440a243228b85330f83d3b6763ef1bb695681599055b4f14622db7"
   url: https://opendata.maryland.gov/Administrative/Open-Data-Portal-Policy-and-Standards/axj6-iyhf/about_data
   format: html
   citation: Open Data Portal Policy and Standards

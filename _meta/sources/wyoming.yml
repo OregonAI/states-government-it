@@ -1135,6 +1135,7 @@ sources:
   listed_as: Definitions - Q - R
   why_relevant: 'The Definitions - Q - R part of the IT Policy Dictionary: the definitions of IT terms used in the State of Wyoming policies and standards (WyIT), which every WyIT policy incorporates by reference. Per its Applicability section it applies to all Executive Branch agencies, boards and commissions staff and to consultants, affiliates and temporary employees.'
 - id: wy-watch-ets-policies-standards
+  sha256: "97aecff55dfc52304a4fd8cac02837a70b0cdca316ba7cd192b14261dc74f8e3"
   url: https://ets.wyo.gov/resources/policies-standards
   format: html
   citation: ETS Policies & Standards
@@ -1147,6 +1148,7 @@ sources:
   watch_only: true
   why_relevant: 'The front page of the statewide policy library: the IT Policy Dictionary link and the three category pages (International Travel, IT Operations, Security & Privacy); the Data category page is linked in the site menu. A new category shows here.'
 - id: wy-watch-ets-it-operations
+  sha256: "d87b56995f985e9b4e152f02f6481eb25f529210a46178b887fa837ec7f0aa7a"
   url: https://ets.wyo.gov/resources/policies-standards/it-operations
   format: html
   citation: ETS IT Operations policies
@@ -1159,6 +1161,7 @@ sources:
   watch_only: true
   why_relevant: The list of the IT Operations policies (WyIT 1001 to 1006, six rows on 2026-11-12), each a Google Drive PDF. An added, renamed or removed row shows here.
 - id: wy-watch-ets-data
+  sha256: "11b45b9ebcf20fda0fcca669779cf4fb67a6dd9f4d53a6535b6b0beafc7a72fc"
   url: https://ets.wyo.gov/resources/policies-standards/data
   format: html
   citation: ETS Data policies
@@ -1171,6 +1174,7 @@ sources:
   watch_only: true
   why_relevant: The list of the Data policies, standards and guides (WyIT 2001 to 2014, 18 rows on 2026-11-12), each a Google Drive PDF. An added, renamed or removed row shows here.
 - id: wy-watch-ets-international-travel
+  sha256: "099d191e90f2ce0b5189a84f37f391848d3ead06ae184c084e164934e4f1a276"
   url: https://ets.wyo.gov/resources/policies-standards/international-travel
   format: html
   citation: ETS International Travel
@@ -1183,6 +1187,7 @@ sources:
   watch_only: true
   why_relevant: 'The International Travel list: WyIT 3024, the Foreign Travel Approval order link, the Foreign Travel Request form and the Telework Wyoming Policy link (four rows on 2026-11-12).'
 - id: wy-watch-ets-security-privacy
+  sha256: "2b22712a93d71d4018de389206d8133ed0131425e87321bd8d3451b62aa5cb16"
   url: https://ets.wyo.gov/resources/policies-standards/security-privacy
   format: html
   citation: ETS Security & Privacy policies
@@ -1196,6 +1201,7 @@ sources:
   watch_only: true
   why_relevant: The list of the Security & Privacy policies (WyIT 3001 to 3025, 25 rows on 2026-11-12, among them WyIT 3023 Artificial Intelligence), each a Google Drive PDF. An added, renamed or removed row shows here.
 - id: wy-watch-ets-dictionary
+  sha256: "2d6677613ee41dbbe5dfbec6f37914eeed4599bc63b76d6ce8667e591dfa4c1a"
   url: https://ets.wyo.gov/resources/policies-standards/it-policy-dictionary
   format: html
   citation: ETS IT Policy Dictionary
@@ -1208,6 +1214,7 @@ sources:
   watch_only: true
   why_relevant: 'The dictionary''s landing page and its letter pages (A, B, C, D, E-H, I, J-O, P, Q-R, S, T-Z): web copies of the definitions held here as the wy-wyit-dictionary-* PDFs.'
 - id: wy-watch-ets-statutes-and-rules
+  sha256: "ef449a5a1ae4f5f75a4112917269410c3167374152597e2aaea4326da1bf5ef4"
   url: https://ets.wyo.gov/about-us/statutes-and-rules
   format: html
   citation: ETS Statutes and Rules
@@ -1220,6 +1227,7 @@ sources:
   watch_only: true
   why_relevant: ETS's own list of the statutes it administers (about 25 sections on 2026-11-12, grouped Creation, Duties, Budget Reports, Public Funds, and by other agencies' chapters). A new section or a rules link shows here.
 - id: wy-watch-care-exec-order
+  sha256: "eb248dea9973a5f99c8019043321a24c7dcbe22821c269d1bb1e6dfe6386105c"
   url: https://care.wyo.gov/exec-order
   format: html
   citation: WY CARE Team executive order page
@@ -1232,6 +1240,7 @@ sources:
   watch_only: true
   why_relevant: The CARE Team site's page for Executive Order 2023-02. The Governor's own executive order list is script-rendered and cannot be watched (see left_out).
 - id: wy-watch-ets-data-privacy
+  sha256: "00b9959fc222d662612c5f3cc7ba85fd68f4368f03c6ed53fed88aa3326a7563"
   url: https://ets.wyo.gov/data-privacy/data-privacy-for-government-entities
   format: html
   citation: ETS Data Privacy for Government Entities
